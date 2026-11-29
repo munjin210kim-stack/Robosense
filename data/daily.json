@@ -1,135 +1,141 @@
 {
-  "asOfDate": "2026.11.28",
+  "asOfDate": "2026.11.29",
   "fx": {
     "usdkrw": 1335
   },
   "briefing": {
-    "dateLabel": "2026.11.28 (토)",
-    "headline": "글로벌 로봇 산업이 대규모 실제 작동 데이터 기반의 학습 고도화와 핵심 부품 기업 인수를 바탕으로 상용화를 가속화하고 있습니다.",
-    "summary": "주요 기술 기업들이 실감형 인공지능 데이터 분석과 핵심 공급망 확보를 통해 차세대 로봇 시장 주도권 경쟁을 본격화하고 있습니다.",
+    "dateLabel": "2026.11.29 (일)",
+    "headline": "테슬라의 독일 기업 인수를 통한 생산 역량 강화와 농업 및 산업 현장의 로봇 자동화 확대로 로보틱스 시장이 활력을 띠고 있습니다.",
+    "summary": "연말 쇼핑 시즌을 맞아 가정용 청소 로봇 할인 행사가 활발히 열리는 가운데 글로벌 로봇 기업들은 휴머노이드 및 특수목적 로봇 생산 인프라 확대에 집중하고 있습니다.",
     "points": [
-      "20만 시간 분량의 실제 로봇 작동 데이터를 분석하여 인공지능 로봇의 학습 효율성을 극대화하는 기술 연구 결과가 공개되었습니다.",
-      "중국 모바일 기업 아너가 카메라 구조 재설계 문제로 인해 개발 중이던 차세대 로봇 스마트폰의 출시를 연기했습니다.",
-      "테슬라가 휴머노이드 로봇 옵티머스의 완성도를 높이고 생산 체계를 확장하기 위해 독일의 로봇 제조 부품 기업 인수를 추진하고 있습니다."
+      "일론 머스크의 테슬라가 휴머노이드 로봇 옵티머스의 원활한 양산을 위해 독일 기술 기업을 전격 인수했습니다.",
+      "스페인의 농기계 전문 기업이 포도밭 작업 자동화를 위해 16시간 동안 연속 작동하는 완전 전기 구동 로봇을 선보였습니다.",
+      "노이라 로보틱스가 차세대 인공지능 로봇 육성을 위해 스페인 아라곤 주정부와 손잡고 로봇 전용 훈련 시설 조성을 추진하고 있습니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-11-27",
-        "title": "아너, '로봇 폰 2' 출시 연기 및 카메라 포맷 변경 문제 직면",
-        "url": "https://www.mobilissimo.ro/stiri-telefoane/honor-are-probleme-cu-robot-phone-2-il-amana-si-schimba-formatul-de-camera",
+        "date": "2026-11-28",
+        "title": "사이버 먼데이 특가: 로보락 Qrevo Edge 3 Pro 43% 할인",
+        "url": "https://kotaku.com/black-friday-was-just-the-warm-up-cyber-monday-puts-roborocks-36000pa-qrevo-edge-3-pro-at-43-off-2001001556",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "2026년 프랑스인들이 그린 고양이의 로봇 몽타주",
+        "url": "https://www.tf1info.fr/societe/races-age-habitudes-une-recente-etude-dresse-le-portrait-robot-des-chats-des-francais-en-2026-2478334.html",
         "cat": "기술"
       },
       {
-        "date": "2026-11-27",
-        "title": "이번 주 출시 신제품: 하이센스 E7S 미니LED TV, HP 옴니북 울트라 16 등 5종",
-        "url": "https://www.indiatoday.in/technology/features/story/launched-this-week-hisense-e7s-hi-qled-miniled-tv-hp-omnibook-ultra-16-and-3-more-devices-3048487-2026-11-27",
+        "date": "2026-11-28",
+        "title": "최고의 로봇 청소 및 물걸레 청소기 나르왈 프레오 20 할인 판매",
+        "url": "https://9to5google.com/2026/11/28/narwal-freo-20-robot-vacuum-review/",
         "cat": "시장"
       },
       {
-        "date": "2026-11-27",
-        "title": "20만 시간의 실제 로봇 데이터 분석: 효과적인 로봇 학습 경험의 조건",
-        "url": "https://techbullion.com/inside-200000-hours-of-real-robot-data-what-makes-experience-effective/",
+        "date": "2026-11-28",
+        "title": "베르트랑 드 생 뱅상: \"인간은 아직 로봇이 아니며, 사랑에 빠질 수 있는 존재다\"",
+        "url": "https://www.lefigaro.fr/vox/societe/bertrand-de-saint-vincent-l-homme-n-est-pas-encore-un-robot-il-est-capable-de-tomber-amoureux-20261128",
         "cat": "기술"
       },
       {
-        "date": "2026-11-27",
-        "title": "나는 어떤 정부 수반 후보와 닮았을까? 정치 성향 테스트와 로봇 몽타주",
-        "url": "https://www.eleconomista.es/actualidad/noticias/14031771/11/26/a-que-candidato-a-presidente-del-gobierno-te-pareces-mas-descubrelo-con-este-test-interactivo.html",
-        "cat": "정책"
+        "date": "2026-11-28",
+        "title": "마리아나 해구에서 폭발성 화산 분화 감지",
+        "url": "https://www.generation-nt.com/actualites/eruption-volcanique-fosse-mariannes-2085031",
+        "cat": "기술"
       },
       {
-        "date": "2026-11-27",
-        "title": "걸레 세척·건조 자동 로봇청소기 300유로 미만 특가 판매 및 작동 원리",
-        "url": "https://www.corriere.it/offerte-recensioni/offerte/black-friday/26_novembre_27/il-robot-aspirapolvere-che-lava-e-asciuga-il-panno-da-solo-oggi-costa-meno-di-300-euro-come-funziona-24d9570d-0adb-455c-a0d4-15f2ff9ffxlk.shtml",
-        "cat": "시장"
+        "date": "2026-11-28",
+        "title": "일론 머스크의 테슬라, 휴머노이드 로봇 옵티머스 제조 위해 독일 기업 인수",
+        "url": "https://www.infobae.com/tecno/2026/11/28/tesla-compra-una-empresa-de-mas-de-100-anos-para-acelerar-la-fabricacion-de-sus-robots-humanoides-optimus/",
+        "cat": "경쟁"
       },
       {
-        "date": "2026-11-27",
-        "title": "소니의 반려견 로봇 '아이보', 정서적 교감과 정서 지원 기능 제공",
-        "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/27/sonys-dog-robot-cant-do-chores-but-offers-companionship/",
-        "cat": "시장"
+        "date": "2026-11-28",
+        "title": "\"나는 로봇이 아닙니다\": 구글이 사용자에게 입증을 요구하는 이유",
+        "url": "https://www.lifo.gr/now/tech-science/im-not-robot-giati-i-google-mas-zitaei-na-apodeixoyme",
+        "cat": "기술"
       },
       {
-        "date": "2026-11-27",
-        "title": "푸틴과 셀카 찍어 화제가 된 인도의 16세 'AI 신동' 라울 존 아주",
-        "url": "https://www.timesnownews.com/lifestyle/people/who-is-raul-john-aju-indias-16-year-old-ai-kid-whose-selfie-with-putin-has-put-him-in-the-global-spotlight-article-156575686",
-        "cat": "시장"
+        "date": "2026-11-28",
+        "title": "미국 패스트푸드점 직원, 스파이 인공지능을 달래기 위해 로봇처럼 행동",
+        "url": "https://www.ledauphine.com/insolite/2026/11/28/comment-pour-amadouer-une-ia-espionne-l-employe-d-une-chaine-de-restauration-rapide-s-est-pris-pour-un-robot",
+        "cat": "기술"
       },
       {
-        "date": "2026-11-27",
-        "title": "로봇에 일상을 맡겨본 후 작성한 로봇 제품별 성능 순위",
-        "url": "https://www.businessinsider.com/robot-services-ranking-list-costs-humanoids-robotaxis-2026-11",
-        "cat": "시장"
+        "date": "2026-11-28",
+        "title": "톨레도의 농기계 기업, 포도원 작업 자동화를 위한 16시간 작동 100% 전기 로봇 공개",
+        "url": "https://okdiario.com/ciencia/empresa-maquinaria-agricola-toledo-presenta-robot-100-electrico-16-horas-autonomia-automatizar-trabajo-vinedos-espaldera-21235171",
+        "cat": "기술"
       },
       {
-        "date": "2026-11-27",
-        "title": "반려동물 털 제거에 강한 500파운드 로봇청소기, 블랙프라이데이 90파운드 이하 대폭 할인",
-        "url": "https://www.essexlive.news/whats-on/shopping/powerful-pet-hair-500-robot-11258230",
+        "date": "2026-11-28",
+        "title": "블랙 프라이데이 로보락: 로봇 청소기 3종 월요일까지 할인 판매",
+        "url": "https://www.20minutes.fr/guide-achat/black-friday-guide-achat/4266403-20261128-black-friday-roborock-3-robots-aspirateurs-prix-casses-jusqu-lundi",
         "cat": "시장"
       }
     ],
     "global": [
       {
-        "date": "2026-11-27",
-        "title": "Physical AI is the number one priority for labour-intensive enterprises like Sodexo",
-        "url": "https://www.thehindubusinessline.com/info-tech/physical-ai-is-the-number-one-priority-for-labour-intensive-enterprises-like-sodexo/article71751194.ece",
+        "date": "2026-11-28",
+        "title": "Kerala To Strengthen School Infrastructure And Foundational Learning, Says Minister",
+        "url": "https://www.ndtv.com/education/kerala-to-strengthen-school-infrastructure-and-foundational-learning-says-minister-12389511",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "Weekly Funding Roundup: The startup deals you may have missed in week of November 29",
+        "url": "https://www.moneycontrol.com/news/business/funding/weekly-funding-roundup-the-startup-deals-you-may-have-missed-in-week-of-november-29-14090753.html",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "Kraken Robotics: I Don't Buy The Doom And Gloom",
+        "url": "https://seekingalpha.com/article/4972715-kraken-robotics-i-dont-buy-the-doom-and-gloom",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "JEE route confirmed for new IIT courses in Robotics, Physical AI and Space Technology",
+        "url": "https://www.indiatoday.in/education-today/news/story/jee-route-confirmed-iit-courses-new-seats-robotics-physical-ai-space-technology-jeemain-3048878-2026-11-28",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-11-28",
+        "title": "Tech Expo begins in Ahmedabad",
+        "url": "https://timesofindia.indiatimes.com/city/ahmedabad/tech-expo-begins-in-ahmedabad/articleshow/136232187.cms",
         "cat": "시장"
       },
       {
         "date": "2026-11-27",
-        "title": "FF EAI Robotics Ecosystem (FFR) Announces parent company Faraday Future (FFAI) Ownership of Approximately $41 Million in FFR Equity",
-        "url": "https://www.manilatimes.net/2026/11/27/tmt-newswire/pr-newswire/ff-eai-robotics-ecosystem-ffr-announces-parent-company-faraday-future-ffai-ownership-of-approximately-41-million-in-ffr-equity/2479155",
+        "title": "'Nobody is going to help us': India's drone and robotics firms face hurdles amid growing military demand",
+        "url": "https://www.channelnewsasia.com/asia/nobody-going-help-us-indias-drone-and-robotics-firms-face-hurdles-amid-growing-military-demand-6587486",
         "cat": "경쟁"
       },
       {
         "date": "2026-11-27",
-        "title": "Maharashtra CM Devendra Fadnavis Invites German Industries To Set Up Manufacturing, R&D Centres",
-        "url": "https://www.freepressjournal.in/mumbai/maharashtra-cm-devendra-fadnavis-invites-german-industries-to-set-up-manufacturing-rd-centres",
+        "title": "'Geopolitics created the urgency': India's drone and robotics firms ride a wave of defence demand",
+        "url": "https://www.channelnewsasia.com/asia/geopolitics-created-urgency-indias-drone-and-robotics-firms-ride-wave-defence-demand-6587486",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "Legend Robot Expands Global Construction Robotics Footprint to 500+ Projects and 10 Million m²",
+        "url": "https://www.manilatimes.net/2026/11/28/tmt-newswire/globenewswire/legend-robot-expands-global-construction-robotics-footprint-to-500-projects-and-10-million-m/2479286",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "NEURA plans a robot training gym in Spain with Aragón’s government",
+        "url": "https://thenextweb.com/news/neura-robotics-gym-aragon-spain-costa-group",
         "cat": "정책"
       },
       {
         "date": "2026-11-27",
-        "title": "Pudu Robotics Accelerates APAC and Middle East Expansion with 300% Growth and Strengthened Strategic Partnerships",
-        "url": "https://www.prnewswire.co.uk/news-releases/pudu-robotics-accelerates-apac-and-middle-east-expansion-with-300-growth-and-strengthened-strategic-partnerships-302951724.html",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "TM partners AGIBOT, Swancor to drive robotics adoption in Malaysia",
-        "url": "https://www.thestar.com.my/business/business-news/2026/11/27/tm-partners-agibot-swancor-to-drive-robotics-adoption-in-malaysia",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "Tesla moves to acquire German robotics supplier EMAG to boost Optimus",
-        "url": "https://www.thenews.com.pk/latest/1425403-tesla-moves-to-acquire-german-robotics-supplier-emag-to-boost-optimus",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "China’s humanoid robot investment to accelerate, commercial deployment likely in 2027: Morgan Stanley",
-        "url": "https://www.firstpost.com/business/chinas-humanoid-robot-investment-to-accelerate-commercial-deployment-likely-in-2027-morgan-stanley-14063112.html",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "Who is Raul John Aju? India’s ‘AI Kid’ who made his first video at 9 and clicked a selfie with Vladimir Putin",
-        "url": "https://www.livemint.com/news/india/who-is-raul-john-aju-india-s-ai-kid-who-made-his-first-video-at-9-and-clicked-a-selfie-vladimir-putin-11795773503554.html",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "Pudu Robotics and Khidmah Sign Agreement to Advance Collaboration in Smart Facility Management",
-        "url": "https://www.prnewswire.co.uk/news-releases/pudu-robotics-and-khidmah-sign-agreement-to-advance-collaboration-in-smart-facility-management-302951688.html",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-11-27",
-        "title": "Meet 10 Robotics Companies That Raised the Most Money in 2026 (so Far)",
-        "url": "https://www.businessinsider.com/meet-10-robotics-companies-that-raised-most-money-2026-far-2026-11",
-        "cat": "시장"
+        "title": "Startup Mantra: From studying the human brain to building humanoids",
+        "url": "https://www.hindustantimes.com/cities/pune-news/startup-mantra-from-studying-the-human-brain-to-building-humanoids-101795799455605.html",
+        "cat": "기술"
       }
     ]
   }
