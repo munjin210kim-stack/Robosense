@@ -1,128 +1,140 @@
 {
-  "asOfDate": "2026.12.01",
+  "asOfDate": "2026.12.03",
   "fx": {
-    "usdkrw": 1331
+    "usdkrw": 1327
   },
   "briefing": {
-    "dateLabel": "2026.12.01 (화)",
-    "headline": "삼성의 휴머노이드 로봇 개발 가시화와 글로벌 로보틱스 교육 정책 확대",
-    "summary": "삼성전자가 CES 2027을 겨냥해 휴머노이드 로봇 시장 진출을 준비하는 가운데, 영국과 인도 등지에서는 로봇 및 AI 인재 양성을 위한 교육 과정 도입이 활발히 논의되고 있습니다.",
+    "dateLabel": "2026.12.03 (목)",
+    "headline": "산업 현장의 자동화 로봇 도입 확대와 글로벌 빅테크의 대규모 투자가 로보틱스 시장을 이끌고 있습니다.",
+    "summary": "농업과 건설 등 다양한 특수 산업 분야로 로봇 적용 범위가 확대되는 가운데, 주요 기업들의 기술 투자와 신제품 출시가 활발히 이어지고 있습니다.",
     "points": [
-      "삼성전자가 테슬라의 옵티머스와 경쟁하기 위해 정교한 손동작 기능을 갖춘 첫 휴머노이드 로봇 'HR'을 CES 2027에서 공개할 것으로 전망됩니다.",
-      "엘살바도르 군이 아이티 지역에 로봇 개를 배치한 영상이 공개되면서, 군사 분야에서의 로봇 활용이 실전 단계에 진입하고 있습니다.",
-      "영국 정부가 미래 산업 경쟁력 강화를 위해 중등 교육 과정에 인공지능과 로보틱스 과목을 필수적으로 포함하는 교육 개혁을 발표했습니다."
+      "농업 분야에서는 사람처럼 블루베리를 섬세하게 선별 수확할 수 있는 자동화 로봇 기술이 도입되어 활용되고 있습니다.",
+      "가전 시장에서는 흡입과 물걸레 기능을 겸비한 샤오미의 신형 로봇 청소기가 소비자들의 시선을 끌고 있습니다.",
+      "건설 로보틱스 기업 테라피마가 2억 9,000만 달러 규모의 투자를 유치하며 세계 최대의 로봇 건설 장비 운용을 추진하고 있습니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-11-30",
-        "title": "로보락 Q10 S5+, 기존 대비 5배 저렴한 가격에 70일간 자동 먼지 비움 지원",
-        "url": "https://gizmodo.com/roborocks-q10-s5-costs-5x-less-than-the-average-roborock-and-it-still-empties-itself-for-70-days-2000846744",
+        "date": "2026-12-02",
+        "title": "수동 청소기 대 로봇 청소기: 2026년에 어떤 제품을 살 가치가 있는지 비교해보다",
+        "url": "https://www.hindustantimes.com/technology/manual-vs-robot-vacuum-cleaner-i-compared-both-to-find-out-which-one-is-worth-buying-in-2026-101796142639156.html",
         "cat": "시장"
       },
       {
-        "date": "2026-11-30",
-        "title": "리터로봇 5 및 4 모델, 150달러 할인 판매",
-        "url": "https://www.cnet.com/home/smart-home/cyber-monday-deals-2026-litter-robot/",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "부켈레 대통령, 아이티에 배치된 엘살바도르 군의 로봇 개 영상 공개",
-        "url": "https://www.foxnews.com/world/salvadoran-forces-deploy-armed-robot-dogs-alongside-troops-combat-gangs-haiti",
+        "date": "2026-12-01",
+        "title": "앨러니스 모리셋, 육아 도움으로 챗GPT 사용했다고 밝혀… 인터넷 반응이 냉담했던 이유는?",
+        "url": "https://www.theglobeandmail.com/life/social-trends/article-alanis-morissette-chatgpt-parenting-help-why-did-internet-get-so-mad/",
         "cat": "기술"
       },
       {
-        "date": "2026-11-30",
-        "title": "삼성, 첫 휴머노이드 로봇 'HR' 공개 임박",
-        "url": "https://www.larazon.es/tecnologia/samsung-punto-presentar-primer-robot-humanoide_202611306b0dcb4aff6fec29219f0993.html",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "삼성, CES 2027서 테슬라 옵티머스와 경쟁할 정교한 손을 갖춘 첫 휴머노이드 로봇 공개 예정",
-        "url": "https://www.larazon.es/tecnologia-consumo/samsung/samsung-prepara-su-primer-robot-humanoide-ensenara-ces-2027-vegas-reuters-apuesta-manos-habiles-competir-optimus-tesla_202611306b0da88a5cb1082f89b8eb87.html",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "삼성의 휴머노이드 로봇 출시설, 사이버 먼데이 RAM 할인 찾기만큼이나 불확실",
-        "url": "https://www.techradar.com/science/robotics/samsungs-rumored-humanoid-robot-has-about-as-much-chance-shipping-as-you-finding-a-cyber-monday-deal-on-ram",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "N. 라구라만 칼럼: 미래의 공장 노동자는 로봇의 교사가 될 것",
-        "url": "https://www.bhaskar.com/opinion/news/future-factory-worker-robot-teacher-automation-manufacturing-tech-139848213.html",
+        "date": "2026-12-01",
+        "title": "자동화 및 선별 수확: 로봇이 사람처럼 블루베리를 수확하는 방식",
+        "url": "https://www.infobae.com/tecno/2026/12/01/automatizacion-y-cosecha-selectiva-asi-un-robot-recolecta-arandanos-como-un-humano/",
         "cat": "기술"
       },
       {
-        "date": "2026-11-30",
-        "title": "사이버 먼데이, 놓치기 전에 구매해야 할 가전제품 12선",
-        "url": "https://www.vcstar.com/story/shopping/deals/cyber-monday/2026/11/30/best-cyber-monday-appliance-deals/93017545007/",
+        "date": "2026-12-01",
+        "title": "이적시장 특집: 파브리스 호킨스가 분석한 이번 겨울 파리 생제르맹(PSG) 영입 희망 선수 프로필",
+        "url": "https://rmcsport.bfmtv.com/replay-emissions/after-foot/speciale-mercato-fabrice-hawkins-dresse-le-portrait-robot-du-profil-recherche-par-le-psg-cet-hiver-daniel-estime-que-peu-de-joueurs-valent-le-coup-de-casser-la-tirelire-01-12_EN-202612010963.html",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "이적시장: PSG가 이번 겨울 선수를 보강하게 만들 플레이어 프로필 분석",
+        "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-le-pourtrait-robot-du-joueur-qui-pourrait-pousser-le-psg-a-recruter-cet-hiver_AV-202612010955.html",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "써모믹스는 안녕: 리들, 12월 2일 수요일 '무슈 퀴진' 파격 할인 판매",
+        "url": "https://www.20minutes.fr/guide-achat/guide-maison/4267084-20261201-dites-adieu-thermomix-lidl-brade-prix-monsieur-cuisine-mercredi-2-decembre",
         "cat": "시장"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "샤오미 로봇 청소기 6 맥스 리뷰: 먼지 흡입, 물걸레 청소, 카펫 등반까지 영상으로 검증",
+        "url": "https://4gnews.pt/xiaomi-robot-vacuum-6-max-review/",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "에반게리온 신극장판 시리즈, 넷플릭스 로봇에 탑승한다",
+        "url": "https://www.vulture.com/article/neon-genesis-evangelion-rebuild-films-netflix-streaming.html",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "톰 브레이디, NFL 중계 중 '치열한 숙적 구도' 언급하며 열기를 더하다",
+        "url": "https://www.huffpost.com/entry/tom-brady-heated-rivalry-reference_n_6b0eef5de4b06187a54597d4",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "쿠날 카푸르, 24시간 청바지 길들이는 로봇 제작하며 팬들에게 이름 공모 요청",
+        "url": "https://www.indiatoday.in/movies/celebrities/story/kunal-kapoor-selvedge-jeans-robot-begins-round-the-clock-work-3051617-2026-12-01",
+        "cat": "기술"
       }
     ],
     "global": [
       {
-        "date": "2026-11-30",
-        "title": "Samsung's rumored humanoid robot has about as much chance shipping as you finding a Cyber Monday deal on RAM",
-        "url": "https://www.techradar.com/science/robotics/samsungs-rumored-humanoid-robot-has-about-as-much-chance-shipping-as-you-finding-a-cyber-monday-deal-on-ram",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "Vietnam-China joint venture: Why are the two countries joining hands to build car, semiconductor and robotics plants?",
-        "url": "https://www.livemint.com/news/world/vietnamchina-joint-venture-why-are-the-two-countries-joining-hands-to-build-car-semiconductor-and-robotics-plants-11796062104515.html",
+        "date": "2026-12-02",
+        "title": "VLAI Robotics Future Power Completes Three Consecutive Financing Rounds; Mass Production of Physical AI Manipulation Foundation Lands, Covering Over 70% of Industry Clients",
+        "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/globenewswire/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients/2481726",
         "cat": "시장"
       },
       {
-        "date": "2026-11-30",
-        "title": "PM Andy Burnham announces AI and robotics GCSEs for England",
-        "url": "https://www.newsbytesapp.com/news/world/pm-andy-burnham-announces-ai-and-robotics-gcses-for-england/tldr",
-        "cat": "정책"
+        "date": "2026-12-02",
+        "title": "Fewer jabs, smarter scans: Future of eye care in focus",
+        "url": "https://timesofindia.indiatimes.com/city/chandigarh/fewer-jabs-smarter-scans-future-of-eye-care-in-focus/articleshow/136346177.cms",
+        "cat": "기술"
       },
       {
-        "date": "2026-11-30",
-        "title": "Samsung's Rumored Humanoid Robot Could Be the Coolest Thing We See at CES 2027",
-        "url": "https://www.cnet.com/tech/computing/samsung-humanoid-robot-rumored-ces-2027/",
+        "date": "2026-12-02",
+        "title": "Amazon taps AI startup Lila Sciences to find new materials in up to $100 million deal",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/02/amazon-taps-ai-startup-lila-sciences-to-find-new-materials-in-100-million-deal-",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Amazon invests up to $100 million in AI and robotics labs",
+        "url": "https://www.newsbytesapp.com/news/business/amazon-invests-up-to-100-million-in-ai-and-robotics-labs/tldr",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Amazon to invest up to $100 million in AI, robotics labs with Lila Sciences",
+        "url": "https://www.thehindubusinessline.com/news/science/amazon-to-invest-up-to-100-million-in-ai-robotics-labs-to-develop-new-materials/article71766925.ece",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "There's a lot of open-source robotics data all of a sudden",
+        "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Addverb expands into semiconductor plant robotics as semiconductor demand grows",
+        "url": "https://www.newsbytesapp.com/news/business/addverb-expands-into-semiconductor-plant-robotics-as-semiconductor-demand-grows/tldr",
         "cat": "경쟁"
       },
       {
-        "date": "2026-11-30",
-        "title": "UK includes AI, money skills in school curriculum overhaul",
-        "url": "https://www.cnbctv18.com/world/uk-includes-ai-money-skills-in-school-curriculum-overhaul-20044757.htm",
-        "cat": "정책"
+        "date": "2026-12-01",
+        "title": "Beyond the warehouse: Addverb bets on advanced robotics and chip plants",
+        "url": "https://www.indiatoday.in/authors/story/beyond-the-warehouse-addverb-bets-on-advanced-robotics-and-chip-plants-3051390-2026-12-01",
+        "cat": "경쟁"
       },
       {
-        "date": "2026-11-30",
-        "title": "Navi Mumbai To Host Canada-India Future Skills Summit 2026 In Vashi With Focus On AI, Robotics And Advanced Manufacturing",
-        "url": "https://www.freepressjournal.in/mumbai/navi-mumbai-to-host-canada-india-future-skills-summit-2026-in-vashi-with-focus-on-ai-robotics-and-advanced-manufacturing",
-        "cat": "정책"
+        "date": "2026-12-01",
+        "title": "Construction robotics startup TerraFirma raises $290M at $2.9B valuation to build the world’s largest robotic construction fleet",
+        "url": "https://techstartups.com/2026/12/01/construction-robotics-startup-terrafirma-raises-290m-at-2-9b-valuation-to-build-the-worlds-largest-robotic-construction-fleet/",
+        "cat": "시장"
       },
       {
-        "date": "2026-11-30",
-        "title": "BMC To Inaugurate Mumbai’s First AI And Robotics Laboratory At Juhu",
-        "url": "https://www.lokmattimes.com/mumbai/bmc-to-inaugurate-mumbais-first-ai-and-robotics-laboratory-at-juhu-gandhigram-municipal-school-on-december-2-a525/",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "School changes LIVE: New GCSE rules among huge reforms for all pupils in England",
-        "url": "https://www.mirror.co.uk/news/politics/school-changes-gcse-lucy-powell-37929504",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "BMC To Inaugurate Mumbai’s First AI And Robotics Lab At Juhu-Gandhigram Public School",
-        "url": "https://www.freepressjournal.in/mumbai/bmc-to-inaugurate-mumbais-first-ai-and-robotics-lab-at-juhu-gandhigram-public-school",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "A 1.5-Meter Drop and a 100-Kilogram Passenger: LINXAI Robotics at the 2026 CHTF",
-        "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/a-15-meter-drop-and-a-100-kilogram-passenger-linxai-robotics-at-the-2026-chtf/2480144",
+        "date": "2026-12-01",
+        "title": "From robots to reactors, MADSci is the engine powering tomorrow's autonomous labs",
+        "url": "https://phys.org/news/2026-12-robots-reactors-madsci-powering-tomorrow.html",
         "cat": "기술"
       }
     ]
