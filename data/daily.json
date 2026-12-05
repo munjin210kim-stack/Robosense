@@ -1,134 +1,140 @@
 {
-  "asOfDate": "2026.12.04",
+  "asOfDate": "2026.12.05",
   "fx": {
-    "usdkrw": 1322
+    "usdkrw": 1320
   },
   "briefing": {
-    "dateLabel": "2026.12.04 (금)",
-    "headline": "군사·의료 분야의 로봇 투입 확대와 휴머노이드에 대한 윤리적·제도적 규제 논의 본격화",
-    "summary": "국방 및 의료 현장에서의 실전 로봇 도입과 정부 지원 투자가 이어지는 한편, 휴머노이드 로봇에 대한 과도한 정서적 몰입을 방지하려는 법적 규제안이 수면 위로 떠오르고 있습니다.",
+    "dateLabel": "2026.12.05 (토)",
+    "headline": "주요 기업들의 휴머노이드 시장 진출 경쟁과 군사 기술 발전이 심화되는 가운데, 로봇과 인간의 감정적 관계에 대한 정책적 규제 논의가 본격화되고 있습니다.",
+    "summary": "글로벌 로봇 산업은 가전·보안·군사 등 다양한 영역으로의 기술 확장과 함께, 로봇과의 정서적 의존성을 통제하려는 국가 차원의 관리 규제 도입이 맞물리며 신중한 성장세를 보이고 있습니다.",
     "points": [
-      "아실론 로보틱스가 미 공군과 수백만 달러 규모의 계약을 체결하고 항공기 점검 작업에 어질리티의 휴머노이드 로봇을 공식 도입하기로 했습니다.",
-      "의료용 로봇 개발사인 카볼릭스가 프랑스 국가 재정 지원 계획에 따라 뇌졸중 치료용 인공지능 자기장 미니 로봇 개발을 위해 약 200만 유로의 정부 자금을 확보했습니다.",
-      "중국 정부가 인간이 휴머노이드 로봇에 지나치게 정서적으로 애착을 갖거나 친밀감을 형성하는 것을 제한하기 위한 법적 규제 가이드라인 초안을 발표했습니다."
+      "삼성전자와 엘지전자는 기존 가전과 스마트폰 영역을 넘어 오는 2027년 국제 전자제품 박람회에서 휴머노이드 로봇을 처음으로 선보이는 방안을 검토하고 있습니다.",
+      "중국 당국은 휴머노이드 로봇이 사용자에게 정서적 의존성을 유발하거나 연애 관계를 형성하는 것을 금지하고 긴급 감정 차단 기능을 탑재하도록 하는 규제안을 추진하고 있습니다.",
+      "중국이 국제 에어쇼를 앞두고 군인처럼 포복 전진이 가능하며 로봇 늑대와 협동 작전을 수행하는 군사용 휴머노이드 로봇 기술을 새로 공개했습니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-03",
-        "title": "150유로로 집안 청소를 혁신하다: 13,000Pa 흡입력, 음성 제어 및 물걸레 기능을 갖춘 로봇 청소기",
-        "url": "https://www.larazon.es/compras/nuestra-eleccion/150-euros-revoluciona-limpieza-casa-robot-aspirador-13000-potencia-control-voz-funcion-fregado_202612036b11ed757de908406e50b7b1.html",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-03",
-        "title": "우크라이나의 로봇 임무 수행과 러시아군 전사자 수가 모두 사상 최고치를 기록하다",
-        "url": "https://www.europesays.com/3419202/",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-03",
-        "title": "아실론 로보틱스, 어질리티의 휴머노이드를 항공기 점검에 도입하기 위해 미 공군과 수백만 달러 규모 계약 체결",
-        "url": "https://www.manilatimes.net/2026/12/04/tmt-newswire/globenewswire/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections/2483457",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-03",
-        "title": "로봇 군인 스타트업 파운데이션의 CEO, 460만 달러 대출 문제로 공동 창업자 해임",
-        "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-03",
-        "title": "중국, 포복·폭발물 설치·타 로봇 지휘가 가능한 최초의 군사용 휴머노이드 로봇 공개",
-        "url": "https://gadget.ro/china-a-prezentat-primul-robot-umanoid-militar-acesta-se-taraste-plaseaza-explozibili-si-coordoneaza-alti-roboti/",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-03",
-        "title": "중국, 기관총으로 무장한 '늑대' 로봇 군단과 함께 전투에 투입 가능한 첫 로봇 군인 공개",
-        "url": "https://stirileprotv.ro/stiri/international/china-a-prezentat-primul-sau-soldat-robot-capabil-sa-intre-in-lupta-alaturi-de-o-haita-de-lupi-inarma-i-cu-mitraliere.html",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-03",
-        "title": "J.J. 에이브럼스와 조 코니시의 '매직 캐슬' 영화 프로젝트 진행",
-        "url": "https://deadline.com/2026/12/j-j-abrams-bad-robot-magic-castle-movie-joe-cornish-1237239879/",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-03",
-        "title": "카볼릭스, 프랑스 2030 계획에 따라 뇌졸중 치료용 AI 자기장 미니 로봇 '아르테드론'에 약 200만 유로 정부 지원금 확보",
-        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70299899-carvolix-secures-nearly-eur2-million-in-government-funding-for-artedrone-its-ai-driven-magnetic-mini-robot-for-stroke-treatment-under-the-france-203-015.htm",
+        "date": "2026-12-04",
+        "title": "중국, 로봇과의 감정적 관계 형성을 금지하는 규제안 마련",
+        "url": "https://www.newsbytesapp.com/news/science/china-wants-to-nip-romance-with-robots-in-the-bud/story",
         "cat": "정책"
       },
       {
-        "date": "2026-12-03",
-        "title": "론 지역 보졸레 종합병원, 수술 없이 초음파를 통한 전립선암 파괴 치료 시행",
-        "url": "https://www.leprogres.fr/sante/2026/12/03/a-la-polyclinique-du-beaujolais-on-detruit-le-cancer-de-la-prostate-a-coups-d-ultrasons-et-sans-operation",
+        "date": "2026-12-04",
+        "title": "눈 깜빡할 사이에 루빅스 큐브 완성? 일본 로봇, 인간 최고 기록보다 31배 빠른 0.081초 만에 맞혀",
+        "url": "https://www.elcolombiano.com/tecnologia/cubo-de-rubik-armado-por-robot-en-0-081-segundos-IC44469562",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "대화형 인형, 말하는 로봇… 크리스마스 선물로 스마트 장난감을 사기 전 주의할 점은?",
+        "url": "https://www.lefigaro.fr/secteur/high-tech/peluche-interactive-robot-parlant-quelles-precautions-prendre-avant-d-offrir-un-jouet-connecte-pour-noel-20261204",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "중국, 휴머노이드 로봇의 정서적 의존성 유발 금지 추진",
+        "url": "https://www.smartworld.it/tecnologia/cina-vuole-vietare-robot-umanoidi-creare-dipendenza-emotiva.html",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "로봇과 사랑에 빠질 수 있을까? 중국, AI 로봇에 감정 차단 스위치 의무화 추진 및 정서적 관계의 5가지 위험성 경고",
+        "url": "https://economictimes.indiatimes.com/lifestyle/human-interest/can-you-fall-in-love-with-a-robot-china-wants-humanoid-machines-to-have-an-emotional-kill-switch-5-risks-of-forming-ai-relationships/articleshow/136448688.cms",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "중국, 인간과 로봇 간 관계를 전문적·비즈니스 수준으로 제한하는 규정 초안 작성",
+        "url": "https://www.cp24.com/news/world/2026/12/04/swipe-right-on-androids-china-proposes-rulebook-on-robot-romance/",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "유레카 로봇 청소기, 전용 할인 코드로 92.70파운드까지 가격 하락",
+        "url": "https://www.express.co.uk/life-style/property/2271559/Eureka-robot-vacuum-discount-code",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "일론 머스크, 사이버트럭의 미래에 대해 ' 두고 봐야 할 것' 언급",
+        "url": "https://www.businessinsider.com/elon-musk-cybertruck-future-tesla-discontinued-shareholders-2026-12",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "스마트폰과 가전을 넘어! 삼성과 LG, CES 2027에서 휴머노이드 로봇 첫 선보일 전망",
+        "url": "https://www.freepressjournal.in/tech/beyond-smartphones-appliances-samsung-lg-eye-humanoid-robot-debuts-at-ces-2027",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "스베르, 'AI 저니' 행사에서 새로운 AI 로봇 제품군(그린 2.0, 유니, 배달 로봇) 공개",
+        "url": "https://www.tribuneindia.com/news/business/sber-presents-new-family-of-ai-robots-at-ai-journey-green-2-0-yuni-and-courier-robot-2-3/",
         "cat": "기술"
       }
     ],
     "global": [
       {
-        "date": "2026-12-03",
-        "title": "Robotics startup backed by Eric Trump plunged into ugly legal fight with fired cofounder",
-        "url": "https://www.newsbreak.com/business-insider-562169/5046450700246-robotics-startup-backed-by-eric-trump-plunged-into-ugly-legal-fight-with-fired-cofounder",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-03",
-        "title": "Backed Robotics Startup Over Firing",
-        "url": "https://www.businessinsider.com/cofounder-sues-eric-trump-backed-robotics-startup-over-firing-2026-12",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-03",
-        "title": "Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract to Bring Agility’s Humanoid to Aircraft Inspections",
-        "url": "https://www.manilatimes.net/2026/12/04/tmt-newswire/globenewswire/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections/2483457",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-03",
-        "title": "Tesla and SpaceX Reportedly Aim to Announce Historic Merger Before Christmas. The Stocks Are Behaving Differently.",
-        "url": "https://www.ibtimes.com/tesla-spacex-historic-merger-negotiations-3810493",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-03",
-        "title": "China Proposes Rules To Stop People From Becoming Emotionally Attached To Humanoid Robots",
-        "url": "https://www.timesnownews.com/world/china-proposes-rules-to-stop-people-from-becoming-emotionally-attached-to-humanoid-robots-article-156607607",
+        "date": "2026-12-04",
+        "title": "China’s new robotics export controls will harm US innovation, analysts warn",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/04/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn",
         "cat": "정책"
       },
       {
-        "date": "2026-12-03",
-        "title": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
-        "url": "https://www.adn.com/nation-world/2026/12/03/the-number-of-billionaires-surges-past-3000-as-their-wealth-hits-nearly-20-trillion/",
+        "date": "2026-12-04",
+        "title": "Beyond Smartphones & Appliances! Samsung & LG Eye Humanoid Robot Debuts At CES 2027",
+        "url": "https://www.freepressjournal.in/tech/beyond-smartphones-appliances-samsung-lg-eye-humanoid-robot-debuts-at-ces-2027",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Meet the Indian-origin high school student in Texas who started a robotics nonprofit in 2024; in just over two years, Aahana Basappa's initiative has reached more than 4,000 children across 11 countri",
+        "url": "https://timesofindia.indiatimes.com/world/us/meet-the-indian-origin-high-school-student-in-texas-who-started-a-robotics-nonprofit-in-2024-in-just-over-two-years-aahana-basappas-initiative-has-reached-more-than-4000-children-across-11-countries/articleshow/136448615.cms",
         "cat": "시장"
       },
       {
-        "date": "2026-12-03",
-        "title": "China rolls out draft rules curbing humanoid robot emotional intimacy",
-        "url": "https://www.newsbytesapp.com/news/science/china-rolls-out-draft-rules-curbing-humanoid-robot-emotional-intimacy/tldr",
+        "date": "2026-12-04",
+        "title": "WIS Robotics Club prepares to compete in Shrewsbury",
+        "url": "https://www.masslive.com/westfieldnews/2026/12/wis-robotics-club-prepares-to-compete-in-shrewsbury.html",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "India must move early on physical ai and robotics to build deep",
+        "url": "https://www.lokmattimes.com/technology/india-must-move-early-on-physical-ai-and-robotics-to-build-deep-tech-edge-meity-secretary-a001-w02/",
         "cat": "정책"
       },
       {
-        "date": "2026-12-03",
-        "title": "New body model helps care robots measure how people stand up",
-        "url": "https://medicalxpress.com/news/2026-12-body-robots-people.html",
+        "date": "2026-12-04",
+        "title": "China unveils military humanoid robot that crawls like a soldier, handles dummy explosives and coordinates with robotic wolves ahead of Zhuhai air show",
+        "url": "https://timesofindia.indiatimes.com/world/china/china-unveils-military-humanoid-robot-that-crawls-like-a-soldier-handles-dummy-explosives-and-coordinates-with-robotic-wolves-ahead-of-zhuhai-air-show/articleshow/136447332.cms",
         "cat": "기술"
       },
       {
-        "date": "2026-12-03",
-        "title": "Billionaire family offices bet on robotics startups outside the U.S.",
-        "url": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
-        "cat": "시장"
+        "date": "2026-12-04",
+        "title": "Indian startups must capitalise on India's advantage in physical AI and develop indigenous robotics technologies: S Krishnan at TiEcon Delhi-NCR 2026",
+        "url": "https://economictimes.indiatimes.com/small-biz/entrepreneurship/indian-startups-must-capitalise-on-indias-advantage-in-physical-ai-and-develop-indigenous-robotics-technologies-s-krishnan-at-tiecon-delhi-ncr-2026/articleshow/136447069.cms",
+        "cat": "정책"
       },
       {
-        "date": "2026-12-03",
-        "title": "Beam Global and HEVO Inc. Expand Autonomous Charging Platform to Robotics and Autonomous Fleet Operators",
-        "url": "https://www.manilatimes.net/2026/12/03/tmt-newswire/globenewswire/beam-global-and-hevo-inc-expand-autonomous-charging-platform-to-robotics-and-autonomous-fleet-operators/2483263",
+        "date": "2026-12-04",
+        "title": "China to humanoid robot makers: Make sure your machines do not romance with users; add ‘one-click’ button to …",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/china-to-humanoid-robot-makers-make-sure-your-machines-do-not-romance-with-users-add-one-click-button-to-/articleshow/136442045.cms",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "China unveils humanoid robot soldier ahead of Zhuhai Airshow 2026; robot wolves demonstrate military capabilities",
+        "url": "https://www.moneycontrol.com/world/china-unveils-humanoid-robot-soldier-ahead-of-zhuhai-airshow-2026-robot-wolves-demonstrate-military-capabilities-article-14095721.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "China unveils life-size military humanoid robot that works with explosive-carrying robot wolves. Watch video",
+        "url": "https://economictimes.indiatimes.com/news/defence/china-unveils-life-size-military-humanoid-robot-that-works-with-explosive-carrying-robot-wolves-watch-video/articleshow/136439905.cms",
         "cat": "기술"
       }
     ]
