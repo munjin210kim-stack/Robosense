@@ -1,46 +1,124 @@
 {
-  "asOfDate": "2026.12.06",
+  "asOfDate": "2026.12.07",
   "fx": {
     "usdkrw": 1320
   },
   "briefing": {
-    "dateLabel": "2026.12.06 (일)",
-    "headline": "미·중 기술 경쟁 심화에 따른 로봇 수출 통제와 글로벌 기업들의 로보틱스 시장 진출 가속화",
-    "summary": "로보틱스 산업은 주요국의 로봇 수출 규제 등 정책적 환경 변화와 함께 완성차 및 가전 기업들의 신규 시장 진입으로 기술 패권 다툼이 가열되고 있습니다.",
+    "dateLabel": "2026.12.07 (월)",
+    "headline": "원격 의료 수술부터 가사 보조 및 군사 영역까지 로봇 기술의 실전 적용 범위가 전방위로 확장되고 있습니다.",
+    "summary": "산업 및 생활 현장에서 첨단 로봇 상용화가 급물살을 타는 가운데 각국의 규제 마련과 글로벌 시장 선점 경쟁도 점차 본격화되는 양상입니다.",
     "points": [
-      "중국이 미국과의 기술 경쟁 심화에 대응하여 로봇 분야에 대한 신규 수출 통제를 전격 시행하며 글로벌 산업 공급망에 파장을 일으키고 있습니다.",
-      "중국의 완경기차 기업 샤오펑이 개발 중인 휴머노이드 로봇의 가격을 자사 전기차와 유사한 수준으로 책정하겠다는 목표를 제시하며 대중화 의지를 보였습니다.",
-      "삼성전자와 LG전자가 기존 스마트폰과 가전 사업을 넘어 미래 휴머노이드 로봇 시장을 선점하기 위해 본격적인 개발 및 출시 준비에 나섰습니다."
+      "상하이에서 원격으로 제어하는 의료 로봇을 활용해 스페인 마드리드에 있는 환자의 종양 절제 수술을 성공적으로 완료했습니다.",
+      "두 발로 보행하며 집안일을 전담하는 첨단 가사 로봇이 실생활 보조 기술로 새롭게 공개되었습니다.",
+      "중국 당국은 휴머노이드 로봇의 과도한 감정 표현이나 돌발 상황을 한 번의 클릭으로 정지시키는 안전 및 윤리 규제 도입을 추진 중입니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-05",
-        "title": "전기차냐 휴머노이드 로봇이냐? 샤오펑, 두 제품 가격 비슷할 것",
-        "url": "https://www.journaldugeek.com/2026/12/05/une-voiture-electrique-ou-un-robot-humanoide-chez-xpeng-ce-sera-a-peu-pres-le-meme-prix/",
+        "date": "2026-12-06",
+        "title": "2027년 인공지능과 로봇에 대체되지 않기 위해 공부해야 할 분야",
+        "url": "https://www.infobae.com/tecno/2026/12/06/que-estudiar-en-2027-para-no-ser-reemplazado-por-la-ia-o-un-robot/",
         "cat": "시장"
       },
       {
+        "date": "2026-12-06",
+        "title": "중국, 방산 전시회에서 휴머노이드 병사 로봇과 군용 외골격 및 수직이착륙기 공개",
+        "url": "https://www.20minutos.es/internacional/china-presenta-robot-soldado-humanoide-exoesqueleto_7070355_0.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "LG 클로이드 로봇: 집안일을 담당할 두 발로 걷는 가사 로봇의 작동 방식",
+        "url": "https://www.abplive.com/technology/lg-cloid-humanoid-robot-know-about-its-features-and-how-will-it-handle-household-chores-3223934",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "스테이튼 아일랜드 치과의사, 임플란트 시술에 'GPS' 역할을 하는 로봇 도입",
+        "url": "https://www.silive.com/news/2026/12/a-staten-island-dentist-uses-a-robot-to-place-implants-he-calls-it-his-gps.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "기존 주방 가전을 대체하며 모든 요리를 단순화하는 닌자의 다기능 주방 로봇",
+        "url": "https://www.ladepeche.fr/2026/12/06/adieu-le-thermomix-les-cuisiniers-se-jettent-sur-ce-robot-multifonction-ninja-qui-simplifie-toutes-les-preparations-13684153.php",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "일론 머스크의 로봇 군대 구상, 가장 야심 찬 계획이자 최대 실수가 될 수도",
+        "url": "https://abc17news.com/money/cnn-business-consumer/2026/12/06/elon-musks-robot-army-would-be-his-most-ambitious-plan-yet-and-maybe-his-biggest-mistake/",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "일론 머스크의 로봇 군대 프로젝트가 안고 있는 치명적인 핵심 문제점",
+        "url": "https://edition.cnn.com/2026/12/06/business/elon-musk-humanoid-robot-problem",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "먹을 수 있는 로봇을 제작한 과학자들, 듣던 대로 기발한 기술 구현",
+        "url": "https://www.sciencealert.com/scientists-built-an-edible-robot-and-its-just-as-weird-as-it-sounds",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "상하이에서 원격 제어하는 의료 로봇으로 마드리드 환자의 종양 수술 성공",
+        "url": "https://okdiario.com/salud/10-000-kilometros-del-quirofano-operan-complejo-tumor-madrid-robot-controlado-desde-shanghai-21333111",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "우엘바랩의 지원으로 농업 현장에서 로봇개의 활용법을 체험한 카르타야 학생들",
+        "url": "https://www.huelvainformacion.es/provincia/alumnado-fp-cartaya-perro-robot-agricultura-huelvalab_0_2008674054.html",
+        "cat": "기술"
+      }
+    ],
+    "global": [
+      {
+        "date": "2026-12-06",
+        "title": "Made-In-India Mizzo Orion Gets Regulatory Clearance, Could Bring Advanced Robotic Surgery Closer To Patients In Small Towns",
+        "url": "https://www.freepressjournal.in/mumbai/made-in-india-mizzo-orion-surgical-robotics-system-launched-in-mumbai-to-expand-advanced-healthcare-beyond-metro-cities",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "IAF fulfilled ‘Sudarshan chakra’ role, prepared for any eventuality: Air Chief Marshal Ashutosh Dixit",
+        "url": "https://zeenews.india.com/india/article-iaf-fulfilled-sudarshan-chakra-role-prepared-for-any-eventuality-air-chief-marshal-ashutosh-dixit-3164057",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "LG CLOiD bipedal home robot to debut at CES 2027: Features, AI technology and launch date",
+        "url": "https://www.businesstoday.in/latest/photo/lg-cloid-bipedal-home-robot-to-debut-at-ces-2027-features-ai-technology-and-launch-date-571346-2026-12-04",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "Osceola Science Charter School students represent at VEX World Championship",
+        "url": "https://www.aroundosceola.com/news/osceola-science-charter-school-students-represent-vex-world-championship-0",
+        "cat": "경쟁"
+      },
+      {
         "date": "2026-12-05",
-        "title": "미·중 기술 패권 경쟁 심화 속 중국, 새로운 로봇 수출 통제 시행",
-        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/china-imposes-new-robot-export-controls-as-tech-rivalry-with-us-intensifies",
+        "title": "China wants humanoid robots to have a one-click off switch for emotions",
+        "url": "https://thenextweb.com/news/china-humanoid-robot-ethics-standard-one-click-emotional-switch",
         "cat": "정책"
       },
       {
         "date": "2026-12-05",
-        "title": "인공지능과 기술적 역설을 해학적으로 다룬 크로자의 모놀로그",
-        "url": "https://www.ilfattoquotidiano.it/2026/12/05/crozza-monologo-intelligenza-artificiale-paradossi-video/8593841/",
-        "cat": "기술"
+        "title": "Continental Controls signs $500,000 UGV deal with Micropolis Robotics",
+        "url": "https://scanx.trade/stock-market-news/companies/continental-controls-signs-500-000-ugv-deal-micropolis-robotics/58031607",
+        "cat": "시장"
       },
       {
         "date": "2026-12-05",
-        "title": "놀라운 먼지 흡입 성능의 로봇 청소기, 120파운드 할인 판매",
-        "url": "https://www.coventrytelegraph.net/whats-on/shopping/robot-vacuum-leaves-users-in-35010080",
-        "cat": "시장"
-      }
-    ],
-    "global": [
+        "title": "Beijing’s robot dog crackdown should be a wake-up call for America",
+        "url": "https://nypost.com/2026/12/05/opinion/beijings-robot-dog-crackdown-should-be-a-wake-up-call-for-america/",
+        "cat": "정책"
+      },
       {
         "date": "2026-12-04",
         "title": "Delivery robots are learning sidewalk manners",
@@ -58,48 +136,6 @@
         "title": "FOFO Enters Embodied AI and Robotics Market with Up to US$3.0 Million Robot Training Data Agreement",
         "url": "https://www.manilatimes.net/2026/12/05/tmt-newswire/pr-newswire/fofo-enters-embodied-ai-and-robotics-market-with-up-to-us30-million-robot-training-data-agreement/2484042",
         "cat": "시장"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "'My Heart Is Full Of Pride': Madhuri Dixit Nene's Son's Startup Bags Investment From Y Combinator",
-        "url": "https://www.ndtvprofit.com/technology/my-heart-is-full-of-pride-madhuri-dixit-nenes-sons-startup-bags-investment-from-y-combinator-12419077",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "Turkey pledges $30 billion for AI, tech by 2030: What to know",
-        "url": "https://www.al-monitor.com/originals/2026/12/turkey-pledges-30-billion-ai-tech-2030-what-know",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "China’s new robotics export controls will harm US innovation, analysts warn",
-        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/04/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "Beyond Smartphones & Appliances! Samsung & LG Eye Humanoid Robot Debuts At CES 2027",
-        "url": "https://www.freepressjournal.in/tech/beyond-smartphones-appliances-samsung-lg-eye-humanoid-robot-debuts-at-ces-2027",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "Meet the Indian-origin high school student in Texas who started a robotics nonprofit in 2024; in just over two years, Aahana Basappa's initiative has reached more than 4,000 children across 11 countri",
-        "url": "https://timesofindia.indiatimes.com/world/us/meet-the-indian-origin-high-school-student-in-texas-who-started-a-robotics-nonprofit-in-2024-in-just-over-two-years-aahana-basappas-initiative-has-reached-more-than-4000-children-across-11-countries/articleshow/136448615.cms",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "WIS Robotics Club prepares to compete in Shrewsbury",
-        "url": "https://www.masslive.com/westfieldnews/2026/12/wis-robotics-club-prepares-to-compete-in-shrewsbury.html",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "India must move early on physical ai and robotics to build deep",
-        "url": "https://www.lokmattimes.com/technology/india-must-move-early-on-physical-ai-and-robotics-to-build-deep-tech-edge-meity-secretary-a001-w02/",
-        "cat": "정책"
       }
     ]
   }
