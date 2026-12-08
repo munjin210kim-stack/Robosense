@@ -1,141 +1,141 @@
 {
-  "asOfDate": "2026.12.07",
+  "asOfDate": "2026.12.08",
   "fx": {
-    "usdkrw": 1320
+    "usdkrw": 1312
   },
   "briefing": {
-    "dateLabel": "2026.12.07 (월)",
-    "headline": "원격 의료 수술부터 가사 보조 및 군사 영역까지 로봇 기술의 실전 적용 범위가 전방위로 확장되고 있습니다.",
-    "summary": "산업 및 생활 현장에서 첨단 로봇 상용화가 급물살을 타는 가운데 각국의 규제 마련과 글로벌 시장 선점 경쟁도 점차 본격화되는 양상입니다.",
+    "dateLabel": "2026.12.08 (화)",
+    "headline": "로보틱스 산업이 의료와 유통 현장 도입 확대 및 오픈소스 인공지능 기술 발전에 힘입어 영역을 확장하고 있습니다.",
+    "summary": "글로벌 로보틱스 시장은 인공지능 기술 결합을 통한 의료 및 서비스 현장 보급과 더불어 핵심 부품 특허 확보 등 기술 경쟁이 심화되는 추세입니다.",
     "points": [
-      "상하이에서 원격으로 제어하는 의료 로봇을 활용해 스페인 마드리드에 있는 환자의 종양 절제 수술을 성공적으로 완료했습니다.",
-      "두 발로 보행하며 집안일을 전담하는 첨단 가사 로봇이 실생활 보조 기술로 새롭게 공개되었습니다.",
-      "중국 당국은 휴머노이드 로봇의 과도한 감정 표현이나 돌발 상황을 한 번의 클릭으로 정지시키는 안전 및 윤리 규제 도입을 추진 중입니다."
+      "스피릿 에이아이가 로봇 학습 데이터의 활용도를 극대화하는 신규 오픈소스 소프트웨어를 공개하여 로봇 개발 효율을 높였습니다.",
+      "프랑스 니스 의과대학에서 의대생 교육을 위해 인공지능 기반 환자 로봇을 실습용으로 도입하여 테스트를 진행하고 있습니다.",
+      "솔리디온 테크놀로지가 로봇과 드론 및 인공지능 데이터 센터 산업에 활용되는 새로운 실리콘 음극재 기술의 미국 특허를 취득했습니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-06",
-        "title": "2027년 인공지능과 로봇에 대체되지 않기 위해 공부해야 할 분야",
-        "url": "https://www.infobae.com/tecno/2026/12/06/que-estudiar-en-2027-para-no-ser-reemplazado-por-la-ia-o-un-robot/",
+        "date": "2026-12-07",
+        "title": "청소 마니아들도 놀란 고성능 로봇 청소기, 아마존서 한정 특가 판매",
+        "url": "https://www.leparisien.fr/guide-shopping/maison/electromenager/les-accros-du-menage-nen-reviennent-pas-cet-aspirateur-robot-laveur-ultra-performant-est-a-prix-brade-sur-amazon-pendant-quelques-heures-07-12-2026-UNFQTWGUHNE5TGJ3Y7JV6T5KOA.php",
         "cat": "시장"
       },
       {
-        "date": "2026-12-06",
-        "title": "중국, 방산 전시회에서 휴머노이드 병사 로봇과 군용 외골격 및 수직이착륙기 공개",
-        "url": "https://www.20minutos.es/internacional/china-presenta-robot-soldado-humanoide-exoesqueleto_7070355_0.html",
-        "cat": "기술"
+        "date": "2026-12-07",
+        "title": "말레이시아, 실종된 MH370 여객기 수색 재개 명령",
+        "url": "https://www.quotidiano.net/esteri/volo-mh370-la-malesia-ordina-nuove-ricerche-per-risolvere-il-piu-grande-mistero-nella-storia-dellaviazione-b96b468c",
+        "cat": "정책"
       },
       {
-        "date": "2026-12-06",
-        "title": "LG 클로이드 로봇: 집안일을 담당할 두 발로 걷는 가사 로봇의 작동 방식",
-        "url": "https://www.abplive.com/technology/lg-cloid-humanoid-robot-know-about-its-features-and-how-will-it-handle-household-chores-3223934",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-06",
-        "title": "스테이튼 아일랜드 치과의사, 임플란트 시술에 'GPS' 역할을 하는 로봇 도입",
-        "url": "https://www.silive.com/news/2026/12/a-staten-island-dentist-uses-a-robot-to-place-implants-he-calls-it-his-gps.html",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-06",
-        "title": "기존 주방 가전을 대체하며 모든 요리를 단순화하는 닌자의 다기능 주방 로봇",
-        "url": "https://www.ladepeche.fr/2026/12/06/adieu-le-thermomix-les-cuisiniers-se-jettent-sur-ce-robot-multifonction-ninja-qui-simplifie-toutes-les-preparations-13684153.php",
+        "date": "2026-12-07",
+        "title": "콜로라도 시티 마켓의 새 직원, 재고 관리 로봇 탈리",
+        "url": "https://www.aspentimes.com/news/colorado-city-market-tally-robot-employee/",
         "cat": "시장"
       },
       {
-        "date": "2026-12-06",
-        "title": "일론 머스크의 로봇 군대 구상, 가장 야심 찬 계획이자 최대 실수가 될 수도",
-        "url": "https://abc17news.com/money/cnn-business-consumer/2026/12/06/elon-musks-robot-army-would-be-his-most-ambitious-plan-yet-and-maybe-his-biggest-mistake/",
+        "date": "2026-12-07",
+        "title": "다림질이 쉬워진다: 세코텍 마네킹 로봇, 건조부터 다림질까지 수행",
+        "url": "https://www.20minutos.es/ofertas-descuentos/planchar-nunca-antes-habia-sido-tan-facil-este-robot-maniqui-cecotec-seca-plancha-por-ti_7070086_0.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "스피릿 AI, 로봇 학습 데이터 효율 높이는 스피릿 v1.8 오픈소스 공개",
+        "url": "https://interestingengineering.com/ai-robotics/spirit-ai-open-sources-spirit-v1-8",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "원격 존재감 로봇 테디, 아픈 학생들의 원격 수업 참여 지원",
+        "url": "https://www.ouest-france.fr/education/haut-rhin-en-convalescence-les-eleves-malades-peuvent-suivre-les-cours-a-distance-grace-a-un-robot-appele-ted-i-06edd944-f244-11f1-8acf-855600396791",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "폐암 추적 의료용 로봇 이온, 성능 향상 위한 신규 지원 확보",
+        "url": "https://www.paris-normandie.fr/id764853/article/2026-12-07/fondation-charles-nicolle-un-coup-de-pouce-pour-le-robot-ion-qui-traque-le",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "프랑스 니스 의대, 의대생 수련용 인공지능 환자 로봇 도입 실습",
+        "url": "https://www.nicematin.com/sante/medecine-a-nice-un-robot-patient-dope-a-l-ia-teste-pour-former-les-etudiants-10771569",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "실리콘밸리와 중국 '로봇 밸리'의 긴밀한 연결 고리",
+        "url": "https://www.latimes.com/business/story/2026-12-07/how-silicon-valley-is-tethered-to-chinas-robot-valley",
         "cat": "경쟁"
       },
       {
-        "date": "2026-12-06",
-        "title": "일론 머스크의 로봇 군대 프로젝트가 안고 있는 치명적인 핵심 문제점",
-        "url": "https://edition.cnn.com/2026/12/06/business/elon-musk-humanoid-robot-problem",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-06",
-        "title": "먹을 수 있는 로봇을 제작한 과학자들, 듣던 대로 기발한 기술 구현",
-        "url": "https://www.sciencealert.com/scientists-built-an-edible-robot-and-its-just-as-weird-as-it-sounds",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-06",
-        "title": "상하이에서 원격 제어하는 의료 로봇으로 마드리드 환자의 종양 수술 성공",
-        "url": "https://okdiario.com/salud/10-000-kilometros-del-quirofano-operan-complejo-tumor-madrid-robot-controlado-desde-shanghai-21333111",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-06",
-        "title": "우엘바랩의 지원으로 농업 현장에서 로봇개의 활용법을 체험한 카르타야 학생들",
-        "url": "https://www.huelvainformacion.es/provincia/alumnado-fp-cartaya-perro-robot-agricultura-huelvalab_0_2008674054.html",
-        "cat": "기술"
+        "date": "2026-12-07",
+        "title": "중국 최대 에어쇼에서 공개된 주요 기술 및 모빌리티 제품",
+        "url": "https://www.bangkokpost.com/world/3368001/whats-on-view-at-chinas-biggest-air-show",
+        "cat": "시장"
       }
     ],
     "global": [
       {
-        "date": "2026-12-06",
-        "title": "Made-In-India Mizzo Orion Gets Regulatory Clearance, Could Bring Advanced Robotic Surgery Closer To Patients In Small Towns",
-        "url": "https://www.freepressjournal.in/mumbai/made-in-india-mizzo-orion-surgical-robotics-system-launched-in-mumbai-to-expand-advanced-healthcare-beyond-metro-cities",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-06",
-        "title": "IAF fulfilled ‘Sudarshan chakra’ role, prepared for any eventuality: Air Chief Marshal Ashutosh Dixit",
-        "url": "https://zeenews.india.com/india/article-iaf-fulfilled-sudarshan-chakra-role-prepared-for-any-eventuality-air-chief-marshal-ashutosh-dixit-3164057",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-06",
-        "title": "LG CLOiD bipedal home robot to debut at CES 2027: Features, AI technology and launch date",
-        "url": "https://www.businesstoday.in/latest/photo/lg-cloid-bipedal-home-robot-to-debut-at-ces-2027-features-ai-technology-and-launch-date-571346-2026-12-04",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-06",
-        "title": "Osceola Science Charter School students represent at VEX World Championship",
-        "url": "https://www.aroundosceola.com/news/osceola-science-charter-school-students-represent-vex-world-championship-0",
+        "date": "2026-12-07",
+        "title": "Beyond humanoids: China’s military robotics ambitions",
+        "url": "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/",
         "cat": "경쟁"
       },
       {
-        "date": "2026-12-05",
-        "title": "China wants humanoid robots to have a one-click off switch for emotions",
-        "url": "https://thenextweb.com/news/china-humanoid-robot-ethics-standard-one-click-emotional-switch",
+        "date": "2026-12-07",
+        "title": "Malaysia renews search for MH370 aircraft over 12 years after disappearance",
+        "url": "https://www.business-standard.com/world-news/malaysia-renews-search-for-mh370-aircraft-over-12-years-after-disappearance-126120700682_1.html",
         "cat": "정책"
       },
       {
-        "date": "2026-12-05",
-        "title": "Continental Controls signs $500,000 UGV deal with Micropolis Robotics",
-        "url": "https://scanx.trade/stock-market-news/companies/continental-controls-signs-500-000-ugv-deal-micropolis-robotics/58031607",
+        "date": "2026-12-07",
+        "title": "Greece Invest Ahead: The new €20 billion investment roadmap and the sectors being prioritised",
+        "url": "https://en.protothema.gr/2026/12/07/greece-invest-ahead-the-new-e20-billion-investment-roadmap-and-the-sectors-being-prioritised/",
         "cat": "시장"
       },
       {
-        "date": "2026-12-05",
-        "title": "Beijing’s robot dog crackdown should be a wake-up call for America",
-        "url": "https://nypost.com/2026/12/05/opinion/beijings-robot-dog-crackdown-should-be-a-wake-up-call-for-america/",
-        "cat": "정책"
+        "date": "2026-12-07",
+        "title": "Xpeng targets global expansion with five new models in 2027",
+        "url": "https://www.manilatimes.net/2026/12/08/fast-times/xpeng-targets-global-expansion-with-five-new-models-in-2027/2484736",
+        "cat": "경쟁"
       },
       {
-        "date": "2026-12-04",
-        "title": "Delivery robots are learning sidewalk manners",
-        "url": "https://www.foxnews.com/tech/delivery-robots-learning-sidewalk-manners",
+        "date": "2026-12-07",
+        "title": "China showcases military might at Zhuhai air show amid US rivalry, COMAC bags orders for 200-plus jets",
+        "url": "https://www.firstpost.com/world/china-showcases-military-might-at-zhuhai-air-show-amid-us-rivalry-comac-bags-orders-for-200-plus-jets-14065085.html",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "NIT Srinagar, GCW MA Road conclude week-long Psy-STEM training programme in Uri",
+        "url": "https://www.greaterkashmir.com/kashmir/nit-srinagar-gcw-ma-road-conclude-week-long-psy-stem-training-programme-in-uri-12874764",
         "cat": "기술"
       },
       {
-        "date": "2026-12-04",
-        "title": "powered robotics factory in Huntsville, with two more to follow",
-        "url": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/",
+        "date": "2026-12-07",
+        "title": "Tesla shares crash, SpaceX jump after merger talks collapse: What does it mean for Musk's business empire and investors?",
+        "url": "https://www.livemint.com/market/stock-market-news/tesla-shares-crash-spacex-jump-after-merger-talks-collapse-what-does-it-mean-for-musks-business-empire-and-investors-11796650746429.html",
         "cat": "시장"
       },
       {
-        "date": "2026-12-04",
-        "title": "FOFO Enters Embodied AI and Robotics Market with Up to US$3.0 Million Robot Training Data Agreement",
-        "url": "https://www.manilatimes.net/2026/12/05/tmt-newswire/pr-newswire/fofo-enters-embodied-ai-and-robotics-market-with-up-to-us30-million-robot-training-data-agreement/2484042",
-        "cat": "시장"
+        "date": "2026-12-07",
+        "title": "An Indian-American CEO of an Eric Trump-backed robotics startup is being sued by his former co-founder, who alleges he was fired after raising concerns over a $4.6 million company loan to the CEO",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/an-indian-american-ceo-of-an-eric-trump-backed-robotics-startup-is-being-sued-by-his-former-co-founder-who-alleges-he-was-fired-after-raising-concerns-over-a-4-6-million-company-loan-to-the-ceo/articleshow/136529796.cms",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "Dramatic Update Announced in Hunt for Missing Flight MH370",
+        "url": "https://www.thedailybeast.com/dramatic-update-announced-in-hunt-for-missing-malaysia-airlines-flight-mh370",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "Solidion Technology (NASDAQ: STI) Granted a New US Patent on a Silane-free Silicon Anode Technology for the Space, Drone, AI Data Center and Robotics Industry",
+        "url": "https://www.prnewswire.co.uk/news-releases/solidion-technology-nasdaq-sti-granted-a-new-us-patent-on-a-silane-free-silicon-anode-technology-for-the-space-drone-ai-data-center-and-robotics-industry-302958714.html",
+        "cat": "기술"
       }
     ]
   }
