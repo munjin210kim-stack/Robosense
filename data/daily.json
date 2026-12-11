@@ -1,105 +1,141 @@
 {
-  "asOfDate": "2026.12.10",
+  "asOfDate": "2026.12.11",
   "fx": {
-    "usdkrw": 1319
+    "usdkrw": 1322
   },
   "briefing": {
-    "dateLabel": "2026.12.10 (목)",
-    "headline": "자율주행 로봇 수술과 공장 자동화 혁신 기술이 로보틱스 산업 전반으로 급격히 확산되고 있습니다.",
-    "summary": "최근 로보틱스 시장은 의료, 물류, 가정용 가전에 이르기까지 첨단 인공지능과 제어 기술을 결합하여 실생활 및 산업 현장의 효율성을 극대화하고 있습니다.",
+    "dateLabel": "2026.12.11 (금)",
+    "headline": "글로벌 테크 기업들의 인공지능 로보틱스 인수합병과 가정을 겨냥한 지능형 로봇 개발이 본격화되고 있습니다.",
+    "summary": "생성형 인공지능과 로봇 기술의 결합이 가속화되면서 산업용 물류 자동화부터 가정용 서비스 로봇까지 활용 영역이 크게 확장되는 추세입니다.",
     "points": [
-      "자율주행 로봇이 선별한 정자를 통해 첫 아기가 탄생하며 난임 치료 분야에서 로봇 기술의 새로운 가능성을 열었습니다.",
-      "킬로나 종합병원에서는 로봇 수술 기술을 적극 활용하여 수술 정확도를 높이고 환자들의 회복 기간을 단축하고 있습니다.",
-      "세계적인 인공지능 연구원 출신들이 설립한 스타트업이 대규모 투자를 유치하며 공장 자동화 시장의 혁신을 주도하고 있습니다."
+      "애플이 오는 2027년 출시를 목표로 스마트홈 시장을 겨냥한 가정용 로봇 제품을 준비하고 있는 것으로 알려졌습니다.",
+      "40가지 이상의 복잡한 집안일을 스스로 판단하여 수행할 수 있는 지능형 로봇 제어 기술이 새로 공개되었습니다.",
+      "생성형 인공지능 개발사인 블랙 포레스트 랩스가 미믹 로보틱스를 인수하며 산업용 로봇과 실물 인공지능 분야로 사업 영역을 확장했습니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-09",
-        "title": "치크토와가의 마운트 칼바리 묘지, 로봇 잔디깎이 도입",
-        "url": "https://buffalonews.com/news/local/business/article_88c853f4-111f-47ab-ac71-b8879820fac2.html",
+        "date": "2026-12-10",
+        "title": "로봇, 광학 조직 스캔서 인간 작업자보다 안정적으로 탐침 유지",
+        "url": "https://medicalxpress.com/news/2026-12-robot-probe-steadier-human-optical.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "중국, 군용 휴머노이드 로봇 병사 개발 추진",
+        "url": "https://www.hurriyet.com.tr/dunya/cin-insansi-robot-asker-pesinde-43409889",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "수로에서 오리너구리 DNA 탐지하는 신개념 로봇 기술 개발",
+        "url": "https://phys.org/news/2026-12-robot-tech-platypus-dna-waterways.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "40가지 이상의 집안일을 수행할 수 있는 AI 로봇 뇌 개발",
+        "url": "https://www.foxnews.com/tech/ai-robot-brain-handle-40-household-tasks",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "애플의 2027년 신제품은 아이폰도 맥도 아닌 가정용 로봇",
+        "url": "https://www.presse-citron.net/un-tout-nouveau-produit-apple-pourrait-arriver-en-2027-ce-nest-ni-un-iphone-ni-un-mac-mais-un-robot-pour-la-maison/",
         "cat": "시장"
       },
       {
-        "date": "2026-12-09",
-        "title": "2026년 최고의 정원 및 잔디 관리 선물 추천 목록",
-        "url": "https://lifehacker.com/home/the-best-gardening-and-lawn-care-gifts-in-2026",
+        "date": "2026-12-10",
+        "title": "텍사스 오스틴 주택가에 등장한 아마존 배송 로봇 현장 영상",
+        "url": "https://www.fox4news.com/news/amazon-delivery-robot-austin-texas-neighborhood-video",
         "cat": "시장"
       },
       {
-        "date": "2026-12-09",
-        "title": "50대 이후 손쉽게 유리를 닦는 방법: 2026년 12월 추천 창문 청소 로봇",
-        "url": "https://www.parismatch.com/guide-shopping/fini-systeme-d-passe-50-ans-offrez-vous-robot-laveur-vitres-en-decembre-2026-6Pd8ME2JGStgro0P9WYW7S",
-        "cat": "시장"
+        "date": "2026-12-10",
+        "title": "모스크바 연극 무대에 등장한 인공지능 휴머노이드 악당 로봇",
+        "url": "https://www.clarin.com/internacional/teatro-ia-robot-humanoide-villano-protagonista-moscu_0_0V2ZR6VVYr.html",
+        "cat": "기술"
       },
       {
-        "date": "2026-12-09",
-        "title": "로보락 Qrevo 2 Pro 리뷰: 흥행이 기대되는 가성비 뛰어난 로봇 청소기",
-        "url": "https://www.larazon.es/tecnologia-consumo/analisis/roborock-qrevo-2-pro-analisis-perfecta-calidad-precio-robot-aspirador-apunta-exito-ventas_202612096b184936cbdd9a279d94cf93.html",
+        "date": "2026-12-10",
+        "title": "유명 스트리머 아이쇼스피드, 달리기 대결서 중국 로봇 따돌려",
+        "url": "https://www.tmz.com/2026/12/10/ishowspeed-races-robot-in-china/",
         "cat": "경쟁"
       },
       {
-        "date": "2026-12-09",
-        "title": "유리 얼룩 걱정 끝, 90유로 미만 가격으로 인기를 끌고 있는 창문 청소 로봇",
-        "url": "https://www.20minutes.fr/guide-achat/guide-achat-bon-plan-cdiscount/4268723-20261209-fini-traces-vitres-robot-laveur-vitre-moins-90-modele-tout-monde-arrache",
+        "date": "2026-12-10",
+        "title": "아이로봇 창업자 콜린 앵글 \"휴머노이드 제조사들의 방향성은 틀렸다\"",
+        "url": "https://www.techradar.com/science/robotics/im-trying-to-build-technology-that-helps-people-matter-more-again-colin-angle-on-why-the-humanoid-robot-makers-have-it-all-wrong",
         "cat": "시장"
       },
       {
-        "date": "2026-12-09",
-        "title": "긱플러스의 로보셔틀 하이퍼, 높은 처리량과 공간 효율성으로 IFOY 어워드 2027 파이널리스트 선정",
-        "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/globenewswire/geekplus-roboshuttle-hyper-named-ifoy-award-2027-finalist-highlighting-high-throughput-in-a-compact-footprint/2487111",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "인공지능을 활용하는 다이슨 로봇 청소기, 2026년 프랑스 소비자들의 선택 받아",
-        "url": "https://www.bfmtv.com/tech/bons-plans/il-utilise-l-ia-voici-l-aspirateur-robot-dyson-que-des-centaines-de-francais-ont-deja-adopte-pour-l-annee-2026_AB-202612090005.html",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "고물로 63대의 로봇 아들을 직접 제작한 중국 농부의 이야기",
-        "url": "https://www.ndtvprofit.com/technology/this-chinese-farmer-has-63-sons-and-every-one-of-them-is-a-robot-he-built-from-scrap-12441561",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "킬로나 종합병원, 로봇 수술 도입으로 환자들의 빠른 회복 지원",
-        "url": "https://globalnews.ca/news/12185045/kelowna-general-hospital-robotic-surgery/",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "바이비스, 자율주행 로봇이 선별한 정자로 첫 아기 탄생 발표",
-        "url": "https://thenextweb.com/news/baibys-sperm-selection-robot-first-baby",
+        "date": "2026-12-10",
+        "title": "그림 그리고 인력거 끄는 로봇 63대 제작한 중국의 '로봇 아빠'",
+        "url": "https://www.ndtv.com/offbeat/chinas-robot-dad-builds-63-robots-that-can-paint-climb-walls-pull-rickshaws-12446929",
         "cat": "기술"
       }
     ],
     "global": [
       {
-        "date": "2026-12-09",
-        "title": "Geekplus RoboShuttle Hyper Named IFOY AWARD 2027 Finalist, Highlighting High Throughput in a Compact Footprint",
-        "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/globenewswire/geekplus-roboshuttle-hyper-named-ifoy-award-2027-finalist-highlighting-high-throughput-in-a-compact-footprint/2487111",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "Hyperhands Debuts World-First Pin-Free Tendon-Driven F1 Dexterous Hand at GITEX Global 2026, Bringing Commercial Orders and Global Ambitions to Dubai",
-        "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/pr-newswire/hyperhands-debuts-world-first-pin-free-tendon-driven-f1-dexterous-hand-at-gitex-global-2026-bringing-commercial-orders-and-global-ambitions-to-dubai/2487105",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "From Fintech to Industrial Robotics: Vladimir Sadkov on Why Risk Must Be Designed Into Technology Businesses",
-        "url": "https://techbullion.com/from-fintech-to-industrial-robotics-vladimir-sadkov-on-why-risk-must-be-designed-into-technology-businesses/",
+        "date": "2026-12-10",
+        "title": "FLUX maker Black Forest Labs moves into factory robots with Mimic deal",
+        "url": "https://thenextweb.com/news/black-forest-labs-mimic-robotics-acquisition-nine-figure",
         "cat": "시장"
       },
       {
-        "date": "2026-12-09",
-        "title": "Former NVIDIA, Google Brain, and Meta researchers launch Reflection Robotics with $12M in funding to reinvent factory automation",
-        "url": "https://techstartups.com/2026/12/09/former-nvidia-google-brain-and-meta-researchers-launch-reflection-robotics-with-12m-in-funding-to-reinvent-factory-automation/",
+        "date": "2026-12-10",
+        "title": "term defence partner\": PM Modi offers India's co",
+        "url": "https://www.tribuneindia.com/news/world/reliable-long-term-defence-partner-pm-modi-offers-indias-co-development-co-production-push-to-czech-republic/",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Slip Robotics raises $60M in Series C to automate heavy freight movement and eliminate forklifts",
+        "url": "https://techstartups.com/2026/12/10/slip-robotics-raises-60m-in-series-c-to-automate-heavy-freight-movement-and-eliminate-forklifts/",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "'I’m trying to build technology that helps people matter more again': Colin Angle on why the humanoid robot makers have it all wrong",
+        "url": "https://www.techradar.com/science/robotics/im-trying-to-build-technology-that-helps-people-matter-more-again-colin-angle-on-why-the-humanoid-robot-makers-have-it-all-wrong",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Black Forest acquires frontier robotics lab Mimic to build next",
+        "url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
         "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Elon Musk predicts ‘universal epic income’ from AI, robots in decade",
+        "url": "https://www.thenews.com.pk/latest/1427152-elon-musk-predicts-universal-epic-income-from-ai-robots-in-decade",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "FF Robotics (FFR) Completes First Industrial Ecosystem Order and Delivery of All New Futurist Ultra to Hodge Industrial Technologies and Signs FF Par Agreement",
+        "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/pr-newswire/ff-robotics-ffr-completes-first-industrial-ecosystem-order-and-delivery-of-all-new-futurist-ultra-to-hodge-industrial-technologies-and-signs-ff-par-agreement/2487782",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy",
+        "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/globenewswire/xpeng-establishes-hong-kong-rd-centre-for-physical-ai-research-poised-to-be-its-largest-international-rd-centre-and-to-accelerate-global-strategy/2487773",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Pudu Robotics Debuts Upgraded PUDU D9 Humanoid, Showcases Multi-Robot \"Smart Mall\" at GITEX GLOBAL 2026",
+        "url": "https://www.prnewswire.co.uk/news-releases/pudu-robotics-debuts-upgraded-pudu-d9-humanoid-showcases-multi-robot-smart-mall-at-gitex-global-2026-302963121.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Black Forest Labs Acquires mimic robotics To Unite Frontier AI Research And Real-World Robot Deployment",
+        "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/globenewswire/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment/2487434",
+        "cat": "시장"
       }
     ]
   }
