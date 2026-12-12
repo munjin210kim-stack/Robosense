@@ -1,140 +1,128 @@
 {
-  "asOfDate": "2026.12.11",
+  "asOfDate": "2026.12.12",
   "fx": {
-    "usdkrw": 1322
+    "usdkrw": 1326
   },
   "briefing": {
-    "dateLabel": "2026.12.11 (금)",
-    "headline": "글로벌 테크 기업들의 인공지능 로보틱스 인수합병과 가정을 겨냥한 지능형 로봇 개발이 본격화되고 있습니다.",
-    "summary": "생성형 인공지능과 로봇 기술의 결합이 가속화되면서 산업용 물류 자동화부터 가정용 서비스 로봇까지 활용 영역이 크게 확장되는 추세입니다.",
+    "dateLabel": "2026.12.12 (토)",
+    "headline": "로보틱스 산업이 국방 및 의료 분야 대규모 투자와 더불어 생활 도우미 및 재난 대응 로봇으로 영역을 넓혀가고 있습니다.",
+    "summary": "글로벌 로봇 시장에서는 자율주행 물류와 의료용 로봇 분야에 대형 수주 및 투자가 활발히 이어지는 가운데, 실생활 서비스와 신개념 기술 개발이 가속화되고 있습니다.",
     "points": [
-      "애플이 오는 2027년 출시를 목표로 스마트홈 시장을 겨냥한 가정용 로봇 제품을 준비하고 있는 것으로 알려졌습니다.",
-      "40가지 이상의 복잡한 집안일을 스스로 판단하여 수행할 수 있는 지능형 로봇 제어 기술이 새로 공개되었습니다.",
-      "생성형 인공지능 개발사인 블랙 포레스트 랩스가 미믹 로보틱스를 인수하며 산업용 로봇과 실물 인공지능 분야로 사업 영역을 확장했습니다."
+      "마이애미에서 테슬라 사이버캡 출시 이후 이용자들의 긴 대기 시간이 보고되며 높은 초기 관심과 운용 과제를 동시에 드러냈습니다.",
+      "재난 구호 현장에 투입해 인명을 구할 수 있는 식용 소재의 구르는 로봇 기술이 새로 선보였습니다.",
+      "카네기 로보틱스가 미국 육군으로부터 6억 6백만 달러 규모의 자율주행 물류 차량 개발 사업을 수주했습니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-10",
-        "title": "로봇, 광학 조직 스캔서 인간 작업자보다 안정적으로 탐침 유지",
-        "url": "https://medicalxpress.com/news/2026-12-robot-probe-steadier-human-optical.html",
+        "date": "2026-12-11",
+        "title": "우리가 가장 좋아하는 로봇 청소기 제조사, 영화 월-E의 이브를 닮은 휴머노이드 로봇 도우미 티저 공개",
+        "url": "https://www.cnet.com/tech/computing/matic-teases-humanoid-robot-helper-droid/",
         "cat": "기술"
       },
       {
-        "date": "2026-12-10",
-        "title": "중국, 군용 휴머노이드 로봇 병사 개발 추진",
-        "url": "https://www.hurriyet.com.tr/dunya/cin-insansi-robot-asker-pesinde-43409889",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "수로에서 오리너구리 DNA 탐지하는 신개념 로봇 기술 개발",
-        "url": "https://phys.org/news/2026-12-robot-tech-platypus-dna-waterways.html",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "40가지 이상의 집안일을 수행할 수 있는 AI 로봇 뇌 개발",
-        "url": "https://www.foxnews.com/tech/ai-robot-brain-handle-40-household-tasks",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "애플의 2027년 신제품은 아이폰도 맥도 아닌 가정용 로봇",
-        "url": "https://www.presse-citron.net/un-tout-nouveau-produit-apple-pourrait-arriver-en-2027-ce-nest-ni-un-iphone-ni-un-mac-mais-un-robot-pour-la-maison/",
+        "date": "2026-12-11",
+        "title": "앤커 옴니 E28 로봇 청소기, 크리스마스 세일로 570달러 최저가 기록",
+        "url": "https://9to5toys.com/2026/12/11/anker-omni-e28-robot-with-detachable-deep-cleaner-christmas-sale/",
         "cat": "시장"
       },
       {
-        "date": "2026-12-10",
-        "title": "텍사스 오스틴 주택가에 등장한 아마존 배송 로봇 현장 영상",
-        "url": "https://www.fox4news.com/news/amazon-delivery-robot-austin-texas-neighborhood-video",
+        "date": "2026-12-11",
+        "title": "마이애미에서 테슬라 사이버캡 출시 후 긴 대기 시간 보고돼",
+        "url": "https://www.theverge.com/transportation/1055195/long-wait-times-reported-after-launch-of-tesla-cybercab-in-miami",
         "cat": "시장"
       },
       {
-        "date": "2026-12-10",
-        "title": "모스크바 연극 무대에 등장한 인공지능 휴머노이드 악당 로봇",
-        "url": "https://www.clarin.com/internacional/teatro-ia-robot-humanoide-villano-protagonista-moscu_0_0V2ZR6VVYr.html",
+        "date": "2026-12-11",
+        "title": "음바페의 축구화가 숨기고 있는 기술",
+        "url": "https://www.sport.es/es/noticias/real-madrid/botas-mbappe-on-desarrollo-137398253",
         "cat": "기술"
       },
       {
-        "date": "2026-12-10",
-        "title": "유명 스트리머 아이쇼스피드, 달리기 대결서 중국 로봇 따돌려",
-        "url": "https://www.tmz.com/2026/12/10/ishowspeed-races-robot-in-china/",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "아이로봇 창업자 콜린 앵글 \"휴머노이드 제조사들의 방향성은 틀렸다\"",
-        "url": "https://www.techradar.com/science/robotics/im-trying-to-build-technology-that-helps-people-matter-more-again-colin-angle-on-why-the-humanoid-robot-makers-have-it-all-wrong",
+        "date": "2026-12-11",
+        "title": "습건식 스틱 청소기 대 로봇 청소기? 청소 시간을 바꿔놓을 차이점 분석",
+        "url": "https://www.hindustantimes.com/technology/wetdry-stick-vacuum-or-robot-vacuum-the-difference-could-change-how-much-time-you-spend-cleaning-101797011753468.html",
         "cat": "시장"
       },
       {
-        "date": "2026-12-10",
-        "title": "그림 그리고 인력거 끄는 로봇 63대 제작한 중국의 '로봇 아빠'",
-        "url": "https://www.ndtv.com/offbeat/chinas-robot-dad-builds-63-robots-that-can-paint-climb-walls-pull-rickshaws-12446929",
+        "date": "2026-12-11",
+        "title": "폴아웃 시즌 3 티저 공개, 2027년 개봉일과 상징적인 악당 등장",
+        "url": "https://www.inverse.com/entertainment/fallout-season-3-teaser-liberty-prime",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "재난 현장에서 인명을 구할 수 있는 식용 구르기 로봇 개발",
+        "url": "https://www.diariocordoba.com/tendencias21/2026/12/11/robot-comestible-rodante-salvar-vidas-137406497.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "로보락 사로스 20 테스트: 로봇 청소·물걸레 겸용 제품 종합 평가",
+        "url": "https://www.20minutes.fr/guide-achat/guide-maison/4269508-20261211-test-roborock-saros-20-avis-complet-robot-aspirateur-laveur",
         "cat": "기술"
       }
     ],
     "global": [
       {
-        "date": "2026-12-10",
-        "title": "FLUX maker Black Forest Labs moves into factory robots with Mimic deal",
-        "url": "https://thenextweb.com/news/black-forest-labs-mimic-robotics-acquisition-nine-figure",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "term defence partner\": PM Modi offers India's co",
-        "url": "https://www.tribuneindia.com/news/world/reliable-long-term-defence-partner-pm-modi-offers-indias-co-development-co-production-push-to-czech-republic/",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Slip Robotics raises $60M in Series C to automate heavy freight movement and eliminate forklifts",
-        "url": "https://techstartups.com/2026/12/10/slip-robotics-raises-60m-in-series-c-to-automate-heavy-freight-movement-and-eliminate-forklifts/",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "'I’m trying to build technology that helps people matter more again': Colin Angle on why the humanoid robot makers have it all wrong",
-        "url": "https://www.techradar.com/science/robotics/im-trying-to-build-technology-that-helps-people-matter-more-again-colin-angle-on-why-the-humanoid-robot-makers-have-it-all-wrong",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Black Forest acquires frontier robotics lab Mimic to build next",
-        "url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Elon Musk predicts ‘universal epic income’ from AI, robots in decade",
-        "url": "https://www.thenews.com.pk/latest/1427152-elon-musk-predicts-universal-epic-income-from-ai-robots-in-decade",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "FF Robotics (FFR) Completes First Industrial Ecosystem Order and Delivery of All New Futurist Ultra to Hodge Industrial Technologies and Signs FF Par Agreement",
-        "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/pr-newswire/ff-robotics-ffr-completes-first-industrial-ecosystem-order-and-delivery-of-all-new-futurist-ultra-to-hodge-industrial-technologies-and-signs-ff-par-agreement/2487782",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy",
-        "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/globenewswire/xpeng-establishes-hong-kong-rd-centre-for-physical-ai-research-poised-to-be-its-largest-international-rd-centre-and-to-accelerate-global-strategy/2487773",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Pudu Robotics Debuts Upgraded PUDU D9 Humanoid, Showcases Multi-Robot \"Smart Mall\" at GITEX GLOBAL 2026",
-        "url": "https://www.prnewswire.co.uk/news-releases/pudu-robotics-debuts-upgraded-pudu-d9-humanoid-showcases-multi-robot-smart-mall-at-gitex-global-2026-302963121.html",
+        "date": "2026-12-11",
+        "title": "Our Favorite Robot Vacuum Maker Just Teased a Humanoid Robot Helper That Looks Like Eve From WALL",
+        "url": "https://www.cnet.com/tech/computing/matic-teases-humanoid-robot-helper-droid/",
         "cat": "기술"
       },
       {
-        "date": "2026-12-10",
-        "title": "Black Forest Labs Acquires mimic robotics To Unite Frontier AI Research And Real-World Robot Deployment",
-        "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/globenewswire/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment/2487434",
+        "date": "2026-12-11",
+        "title": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles",
+        "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Agility Robotics gains 14% as recent upswing continues",
+        "url": "https://seekingalpha.com/news/4681810-agility-robotics-gains-14-as-recent-upswing-continues",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Agility Robotics: Project Hail Mary",
+        "url": "https://seekingalpha.com/article/4977158-agility-robotics-project-hail-mary",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Meet Vivaan Shah, the Mumbai schoolboy who helped develop two devices for children to learn and practise Braille without a computer and reportedly won first place at a robotics championship in South K",
+        "url": "https://timesofindia.indiatimes.com/life-style/people/meet-vivaan-shah-the-mumbai-schoolboy-who-helped-develop-two-devices-for-children-to-learn-and-practise-braille-without-a-computer-and-reportedly-won-first-place-at-a-robotics-championship-in-south-korea/articleshow/136645955.cms",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Intuitive Surgical, SS Innovations plan ₹820cr, over ₹1,000cr India investments",
+        "url": "https://www.newsbytesapp.com/news/business/intuitive-surgical-ss-innovations-plan-rs820cr-over-rs1000cr-india-investments/tldr",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Surgical robotics attracts fresh investments as India steps up adoption in public, pvt hospitals",
+        "url": "https://www.thehindubusinessline.com/latest-news/surgical-robotics-attracts-fresh-investments-as-india-steps-up-adoption-in-public-pvt-hospitals/article71804796.ece",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Keep abreast of emerging technologies, Tamil Nadu Higher Education Minister tells students",
+        "url": "https://www.thehindu.com/news/cities/Coimbatore/keep-abreast-of-emerging-technologies-tamil-nadu-higher-education-minister-tells-students/article71804202.ece",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "China's Newest Humanoid Robot Is Built For The Battlefield",
+        "url": "https://www.slashgear.com/2342155/china-humanoid-combat-support-robot-reveal/",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Amazon: If I Could Own Only One Stock For 10 Years",
+        "url": "https://seekingalpha.com/article/4977065-amazon-if-i-could-own-only-one-stock-for-10-years",
         "cat": "시장"
       }
     ]
