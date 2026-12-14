@@ -1,76 +1,112 @@
 {
-  "asOfDate": "2026.12.13",
+  "asOfDate": "2026.12.14",
   "fx": {
     "usdkrw": 1326
   },
   "briefing": {
-    "dateLabel": "2026.12.13 (일)",
-    "headline": "인공지능과 자율주행 기술의 접목으로 가정용 및 군사·물류 로봇 시장의 확장이 본격화되고 있습니다.",
-    "summary": "빅테크 기업과 군사 기관의 투자가 확대되는 가운데 가정용 서비스 로봇부터 군사용 자율주행 및 우주 탐사 영역까지 기술 도입이 다각도로 고도화되고 있습니다.",
+    "dateLabel": "2026.12.14 (월)",
+    "headline": "글로벌 로보틱스 산업, 의료·서비스·교육 분야를 중심으로 기술 고도화 및 시장 확장 가속화",
+    "summary": "로보틱스 기술이 정형외과 수술, 호텔 인프라, 교육 플랫폼 등 다양한 산업 현장에 실질적으로 도입되며 시장 경쟁력이 강화되고 있습니다.",
     "points": [
-      "앤트로픽이 인공지능 로봇 보안 연구원 채용에 나서며 차세대 지능형 로봇의 안전성 확보 연구를 가속화하고 있습니다.",
-      "가정 청소 및 가사 지원 로봇의 기술 발전으로 향후 서비스 로봇이 기존 가사 노동 일자리에 미칠 영향에 관심이 쏠리고 있습니다.",
-      "미국 육군이 카네기 로보틱스에 6억 6백만 달러 규모의 자율주행 물류 차량 개발 사업을 발주하며 군사 자율 로봇 도입을 확대하고 있습니다."
+      "프랑스 낭트의 한 정형외과 클리닉이 로봇 보조 수술을 통해 무릎 인공관절 치환술 1,000건을 성공적으로 마쳤습니다.",
+      "과학자들이 밀웜의 생체 조직을 활용한 전자 피부를 개발하여 로봇의 정밀 제어 가능성을 한 단계 높였습니다.",
+      "인도 우타르프라데시 주정부는 드론과 인공지능, 로봇 기술이 현대전의 승패를 결정짓는 핵심 요소라고 강조하며 군사 기술 허브로의 도약을 선언했습니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-12",
-        "title": "64달러로 태양광 패널을 청소하는 로봇과 템포 절약 팁, 쉬르볼테 주간 소식",
-        "url": "https://www.frandroid.com/survoltes/3363081_lastuce-tempo-pour-les-jours-rouges-le-robot-qui-nettoie-les-panneaux-solaires-pour-64-dollars-la-semaine-survoltes",
+        "date": "2026-12-13",
+        "title": "27년이 지난 지금, 최고의 SF 애니메이션 중 하나",
+        "url": "https://www.polygon.com/the-iron-giant-streaming-hbo-max-december-2026/",
         "cat": "기술"
       },
       {
-        "date": "2026-12-12",
-        "title": "가자지구에서 구출받아야 할 사람은 누구인가? 로봇 몽타주 분석",
-        "url": "https://www.mediapart.fr/journal/international/121226/qui-merite-d-etre-sauve-de-gaza-portrait-robot",
-        "cat": "정책"
+        "date": "2026-12-13",
+        "title": "IShowSpeed와 중국 로봇의 대결, 넘어뜨리기 실패",
+        "url": "https://www.infobae.com/tecno/2026/12/13/ishowspeed-vs-un-robot-chino-la-pelea-que-le-faltaba-al-influencer-de-estados-unidos/",
+        "cat": "기술"
       },
       {
-        "date": "2026-12-12",
-        "title": "미국 가정을 청소하는 여성들, AI 로봇이 그들의 일자리를 대체할 수도 있다",
-        "url": "https://abc17news.com/stacker-news/2026/12/12/women-clean-americas-homes-ai-robots-could-take-their-jobs/",
+        "date": "2026-12-13",
+        "title": "정형외과 수술: 낭트의 한 클리닉에서 로봇을 이용한 무릎 관절 치환술 1,000건 달성",
+        "url": "https://actu.fr/pays-de-la-loire/nantes_44109/chirurgie-orthopedique-1-000-protheses-de-genou-posees-a-laide-dun-robot-dans-cette-clinique-a-nantes_65173225.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-13",
+        "title": "인간의 감독 없이 (거의) 모든 요리가 가능한 독일 로봇",
+        "url": "https://www.vanguardia.com/mundo/tecnologia/2026/12/13/el-robot-aleman-que-promete-cocinar-casi-todo-sin-supervision-humana/",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-13",
+        "title": "애플, 아이폰 20주년을 맞아 대규모 신제품 출시 계획",
+        "url": "https://www.theverge.com/tech/1055546/apple-is-planning-a-flood-of-splashy-launches-for-the-iphones-20th-anniversary",
         "cat": "시장"
       },
       {
-        "date": "2026-12-12",
-        "title": "아너의 로봇 폰 실물을 직접 사용해 보니 기존 스마트폰이 더욱 지루하게 느껴진다",
-        "url": "https://www.slashgear.com/2339499/hands-on-with-honor-robot-phone/",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-12",
-        "title": "보고서: 앤트로픽, AI 로봇 보안 연구원 채용 공고 게시",
-        "url": "https://www.breitbart.com/politics/2026/12/12/report-anthropic-posted-job-listing-for-ai-robot-security-researcher/",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-12",
-        "title": "2027년 봄 출시를 예고한 새로운 매틱 홈 로봇 영상 공개",
-        "url": "https://9to5mac.com/2026/12/12/matic-home-robot-spring-2027/",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-12",
-        "title": "라로셸의 한 단체, 로봇을 통해 아픈 어린이가 학교 수업을 들을 수 있도록 지원",
-        "url": "https://www.sudouest.fr/ile-de-france/paris/a-la-rochelle-l-association-decrochons-la-lune-permet-a-un-enfant-malade-de-suivre-les-cours-grace-a-un-robot-31878968.php",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-12",
-        "title": "베스트바이 24일간의 딜 12일차: 맥북 에어 300달러 할인, 로봇 강아지 및 게임 제품 특가",
-        "url": "https://9to5toys.com/2026/12/12/best-buy-24-day-deals-macbook/",
+        "date": "2026-12-13",
+        "title": "나비모우 i206 AWD 로봇 잔디깎이 증정 이벤트",
+        "url": "https://www.frandroid.com/humanoid/3362763_frandroidoffremoi-le-robot-tondeuse-navimow-i206-awd",
         "cat": "시장"
       },
       {
-        "date": "2026-12-12",
-        "title": "달의 용암 동굴을 탐사할 수 있는 자율 공중 부유 로봇",
-        "url": "https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html",
+        "date": "2026-12-13",
+        "title": "호텔과 카지노가 자율주행 로봇 도입을 위해 기술 인프라를 구축하는 방법",
+        "url": "https://www.europesays.com/3440850/",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-13",
+        "title": "알디(Aldi), 15유로 미만의 충전식 온열 마사지기 출시",
+        "url": "https://www.elespanol.com/omicrono/el-androide-libre/20261213/llega-aldi-masajeador-calor-relajarse-casa-recargable-distintos-modos-cuesta-euros/1003744487561_0.html",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-13",
+        "title": "샤오미 로봇 청소기 S40C, 알리익스프레스에서 120유로로 가격 인하",
+        "url": "https://www.larazon.es/compras/nuestra-eleccion/190-120-euros-envio-espana-xiaomi-robot-vacuum-s40c-cae-precio-aliexpress_202612136b195c987de908406e5521c0.html",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-13",
+        "title": "과학자들이 밀웜으로 전자 피부를 만들어 로봇 제어에 성공",
+        "url": "https://www.sciencealert.com/scientists-made-electronic-skin-from-mealworms-then-they-used-it-to-control-a-robot",
         "cat": "기술"
       }
     ],
     "global": [
+      {
+        "date": "2026-12-13",
+        "title": "How Hotels and Casinos Can Build the Technology Infrastructure to Scale Autonomous Robotics |",
+        "url": "https://www.europesays.com/3440850/",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-13",
+        "title": "Korah robotics teams capture tournament title",
+        "url": "https://www.sootoday.com/local-news/korah-robotics-teams-capture-tournament-title-13125522",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-13",
+        "title": "Drones, AI, robotics key to winning modern wars, says UP CM Yogi Adityanath",
+        "url": "https://timesofindia.indiatimes.com/city/kanpur/drones-ai-robotics-key-to-winning-modern-wars-says-up-cm-yogi-adityanath/articleshow/136701653.cms",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-13",
+        "title": "'Drones, AI systems indispensable to modern warfare': Adityanath says UP emerging as military tech hub",
+        "url": "https://www.dailyexcelsior.com/drones-ai-systems-indispensable-to-modern-warfare-adityanath-says-up-emerging-as-military-tech-hub/",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "3 Engineering stocks eye robotics and physical AI. One already has Rs 900 cr in orders",
+        "url": "https://www.financialexpress.com/market/stock-insights/3-engineering-stocks-eye-robotics-and-physical-ai-one-already-has-rs-900-cr-in-orders/4408280/",
+        "cat": "시장"
+      },
       {
         "date": "2026-12-12",
         "title": "GALLERY: Ten teams face off in Northern Ontario VEX V5 Robotics Competition",
@@ -100,36 +136,6 @@
         "title": "Inside VEYRA Capital with Konstantin Katsev",
         "url": "https://thenextweb.com/news/inside-veyra-capital-konstantin-katsev",
         "cat": "시장"
-      },
-      {
-        "date": "2026-12-12",
-        "title": "Three IITs are betting Rs 1,450 crore on deeptech. What it means for career options",
-        "url": "https://www.indiatoday.in/jobs/deep-dive/story/iit-bombay-madras-and-kanpur-back-deeptech-startups-jobs-skills-and-salaries-explained-educ-3059706-2026-12-12",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-12",
-        "title": "Vietnam Bets on Homegrown Drones to Modernize Its Military",
-        "url": "https://www.thestar.com.my/aseanplus/2026/12/12/vietnam-bets-on-homegrown-drones-to-modernize-its-military",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-11",
-        "title": "2 engineering stocks. One has about Rs 1,000 cr in orders. The other makes humanoid robot parts",
-        "url": "https://www.financialexpress.com/market/stock-insights/2-engineering-stocks-one-has-about-rs-1000-cr-in-orders-the-other-makes-humanoid-robot-parts/4407794/",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-11",
-        "title": "Our Favorite Robot Vacuum Maker Just Teased a Humanoid Robot Helper That Looks Like Eve From WALL",
-        "url": "https://www.cnet.com/tech/computing/matic-teases-humanoid-robot-helper-droid/",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-11",
-        "title": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles",
-        "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
-        "cat": "정책"
       }
     ]
   }
