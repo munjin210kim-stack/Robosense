@@ -1,135 +1,141 @@
 {
-  "asOfDate": "2026.12.17",
+  "asOfDate": "2026.12.18",
   "fx": {
-    "usdkrw": 1352
+    "usdkrw": 1345
   },
   "briefing": {
-    "dateLabel": "2026.12.17 (목)",
-    "headline": "로보틱스 기술이 군사 현장부터 물류 자율화 및 공공 인프라 안전 관리까지 산업 전반으로 급속히 확장되고 있습니다.",
-    "summary": "휴머노이드 로봇의 국방 분야 도입과 물류 자동화 기업에 대한 대규모 투자 유치 등 로봇 상용화가 한층 가속화되고 있습니다.",
+    "dateLabel": "2026.12.18 (금)",
+    "headline": "산업 현장에 투입되는 휴머노이드 로봇 고도화와 대규모 투자 확대",
+    "summary": "휴머노이드 로봇의 작업 정확도가 상용화 수준에 도달하고 신규 투자가 활발히 이어지면서 글로벌 로보틱스 시장이 가속화되고 있습니다.",
     "points": [
-      "인도 스타트업 제너럴 오토노미가 인도 군대를 위해 개발한 전용 휴머노이드 로봇을 공식 공개했습니다.",
-      "이탈리아 도로공사가 도로와 건설 현장의 안전성을 높이기 위해 로봇개와 드론, 인공지능 센서 기술 도입에 박차를 가하고 있습니다.",
-      "물류 스타트업 슬립 로보틱스가 지게차 없는 트레일러 자동 하역 솔루션 고도화를 위해 6천만 달러 규모의 투자를 유치했습니다."
+      "보스턴 다이내믹스의 휴머노이드 로봇 아틀라스가 자동차 부품 분류 작업에서 98%의 높은 정확도를 나타내며 실전 투입 가능성을 증명했습니다.",
+      "인도 육군이 미래 전투 환경에 대비해 자체 개발한 새로운 이족보행 휴머노이드 로봇 타라를 전격 공개했습니다.",
+      "피지컬 인텔리전스가 15억 달러 규모의 신규 투자를 유치한 직후 성능이 한층 향상된 새로운 로봇 인공지능 모델을 출시했습니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-16",
-        "title": "구자라트 학생들, '월드 로봇 올림피아드 2026' 금메달 수상… 차기 대회는 인도가 개최",
-        "url": "https://www.timesnownews.com/education/gujarat-students-win-gold-at-world-robot-olympiad-2026-india-to-host-next-edition-article-156684279",
+        "date": "2026-12-17",
+        "title": "반값에 쓸고 닦는 성능을 갖춘 에코백스의 로봇청소기",
+        "url": "https://dilei.it/come-fare/ecovacs-t50-pro-omni-gen3-robot-aspirapolvere-lavapavimenti-offerta-amazon/2998945/",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "IIT 봄베이에서 춤춘 로봇에 차가운 인터넷 반응: '이런 게 우리 일자리를 뺏는다고?'",
+        "url": "https://www.news18.com/viral/robots-dance-to-tamannaah-bhatias-aaj-ki-raat-at-iit-bombay-fails-to-impress-internet-yeh-khaenge-hamari-jobs-ws-l-10471809.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "로보락 Qrevo 2 Pro 44% 할인으로 2027년 가사 노동 부담 줄이기",
+        "url": "https://www.cnet.com/tech/computing/with-44-off-roborock-qrevo-2-pro-treat-yourself-to-a-chore-off-in-2027/",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "인도 우타르프라데시주에 수술용 로봇 생산 시설 구축… 1,000억 루피 투자로 2,000개 이상 고용 창출 기대",
+        "url": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-surgical-robot-manufacturing-1000-crore-investment-2000-jobs",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "먹을 수 있는 로봇 등장! 비스킷으로 제작되어 사과 12개 분량 칼로리 함유",
+        "url": "https://www.hurriyet.com.tr/galeri-bu-robot-yenebiliyor-biskuviden-yapildi-12-elma-kadar-enerji-veriyor-43415444",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "눈부신 일식부터 쓰러진 로봇 선수까지: 2026년을 장식한 가장 인상적인 사진 15선",
+        "url": "https://www.bbc.com/culture/article/20260601-the-most-striking-images-of-2026",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "월드 로봇 올림피아드 2026: 아난드 마힌드라, 금메달을 딴 그린보틱스 팀 축하하며 인도를 '로봇 강국'으로 지지",
+        "url": "https://www.livemint.com/news/trends/world-robot-olympiad-2026-anand-mahindra-cheers-team-greenbotics-gold-win-backs-india-as-global-force-in-robotics-11797502207715.html",
         "cat": "경쟁"
       },
       {
-        "date": "2026-12-16",
-        "title": "이탈리아 도로공사, 도로 및 건설 현장 안전 강화를 위해 드론과 AI 센서 도입",
-        "url": "https://www.ilgiornaledivicenza.it/argomenti/economia/economia-nazionale/autostrade-dello-stato-droni-e-sensori-ia-per-piu-sicurezza-in-strade-e-cantieri-1.13214248",
+        "date": "2026-12-17",
+        "title": "보스턴 다이내믹스의 아틀라스 로봇, 98% 정확도로 자동차 부품 분류 수행",
+        "url": "https://interestingengineering.com/ai-robotics/atlas-robot-completes-car-parts-sequencing",
         "cat": "기술"
       },
       {
-        "date": "2026-12-16",
-        "title": "스트립 클럽에 등장한 AI 성인용 로봇… 팁을 잘 주는 고객은 펫으로 등록",
-        "url": "https://www.dailystar.co.uk/news/us-news/ai-powered-sex-robots-available-37983508",
-        "cat": "시장"
+        "date": "2026-12-17",
+        "title": "스위스 언론사 4곳 중 1곳, AI 로봇의 자사 콘텐츠 접근 제한",
+        "url": "https://www.laregione.ch/svizzera/svizzera/1969188/media-ia-accesso-robot-contenuti-propri",
+        "cat": "정책"
       },
       {
-        "date": "2026-12-16",
-        "title": "P49, 중국 아지봇과 휴머노이드 로봇 협력… 베로나에 첫 훈련 연구소 설립",
-        "url": "https://www.lastampa.it/economia/2026/12/16/news/robot_umanoidi_patto_tra_p49_e_la_cinese_agibot_a_verona_il_primo_laboratorio_per_l_addestramento-15829413/",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "이탈리아 도로공사, 드론·센서·로봇개·인공지능으로 도로 안전 혁신 가속화",
-        "url": "https://www.ilfattonisseno.it/2026/12/sicurezza-stradale-droni-sensori-cani-robot-e-intelligenza-artificiale-autostrade-dello-stato-accelera-su-innovazione/",
+        "date": "2026-12-17",
+        "title": "미래전을 위한 인도 육군의 새로운 이족보행 휴머노이드 로봇 '타라' 공개",
+        "url": "https://www.indiatvnews.com/news/india/meet-taara-indian-army-s-new-bipedal-humanoid-robot-for-future-warfare-2026-12-17-1062128",
         "cat": "기술"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "디즈니랜드 파리, 로봇 올라프가 출연하는 크리스마스 단편 영화 공개",
-        "url": "https://www.journaldugeek.com/2026/12/16/disneyland-paris-sort-son-court-metrage-de-noel-avec-le-robot-olaf-en-nous-faisant-le-meme-coup-que-le-loup-dintermarche/",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "벵갈루루 스타트업 제너럴 오토노미, 인도 군용 휴머노이드 로봇 공개",
-        "url": "https://analyticsindiamag.com/ai-news/general-autonomy-shows-humanoid-robot-taara-at-army-house-event-ahead-of-vijay-diwas",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "AI가 질병을 치료할 수 있을까? 오픈AI 비영리 재단의 도전",
-        "url": "https://www.npr.org/2026/12/16/nx-s1-6080389/can-ai-cure-diseases-openais-nonprofit-is-betting-on-it",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "로봇에게 수술을 받으시겠습니까? AI 수술 로봇이 인도 환자들에게 던지는 질문",
-        "url": "https://www.news18.com/explainers/would-you-let-a-robot-operate-on-you-ai-is-raising-difficult-questions-for-indian-patients-shil-ws-l-10470069.html",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "구자라트 소년들, 자율주행차 개발로 독일팀 제치고 월드 로봇 올림피아드 우승",
-        "url": "https://www.indiatoday.in/education-today/news/story/world-robot-olympiad-2026-greenbotics-india-team-future-engineers-gold-medal-anand-mahindra-itspc-3062397-2026-12-16",
-        "cat": "경쟁"
       }
     ],
     "global": [
       {
-        "date": "2026-12-16",
-        "title": "Slip Robotics raises $60M to fill trailers without forklifts",
-        "url": "https://www.freightwaves.com/news/slip-robotics-60m-series-c-trailer-loading",
+        "date": "2026-12-17",
+        "title": "X Revenue Growth in a Year, Ranks Among the Top 50 of 17,000+ Startups at the Tata Social Enterprise Challenge",
+        "url": "https://www.tribuneindia.com/news/business/a-multibagger-story-in-vsures-portfolio-edtech-startup-aaklan-achieves-multi-x-revenue-growth-in-a-year-ranks-among-the-top-50-of-17000-startups-at-the-tata-social-enterprise-challenge/",
         "cat": "시장"
       },
       {
-        "date": "2026-12-16",
-        "title": "Bengaluru Startup General Autonomy Unveils Humanoid Robot for Indian Army",
-        "url": "https://analyticsindiamag.com/ai-news/general-autonomy-shows-humanoid-robot-taara-at-army-house-event-ahead-of-vijay-diwas",
+        "date": "2026-12-17",
+        "title": "Luna PR Expands Into Silicon Valley as It Targets Growth in AI and Robotics",
+        "url": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/luna-pr-expands-into-silicon-valley-as-it-targets-growth-in-ai-and-robotics/2493368",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "World Robot Olympiad 2026: Anand Mahindra cheers Team GREENBOTICS’ gold win, backs India as ‘global force in robotics’",
+        "url": "https://www.livemint.com/news/trends/world-robot-olympiad-2026-anand-mahindra-cheers-team-greenbotics-gold-win-backs-india-as-global-force-in-robotics-11797502207715.html",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "Meet TAARA: Indian Army's new bipedal humanoid robot for future warfare",
+        "url": "https://www.indiatvnews.com/news/india/meet-taara-indian-army-s-new-bipedal-humanoid-robot-for-future-warfare-2026-12-17-1062128",
         "cat": "기술"
       },
       {
-        "date": "2026-12-16",
-        "title": "Elon Musk Agrees With Anthropic Cofounder's Forecast for AI in 2027",
-        "url": "https://www.businessinsider.com/elon-musk-jack-clark-anthropic-cofounder-ai-2027-2026-12",
+        "date": "2026-12-17",
+        "title": "From robotics to Ramayana: IIT Bombay Techfest's cultural moment goes viral",
+        "url": "https://www.indiatoday.in/education-today/news/story/iit-bombay-techfest-2026-ramayana-led-lit-performance-goes-viral-robotics-watch-3063115-2026-12-17",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "9 Biggest AI Deals That Fell Apart in 2026",
+        "url": "https://analyticsindiamag.com/ai-features/the-ai-and-tech-takeovers-that-never-happened-in-2026",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation",
+        "url": "https://analyticsindiamag.com/ai-news/arm-anthropic-expand-ai-standard-for-robotics-and-industrial-automation",
         "cat": "기술"
       },
       {
-        "date": "2026-12-16",
-        "title": "Basketball to robotics, Millard’s activities center has room",
-        "url": "https://journalstar.com/news/state-regional/nebraska/article_b34acf25-bb2a-5404-9eb2-3a004b48ae82.html",
+        "date": "2026-12-17",
+        "title": "Physical Intelligence launches new model after raising $1.5 billion in new round",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round/articleshow/136809369.cms",
         "cat": "시장"
       },
       {
-        "date": "2026-12-16",
-        "title": "GATE 2027 Robotics and Automation sample paper released at gate2027.iitm.ac.in: Check topics covered, exam pattern and download steps",
-        "url": "https://timesofindia.indiatimes.com/education/news/gate-2027-robotics-and-automation-sample-paper-released-at-gate2027-iitm-ac-in-check-topics-covered-exam-pattern-and-download-steps/articleshow/136786379.cms",
-        "cat": "정책"
+        "date": "2026-12-17",
+        "title": "IIT Bombay's Techfest 2026 opens with AI, robotics, drones",
+        "url": "https://www.newsbytesapp.com/news/science/iit-bombays-techfest-2026-opens-with-ai-robotics-drones/tldr",
+        "cat": "기술"
       },
       {
-        "date": "2026-12-16",
-        "title": "Beyond ChatGPT: Budget 2027 needs to get India's Gen Z tech game on",
-        "url": "https://economictimes.indiatimes.com/news/economy/policy/india-budget-2027-beyond-chatgpt-union-budget-needs-to-get-indias-gen-z-tech-game-on-ai-adoption-in-india-deep-tech-startups-rd-innovation/articleshow/136784507.cms",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "IIT Madras Releases GATE 2027 Sample Paper for Robotics and Automation",
-        "url": "https://www.timesnownews.com/education/iit-madras-releases-gate-2027-sample-paper-for-robotics-and-automation-article-156682849",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "GXO Deploys Tailored Locus Robotics Solution to Boost Productivity and Support Growth for GB Brands in the Netherlands",
-        "url": "https://www.manilatimes.net/2026/12/16/tmt-newswire/globenewswire/gxo-deploys-tailored-locus-robotics-solution-to-boost-productivity-and-support-growth-for-gb-brands-in-the-netherlands/2491184",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "YIMU Marks 10th Anniversary with New Strategy to Build Dexterous Manipulation Ecosystem for Robotics",
-        "url": "https://www.manilatimes.net/2026/12/16/tmt-newswire/pr-newswire/yimu-marks-10th-anniversary-with-new-strategy-to-build-dexterous-manipulation-ecosystem-for-robotics/2491180",
-        "cat": "시장"
+        "date": "2026-12-17",
+        "title": "AI, robotics, drones take centre stage at IIT Bombay’s Techfest 2026",
+        "url": "https://www.hindustantimes.com/cities/mumbai-news/ai-robotics-drones-take-centre-stage-at-iit-bombay-s-techfest-2026-101797448904564.html",
+        "cat": "기술"
       }
     ]
   }
