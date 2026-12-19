@@ -1,134 +1,104 @@
 {
-  "asOfDate": "2026.12.19",
+  "asOfDate": "2026.12.20",
   "fx": {
     "usdkrw": 1345
   },
   "briefing": {
-    "dateLabel": "2026.12.19 (토)",
-    "headline": "휴머노이드 로봇의 산업 현장 실전 투입과 함께 글로벌 국가들의 로봇 관리 정책 도입이 본격화되고 있습니다.",
-    "summary": "제조 및 서비스 분야에서 로봇의 실생활 적용이 활발히 시도되는 가운데, 기술적 한계 보완과 개별 로봇 식별제도 등 상용화를 위한 국가 차원의 제도적 기반 마련이 진행되고 있습니다.",
+    "dateLabel": "2026.12.20 (일)",
+    "headline": "글로벌 로봇 시장은 수출 규제 재편과 산업 자동화 생태계의 확장에 발맞추어 다변화되고 있습니다.",
+    "summary": "중국의 수출 허가제 체계 도입과 서비스형 로봇 생태계 확산 등 정책 및 기술적 변화가 로보틱스 산업의 새로운 국면을 이끌고 있습니다.",
     "points": [
-      "현대자동차 공장에 투입된 휴머노이드 로봇 아틀라스가 자동차 부품 분류 작업을 수행하며 실제 제조 현장 적용 가능성을 확인하고 있으나 지속적인 기술 보완이 필요한 단계입니다.",
-      "서비스용 로봇 체리 모닌이 행사 진행과 가이드 기능에 더해 인도네시아어까지 지원하며 다국어 서비스 응대 역량을 크게 넓히고 있습니다.",
-      "중국 정부는 급증하는 산업용 로봇의 효율적인 통제와 체계적인 관리를 위해 오는 2027년부터 모든 산업용 로봇에 고유 식별 번호를 부여하는 정책을 추진합니다."
+      "에이치씨엑스로봇이 산업 자동화 접근성을 대폭 높이는 로봇 서비스 플랫폼 생태계를 새롭게 구축했습니다.",
+      "중국이 로봇 수출 허가제 체계를 도입하며 글로벌 로봇 무역 및 공급망 구조에 새로운 전환점을 마련했습니다.",
+      "인도에서는 고대 문헌 보존을 위해 청소년들이 개발한 특수 목적 로봇이 공개되는 등 로봇 기술의 적용 영역이 다변화되고 있습니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-18",
-        "title": "체리 모닌 로봇, 안내원 및 행사 진행자로 활용 가능… 인도네시아어 탑재",
-        "url": "https://www.tribunnews.com/bisnis/7926722/robot-chery-mornine-bisa-jadi-pemandu-hingga-mc-sudah-bisa-bahasa-indonesia",
+        "date": "2026-12-19",
+        "title": "HCX로봇, 기업과 개인의 산업 자동화 접근성 높이는 이중 RaaS 및 RaaStp 생태계 출시",
+        "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/globenewswire/hcxrobot-launches-dual-raas-and-raastp-ecosystem-to-make-industrial-automation-accessible-to-businesses-and-individuals/2494750",
         "cat": "기술"
       },
       {
-        "date": "2026-12-18",
-        "title": "세코텍의 최고 성능 로봇청소기 역대 최저가 할인: 인공지능으로 단차를 넘고 장애물 회피",
-        "url": "https://www.20minutos.es/ofertas-descuentos/precio-mas-bajo-ano-robot-mas-completo-cecotec-salta-desniveles-esquiva-obstaculos-con-ia_7074430_0.html",
+        "date": "2026-12-19",
+        "title": "중국의 로봇 수출 허가제 체계, 글로벌 로봇 무역의 새로운 국면 예고",
+        "url": "https://www.nation.com.pk/19-Dec-2026/china-s-robot-export-licensing-framework-signals-new-phase-global-robotics-trade",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-19",
+        "title": "IIT 뭄바이를 놀라게 한 화제의 로봇 댄스, 인기 곡에 맞춘 화려한 춤 선보여",
+        "url": "https://www.abplive.com/trending/aaj-ki-raat-viral-iit-bombay-robot-dance-video-on-social-media-techfest-2026-trending-3228685",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-19",
+        "title": "반려동물 보호자들의 극찬을 받은 로봇청소기, 겨울 세일로 가격 대폭 할인",
+        "url": "https://www.somersetlive.co.uk/whats-on/shopping/pet-owners-praise-perfect-robot-11285441",
         "cat": "시장"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "즈베레프: \"시너에게 배울 점이 많다, 마치 로봇 같다\"",
-        "url": "https://www.sportmediaset.mediaset.it/tennis/zverev-da-sinner-c-e-molto-da-imparare-sembra-un-robot_120262783-202602k.shtml",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "험지 작동을 위해 다리와 팔 형태를 변형하는 이탈리아 4족 보행 로봇 '키온'",
-        "url": "https://www.infobae.com/tecno/2026/12/18/kyon-el-robot-cuadrupedo-italiano-que-adapta-sus-patas-y-brazos-para-operar-en-terrenos-inhospitos/",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "드림, 재정난 소문 속에 라스베이거스 CES 참가 철회… 기업 공식 입장 발표",
-        "url": "https://www.smartworld.it/news/dreame-ces-las-vegas-ritiro-difficolta-finanziarie.html",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "현대차 공장의 아틀라스 로봇, 자동차 부품을 분류하지만 20분마다 도움 요청",
-        "url": "https://www.generation-nt.com/actualites/atlas-trie-pieces-auto-hyundai-2086314",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "인도, WRO 인터내셔널 파이널 2026에서 첫 세계 올림피아드 금메달 획득",
-        "url": "https://www.tribuneindia.com/news/business/india-wins-its-first-wro-world-gold-at-the-wro-international-final-2026/",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "카니예 웨스트, 여자친구 형태의 거대 로봇에게 새 앨범 제목 선정을 요청",
-        "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261218/kanye-west-le-pide-robot-137621194",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "12월 18일 아마존 오늘의 최저가 할인 상품 10선: 최대 63% 할인",
-        "url": "https://www.larazon.es/compras/10-mejores-ofertas-hoy-18-diciembre-amazon-63-descuento-amazon-reebok-puma-mas-3v3r_202612186b24cbf5ca3ee244ee06fde8.html",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "인지에서 성장으로: 타산 테크놀로지 2026 생태계 파트너 오픈데이에서 피지컬 AI의 미래 모색",
-        "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/pr-newswire/from-perception-to-growth-tashan-technologys-2026-ecosystem-partner-open-day-explores-the-future-of-embodied-ai/2494100",
-        "cat": "기술"
       }
     ],
     "global": [
       {
-        "date": "2026-12-18",
-        "title": "Built for Robotics: RomoDynamics Launches ROMOMO High-Performance and Cost-Effective EDU Planetary Actuators",
-        "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/pr-newswire/built-for-robotics-romodynamics-launches-romomo-high-performance-and-cost-effective-edu-planetary-actuators/2494205",
+        "date": "2026-12-19",
+        "title": "Chalapathi University showcases 245 innovations at Innoverse 2026",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/chalapathi-university-showcases-245-innovations-at-innoverse-2026/article71834688.ece",
         "cat": "기술"
       },
       {
-        "date": "2026-12-18",
-        "title": "AGIBOT Expands Real-World Robotics Applications with New Exhibition at Macao Science Center",
-        "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/pr-newswire/agibot-expands-real-world-robotics-applications-with-new-exhibition-at-macao-science-center/2494185",
-        "cat": "시장"
+        "date": "2026-12-19",
+        "title": "HCXRobot Launches Dual RaaS and RaaStp Ecosystem to Make Industrial Automation Accessible to Businesses and Individuals",
+        "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/globenewswire/hcxrobot-launches-dual-raas-and-raastp-ecosystem-to-make-industrial-automation-accessible-to-businesses-and-individuals/2494750",
+        "cat": "기술"
       },
       {
-        "date": "2026-12-18",
-        "title": "China to assign unique IDs to industrial robots in 2027",
-        "url": "https://www.newsbytesapp.com/news/science/china-to-assign-unique-ids-to-industrial-robots-in-2027/tldr",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "China Has so Many Robots That It Wants All of Them to Get an ID",
-        "url": "https://www.businessinsider.com/china-robots-id-system-character-keep-track-so-many-2026-12",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "India, Russia plan to move beyond trade to factories, technology",
-        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-and-russia-plan-joint-factories-and-ai-technology-push-beyond-61-billion-trade/articleshow/136839878.cms",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "Inside the Turmoil at Humanoid Robotics Startup Foundation",
-        "url": "https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12",
+        "date": "2026-12-19",
+        "title": "Zen Technologies announces ₹70.29 crore stake purchases across defense tech",
+        "url": "https://www.newsbytesapp.com/news/business/zen-technologies-announces-rs7029-crore-stake-purchases-across-defense-tech/tldr",
         "cat": "경쟁"
       },
       {
-        "date": "2026-12-17",
-        "title": "Inside the 'Muscles' Behind a 720° Humanoid Corkscrew: RomoDynamics Launches ROMOMO High-Performance Planetary Actuators",
-        "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/pr-newswire/inside-the-muscles-behind-a-720-humanoid-corkscrew-romodynamics-launches-romomo-high-performance-planetary-actuators/2493903",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "Cavs’ Jarrett Allen receives prestigious award for off-court work",
-        "url": "https://www.cleveland.com/cavs/2026/12/cavs-jarrett-allen-receives-prestigious-award-for-off-court-work.html",
+        "date": "2026-12-19",
+        "title": "Zen Technologies Approves Investments of ₹70 Crore in Five Defence, AI and Aerospace Firms",
+        "url": "https://www.cnbctv18.com/business/companies/zen-tech-expands-defence-aerospace-and-ai-portfolio-with-rs-70-crore-investments-in-five-companies-20057486.htm",
         "cat": "시장"
       },
       {
-        "date": "2026-12-17",
-        "title": "Young researchers inspire students in Bengaluru",
-        "url": "https://www.deccanherald.com/india/karnataka/bengaluru/young-researchers-bring-science-alive-for-3750-students-at-murty-science-spark-4258312",
+        "date": "2026-12-19",
+        "title": "China’s robot export licensing framework signals new phase in global robotics trade",
+        "url": "https://www.nation.com.pk/19-Dec-2026/china-s-robot-export-licensing-framework-signals-new-phase-global-robotics-trade",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-19",
+        "title": "Two Kerala teenagers built a robot to save India's ancient palm-leaf manuscripts",
+        "url": "https://www.indiatoday.in/education-today/news/story/kerala-teenagers-build-ai-robot-to-clean-and-preserve-ancient-palm-leaf-manuscripts-3064405-2026-12-19",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-19",
+        "title": "Gaming, esports & robotics spotlighted for 2027",
+        "url": "https://www.deccanherald.com/india/karnataka/bengaluru-gafx-2027-to-focus-on-esports-and-robotics-4259978",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "FF Robotics (FFR) Receives Nasdaq Minimum Bid Price Notification with 180-Day Compliance Period; Company Believes Continued Business Execution Can Support Regaining Compliance",
+        "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/pr-newswire/ff-robotics-ffr-receives-nasdaq-minimum-bid-price-notification-with-180-day-compliance-period-company-believes-continued-business-execution-can-support-regaining-compliance/2494639",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Goldman Expects Automakers' Profits To Rise 20% In 2027 Despite Slowing Demand",
+        "url": "https://www.zerohedge.com/markets/goldman-expects-automakers-profits-rise-20-2027-despite-slowing-demand",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Inside the US Army Special Ops Unit Preparing for the Drone Age",
+        "url": "https://www.businessinsider.com/inside-us-army-special-operations-drone-training-2026-12",
         "cat": "기술"
       }
     ]
