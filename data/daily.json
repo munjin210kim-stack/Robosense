@@ -1,140 +1,134 @@
 {
-  "asOfDate": "2026.12.18",
+  "asOfDate": "2026.12.19",
   "fx": {
     "usdkrw": 1345
   },
   "briefing": {
-    "dateLabel": "2026.12.18 (금)",
-    "headline": "산업 현장에 투입되는 휴머노이드 로봇 고도화와 대규모 투자 확대",
-    "summary": "휴머노이드 로봇의 작업 정확도가 상용화 수준에 도달하고 신규 투자가 활발히 이어지면서 글로벌 로보틱스 시장이 가속화되고 있습니다.",
+    "dateLabel": "2026.12.19 (토)",
+    "headline": "휴머노이드 로봇의 산업 현장 실전 투입과 함께 글로벌 국가들의 로봇 관리 정책 도입이 본격화되고 있습니다.",
+    "summary": "제조 및 서비스 분야에서 로봇의 실생활 적용이 활발히 시도되는 가운데, 기술적 한계 보완과 개별 로봇 식별제도 등 상용화를 위한 국가 차원의 제도적 기반 마련이 진행되고 있습니다.",
     "points": [
-      "보스턴 다이내믹스의 휴머노이드 로봇 아틀라스가 자동차 부품 분류 작업에서 98%의 높은 정확도를 나타내며 실전 투입 가능성을 증명했습니다.",
-      "인도 육군이 미래 전투 환경에 대비해 자체 개발한 새로운 이족보행 휴머노이드 로봇 타라를 전격 공개했습니다.",
-      "피지컬 인텔리전스가 15억 달러 규모의 신규 투자를 유치한 직후 성능이 한층 향상된 새로운 로봇 인공지능 모델을 출시했습니다."
+      "현대자동차 공장에 투입된 휴머노이드 로봇 아틀라스가 자동차 부품 분류 작업을 수행하며 실제 제조 현장 적용 가능성을 확인하고 있으나 지속적인 기술 보완이 필요한 단계입니다.",
+      "서비스용 로봇 체리 모닌이 행사 진행과 가이드 기능에 더해 인도네시아어까지 지원하며 다국어 서비스 응대 역량을 크게 넓히고 있습니다.",
+      "중국 정부는 급증하는 산업용 로봇의 효율적인 통제와 체계적인 관리를 위해 오는 2027년부터 모든 산업용 로봇에 고유 식별 번호를 부여하는 정책을 추진합니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-17",
-        "title": "반값에 쓸고 닦는 성능을 갖춘 에코백스의 로봇청소기",
-        "url": "https://dilei.it/come-fare/ecovacs-t50-pro-omni-gen3-robot-aspirapolvere-lavapavimenti-offerta-amazon/2998945/",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "IIT 봄베이에서 춤춘 로봇에 차가운 인터넷 반응: '이런 게 우리 일자리를 뺏는다고?'",
-        "url": "https://www.news18.com/viral/robots-dance-to-tamannaah-bhatias-aaj-ki-raat-at-iit-bombay-fails-to-impress-internet-yeh-khaenge-hamari-jobs-ws-l-10471809.html",
+        "date": "2026-12-18",
+        "title": "체리 모닌 로봇, 안내원 및 행사 진행자로 활용 가능… 인도네시아어 탑재",
+        "url": "https://www.tribunnews.com/bisnis/7926722/robot-chery-mornine-bisa-jadi-pemandu-hingga-mc-sudah-bisa-bahasa-indonesia",
         "cat": "기술"
       },
       {
-        "date": "2026-12-17",
-        "title": "로보락 Qrevo 2 Pro 44% 할인으로 2027년 가사 노동 부담 줄이기",
-        "url": "https://www.cnet.com/tech/computing/with-44-off-roborock-qrevo-2-pro-treat-yourself-to-a-chore-off-in-2027/",
+        "date": "2026-12-18",
+        "title": "세코텍의 최고 성능 로봇청소기 역대 최저가 할인: 인공지능으로 단차를 넘고 장애물 회피",
+        "url": "https://www.20minutos.es/ofertas-descuentos/precio-mas-bajo-ano-robot-mas-completo-cecotec-salta-desniveles-esquiva-obstaculos-con-ia_7074430_0.html",
         "cat": "시장"
       },
       {
-        "date": "2026-12-17",
-        "title": "인도 우타르프라데시주에 수술용 로봇 생산 시설 구축… 1,000억 루피 투자로 2,000개 이상 고용 창출 기대",
-        "url": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-surgical-robot-manufacturing-1000-crore-investment-2000-jobs",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "먹을 수 있는 로봇 등장! 비스킷으로 제작되어 사과 12개 분량 칼로리 함유",
-        "url": "https://www.hurriyet.com.tr/galeri-bu-robot-yenebiliyor-biskuviden-yapildi-12-elma-kadar-enerji-veriyor-43415444",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "눈부신 일식부터 쓰러진 로봇 선수까지: 2026년을 장식한 가장 인상적인 사진 15선",
-        "url": "https://www.bbc.com/culture/article/20260601-the-most-striking-images-of-2026",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "월드 로봇 올림피아드 2026: 아난드 마힌드라, 금메달을 딴 그린보틱스 팀 축하하며 인도를 '로봇 강국'으로 지지",
-        "url": "https://www.livemint.com/news/trends/world-robot-olympiad-2026-anand-mahindra-cheers-team-greenbotics-gold-win-backs-india-as-global-force-in-robotics-11797502207715.html",
+        "date": "2026-12-18",
+        "title": "즈베레프: \"시너에게 배울 점이 많다, 마치 로봇 같다\"",
+        "url": "https://www.sportmediaset.mediaset.it/tennis/zverev-da-sinner-c-e-molto-da-imparare-sembra-un-robot_120262783-202602k.shtml",
         "cat": "경쟁"
       },
       {
-        "date": "2026-12-17",
-        "title": "보스턴 다이내믹스의 아틀라스 로봇, 98% 정확도로 자동차 부품 분류 수행",
-        "url": "https://interestingengineering.com/ai-robotics/atlas-robot-completes-car-parts-sequencing",
+        "date": "2026-12-18",
+        "title": "험지 작동을 위해 다리와 팔 형태를 변형하는 이탈리아 4족 보행 로봇 '키온'",
+        "url": "https://www.infobae.com/tecno/2026/12/18/kyon-el-robot-cuadrupedo-italiano-que-adapta-sus-patas-y-brazos-para-operar-en-terrenos-inhospitos/",
         "cat": "기술"
       },
       {
-        "date": "2026-12-17",
-        "title": "스위스 언론사 4곳 중 1곳, AI 로봇의 자사 콘텐츠 접근 제한",
-        "url": "https://www.laregione.ch/svizzera/svizzera/1969188/media-ia-accesso-robot-contenuti-propri",
-        "cat": "정책"
+        "date": "2026-12-18",
+        "title": "드림, 재정난 소문 속에 라스베이거스 CES 참가 철회… 기업 공식 입장 발표",
+        "url": "https://www.smartworld.it/news/dreame-ces-las-vegas-ritiro-difficolta-finanziarie.html",
+        "cat": "경쟁"
       },
       {
-        "date": "2026-12-17",
-        "title": "미래전을 위한 인도 육군의 새로운 이족보행 휴머노이드 로봇 '타라' 공개",
-        "url": "https://www.indiatvnews.com/news/india/meet-taara-indian-army-s-new-bipedal-humanoid-robot-for-future-warfare-2026-12-17-1062128",
+        "date": "2026-12-18",
+        "title": "현대차 공장의 아틀라스 로봇, 자동차 부품을 분류하지만 20분마다 도움 요청",
+        "url": "https://www.generation-nt.com/actualites/atlas-trie-pieces-auto-hyundai-2086314",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "인도, WRO 인터내셔널 파이널 2026에서 첫 세계 올림피아드 금메달 획득",
+        "url": "https://www.tribuneindia.com/news/business/india-wins-its-first-wro-world-gold-at-the-wro-international-final-2026/",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "카니예 웨스트, 여자친구 형태의 거대 로봇에게 새 앨범 제목 선정을 요청",
+        "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261218/kanye-west-le-pide-robot-137621194",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "12월 18일 아마존 오늘의 최저가 할인 상품 10선: 최대 63% 할인",
+        "url": "https://www.larazon.es/compras/10-mejores-ofertas-hoy-18-diciembre-amazon-63-descuento-amazon-reebok-puma-mas-3v3r_202612186b24cbf5ca3ee244ee06fde8.html",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "인지에서 성장으로: 타산 테크놀로지 2026 생태계 파트너 오픈데이에서 피지컬 AI의 미래 모색",
+        "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/pr-newswire/from-perception-to-growth-tashan-technologys-2026-ecosystem-partner-open-day-explores-the-future-of-embodied-ai/2494100",
         "cat": "기술"
       }
     ],
     "global": [
       {
-        "date": "2026-12-17",
-        "title": "X Revenue Growth in a Year, Ranks Among the Top 50 of 17,000+ Startups at the Tata Social Enterprise Challenge",
-        "url": "https://www.tribuneindia.com/news/business/a-multibagger-story-in-vsures-portfolio-edtech-startup-aaklan-achieves-multi-x-revenue-growth-in-a-year-ranks-among-the-top-50-of-17000-startups-at-the-tata-social-enterprise-challenge/",
+        "date": "2026-12-18",
+        "title": "Built for Robotics: RomoDynamics Launches ROMOMO High-Performance and Cost-Effective EDU Planetary Actuators",
+        "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/pr-newswire/built-for-robotics-romodynamics-launches-romomo-high-performance-and-cost-effective-edu-planetary-actuators/2494205",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "AGIBOT Expands Real-World Robotics Applications with New Exhibition at Macao Science Center",
+        "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/pr-newswire/agibot-expands-real-world-robotics-applications-with-new-exhibition-at-macao-science-center/2494185",
         "cat": "시장"
       },
       {
-        "date": "2026-12-17",
-        "title": "Luna PR Expands Into Silicon Valley as It Targets Growth in AI and Robotics",
-        "url": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/luna-pr-expands-into-silicon-valley-as-it-targets-growth-in-ai-and-robotics/2493368",
-        "cat": "시장"
+        "date": "2026-12-18",
+        "title": "China to assign unique IDs to industrial robots in 2027",
+        "url": "https://www.newsbytesapp.com/news/science/china-to-assign-unique-ids-to-industrial-robots-in-2027/tldr",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "China Has so Many Robots That It Wants All of Them to Get an ID",
+        "url": "https://www.businessinsider.com/china-robots-id-system-character-keep-track-so-many-2026-12",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "India, Russia plan to move beyond trade to factories, technology",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-and-russia-plan-joint-factories-and-ai-technology-push-beyond-61-billion-trade/articleshow/136839878.cms",
+        "cat": "정책"
       },
       {
         "date": "2026-12-17",
-        "title": "World Robot Olympiad 2026: Anand Mahindra cheers Team GREENBOTICS’ gold win, backs India as ‘global force in robotics’",
-        "url": "https://www.livemint.com/news/trends/world-robot-olympiad-2026-anand-mahindra-cheers-team-greenbotics-gold-win-backs-india-as-global-force-in-robotics-11797502207715.html",
+        "title": "Inside the Turmoil at Humanoid Robotics Startup Foundation",
+        "url": "https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12",
         "cat": "경쟁"
       },
       {
         "date": "2026-12-17",
-        "title": "Meet TAARA: Indian Army's new bipedal humanoid robot for future warfare",
-        "url": "https://www.indiatvnews.com/news/india/meet-taara-indian-army-s-new-bipedal-humanoid-robot-for-future-warfare-2026-12-17-1062128",
+        "title": "Inside the 'Muscles' Behind a 720° Humanoid Corkscrew: RomoDynamics Launches ROMOMO High-Performance Planetary Actuators",
+        "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/pr-newswire/inside-the-muscles-behind-a-720-humanoid-corkscrew-romodynamics-launches-romomo-high-performance-planetary-actuators/2493903",
         "cat": "기술"
       },
       {
         "date": "2026-12-17",
-        "title": "From robotics to Ramayana: IIT Bombay Techfest's cultural moment goes viral",
-        "url": "https://www.indiatoday.in/education-today/news/story/iit-bombay-techfest-2026-ramayana-led-lit-performance-goes-viral-robotics-watch-3063115-2026-12-17",
+        "title": "Cavs’ Jarrett Allen receives prestigious award for off-court work",
+        "url": "https://www.cleveland.com/cavs/2026/12/cavs-jarrett-allen-receives-prestigious-award-for-off-court-work.html",
         "cat": "시장"
       },
       {
         "date": "2026-12-17",
-        "title": "9 Biggest AI Deals That Fell Apart in 2026",
-        "url": "https://analyticsindiamag.com/ai-features/the-ai-and-tech-takeovers-that-never-happened-in-2026",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation",
-        "url": "https://analyticsindiamag.com/ai-news/arm-anthropic-expand-ai-standard-for-robotics-and-industrial-automation",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "Physical Intelligence launches new model after raising $1.5 billion in new round",
-        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round/articleshow/136809369.cms",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "IIT Bombay's Techfest 2026 opens with AI, robotics, drones",
-        "url": "https://www.newsbytesapp.com/news/science/iit-bombays-techfest-2026-opens-with-ai-robotics-drones/tldr",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "AI, robotics, drones take centre stage at IIT Bombay’s Techfest 2026",
-        "url": "https://www.hindustantimes.com/cities/mumbai-news/ai-robotics-drones-take-centre-stage-at-iit-bombay-s-techfest-2026-101797448904564.html",
+        "title": "Young researchers inspire students in Bengaluru",
+        "url": "https://www.deccanherald.com/india/karnataka/bengaluru/young-researchers-bring-science-alive-for-3750-students-at-murty-science-spark-4258312",
         "cat": "기술"
       }
     ]
