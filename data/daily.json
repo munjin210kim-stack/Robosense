@@ -1,46 +1,76 @@
 {
-  "asOfDate": "2026.12.20",
+  "asOfDate": "2026.12.21",
   "fx": {
     "usdkrw": 1345
   },
   "briefing": {
-    "dateLabel": "2026.12.20 (일)",
-    "headline": "글로벌 로봇 시장은 수출 규제 재편과 산업 자동화 생태계의 확장에 발맞추어 다변화되고 있습니다.",
-    "summary": "중국의 수출 허가제 체계 도입과 서비스형 로봇 생태계 확산 등 정책 및 기술적 변화가 로보틱스 산업의 새로운 국면을 이끌고 있습니다.",
+    "dateLabel": "2026.12.21 (월)",
+    "headline": "인공지능 기술을 접목한 로봇의 활용 범위가 스포츠와 가전을 넘어 글로벌 시장 전반으로 빠르게 확대되고 있습니다.",
+    "summary": "스포츠 시연과 정밀 제어 등 인공지능 로봇 기술의 발전이 주목받는 가운데 글로벌 주요 국가의 휴머노이드 로봇 시장이 가파른 성장세를 보이고 있습니다.",
     "points": [
-      "에이치씨엑스로봇이 산업 자동화 접근성을 대폭 높이는 로봇 서비스 플랫폼 생태계를 새롭게 구축했습니다.",
-      "중국이 로봇 수출 허가제 체계를 도입하며 글로벌 로봇 무역 및 공급망 구조에 새로운 전환점을 마련했습니다.",
-      "인도에서는 고대 문헌 보존을 위해 청소년들이 개발한 특수 목적 로봇이 공개되는 등 로봇 기술의 적용 영역이 다변화되고 있습니다."
+      "인공지능 로봇이 전 배드민턴 세계 1위 선수와의 대결에서 대승을 거두며 정교한 고속 동적 제어 기술력을 입증했습니다.",
+      "겨울 세일 시즌을 맞이해 가성비와 성능을 갖춘 가정용 로봇청소기가 반려동물 보유 가구를 중심으로 높은 호응을 얻고 있습니다.",
+      "중국의 휴머노이드 로봇 시장이 오는 2027년까지 60% 수준의 높은 성장률을 기록하며 급성장할 것으로 전망됩니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-19",
-        "title": "HCX로봇, 기업과 개인의 산업 자동화 접근성 높이는 이중 RaaS 및 RaaStp 생태계 출시",
-        "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/globenewswire/hcxrobot-launches-dual-raas-and-raastp-ecosystem-to-make-industrial-automation-accessible-to-businesses-and-individuals/2494750",
+        "date": "2026-12-20",
+        "title": "AI 로봇, 전 배드민턴 세계 1위 쉬위치에 21-4 완승하며 화제",
+        "url": "https://sports.ndtv.com/badminton/ai-robot-stuns-former-badminton-world-no-1-shi-yuqi-beats-him-21-4-in-a-game-match-video-viral-watch-12490386",
         "cat": "기술"
       },
       {
-        "date": "2026-12-19",
-        "title": "중국의 로봇 수출 허가제 체계, 글로벌 로봇 무역의 새로운 국면 예고",
-        "url": "https://www.nation.com.pk/19-Dec-2026/china-s-robot-export-licensing-framework-signals-new-phase-global-robotics-trade",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-19",
-        "title": "IIT 뭄바이를 놀라게 한 화제의 로봇 댄스, 인기 곡에 맞춘 화려한 춤 선보여",
-        "url": "https://www.abplive.com/trending/aaj-ki-raat-viral-iit-bombay-robot-dance-video-on-social-media-techfest-2026-trending-3228685",
+        "date": "2026-12-20",
+        "title": "IIT 뭄바이 행사서 관중 환호 이끌어낸 로봇의 최신 댄스 시연",
+        "url": "https://www.indiatoday.in/trending-news/story/robot-attempts-tamannaahs-viral-aaj-ki-raat-moves-gets-crowd-cheering-at-iit-bombay-3065315-2026-12-20",
         "cat": "기술"
       },
       {
-        "date": "2026-12-19",
-        "title": "반려동물 보호자들의 극찬을 받은 로봇청소기, 겨울 세일로 가격 대폭 할인",
-        "url": "https://www.somersetlive.co.uk/whats-on/shopping/pet-owners-praise-perfect-robot-11285441",
+        "date": "2026-12-20",
+        "title": "미래 휴머노이드 로봇은 누구에 의해 어떻게 훈련되는가",
+        "url": "https://cadenaser.com/nacional/2026/12/20/como-y-quien-entrena-a-los-robots-humanoides-del-futuro-cadena-ser/",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-20",
+        "title": "겨울 세일서 대폭 할인된 '완벽한' 로봇청소기에 반려동물 보호자들 찬사",
+        "url": "https://www.dailypost.co.uk/whats-on/shopping/pet-owners-praise-perfect-robot-35073665",
         "cat": "시장"
       }
     ],
     "global": [
+      {
+        "date": "2026-12-20",
+        "title": "Maharashtra: Thane ZP Schools To Introduce AI, Robotics & Coding For Students Under 'Saksham Shala Abhiyan'",
+        "url": "https://www.freepressjournal.in/mumbai/maharashtra-thane-zp-schools-to-introduce-ai-robotics-coding-for-students-under-saksham-shala-abhiyan",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-20",
+        "title": "Little KITEs students turn coding skills into tools for elderly care",
+        "url": "https://www.thehindu.com/news/national/kerala/little-kites-students-turn-coding-skills-into-tools-for-elderly-care/article71835302.ece",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-20",
+        "title": "India aerospace, defence firms ramp up senior hiring; CXO salaries touch Rs 1.8 crore",
+        "url": "https://economictimes.indiatimes.com/jobs/c-suite/india-aerospace-defence-firms-ramp-up-senior-hiring-cxo-salaries-touch-rs-1-8-crore/articleshow/136883917.cms",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-19",
+        "title": "China’s humanoid robot market set for 60pc growth in 2027",
+        "url": "https://www.nation.com.pk/20-Dec-2026/china-s-humanoid-robot-market-set-60pc-growth-2027",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-19",
+        "title": "China’s humanoid robot market set for 60% growth in 2027",
+        "url": "https://www.nation.com.pk/19-Dec-2026/china-s-humanoid-robot-market-set-60-percent-growth-2027",
+        "cat": "시장"
+      },
       {
         "date": "2026-12-19",
         "title": "Chalapathi University showcases 245 innovations at Innoverse 2026",
@@ -51,55 +81,19 @@
         "date": "2026-12-19",
         "title": "HCXRobot Launches Dual RaaS and RaaStp Ecosystem to Make Industrial Automation Accessible to Businesses and Individuals",
         "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/globenewswire/hcxrobot-launches-dual-raas-and-raastp-ecosystem-to-make-industrial-automation-accessible-to-businesses-and-individuals/2494750",
-        "cat": "기술"
+        "cat": "시장"
       },
       {
         "date": "2026-12-19",
         "title": "Zen Technologies announces ₹70.29 crore stake purchases across defense tech",
         "url": "https://www.newsbytesapp.com/news/business/zen-technologies-announces-rs7029-crore-stake-purchases-across-defense-tech/tldr",
-        "cat": "경쟁"
+        "cat": "시장"
       },
       {
         "date": "2026-12-19",
         "title": "Zen Technologies Approves Investments of ₹70 Crore in Five Defence, AI and Aerospace Firms",
         "url": "https://www.cnbctv18.com/business/companies/zen-tech-expands-defence-aerospace-and-ai-portfolio-with-rs-70-crore-investments-in-five-companies-20057486.htm",
         "cat": "시장"
-      },
-      {
-        "date": "2026-12-19",
-        "title": "China’s robot export licensing framework signals new phase in global robotics trade",
-        "url": "https://www.nation.com.pk/19-Dec-2026/china-s-robot-export-licensing-framework-signals-new-phase-global-robotics-trade",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-19",
-        "title": "Two Kerala teenagers built a robot to save India's ancient palm-leaf manuscripts",
-        "url": "https://www.indiatoday.in/education-today/news/story/kerala-teenagers-build-ai-robot-to-clean-and-preserve-ancient-palm-leaf-manuscripts-3064405-2026-12-19",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-19",
-        "title": "Gaming, esports & robotics spotlighted for 2027",
-        "url": "https://www.deccanherald.com/india/karnataka/bengaluru-gafx-2027-to-focus-on-esports-and-robotics-4259978",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "FF Robotics (FFR) Receives Nasdaq Minimum Bid Price Notification with 180-Day Compliance Period; Company Believes Continued Business Execution Can Support Regaining Compliance",
-        "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/pr-newswire/ff-robotics-ffr-receives-nasdaq-minimum-bid-price-notification-with-180-day-compliance-period-company-believes-continued-business-execution-can-support-regaining-compliance/2494639",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "Goldman Expects Automakers' Profits To Rise 20% In 2027 Despite Slowing Demand",
-        "url": "https://www.zerohedge.com/markets/goldman-expects-automakers-profits-rise-20-2027-despite-slowing-demand",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-18",
-        "title": "Inside the US Army Special Ops Unit Preparing for the Drone Age",
-        "url": "https://www.businessinsider.com/inside-us-army-special-operations-drone-training-2026-12",
-        "cat": "기술"
       }
     ]
   }
