@@ -1,99 +1,141 @@
 {
-  "asOfDate": "2026.12.21",
+  "asOfDate": "2026.12.22",
   "fx": {
-    "usdkrw": 1345
+    "usdkrw": 1333
   },
   "briefing": {
-    "dateLabel": "2026.12.21 (월)",
-    "headline": "인공지능 기술을 접목한 로봇의 활용 범위가 스포츠와 가전을 넘어 글로벌 시장 전반으로 빠르게 확대되고 있습니다.",
-    "summary": "스포츠 시연과 정밀 제어 등 인공지능 로봇 기술의 발전이 주목받는 가운데 글로벌 주요 국가의 휴머노이드 로봇 시장이 가파른 성장세를 보이고 있습니다.",
+    "dateLabel": "2026.12.22 (화)",
+    "headline": "로보틱스와 인공지능 기술의 고도화가 산업 투자 확대와 실생활 적용으로 이어지고 있습니다.",
+    "summary": "글로벌 기업들의 로봇 사업 진출과 인프라 투자가 활발해지는 가운데 스포츠와 조리 등 다양한 영역에서 인공지능 로봇의 실전 응용 가능성이 검증되고 있습니다.",
     "points": [
-      "인공지능 로봇이 전 배드민턴 세계 1위 선수와의 대결에서 대승을 거두며 정교한 고속 동적 제어 기술력을 입증했습니다.",
-      "겨울 세일 시즌을 맞이해 가성비와 성능을 갖춘 가정용 로봇청소기가 반려동물 보유 가구를 중심으로 높은 호응을 얻고 있습니다.",
-      "중국의 휴머노이드 로봇 시장이 오는 2027년까지 60% 수준의 높은 성장률을 기록하며 급성장할 것으로 전망됩니다."
+      "현대차와 기아가 로보틱스 분야에 대한 구체적인 투자 계획을 발표하면서 주가가 급등세를 보였습니다.",
+      "인공지능 배드민턴 로봇이 세계 챔피언과의 시범 경기에서 세트를 따내며 정교한 로보틱스 제어 기술의 발전을 입증했습니다.",
+      "폭스콘이 모빌리티, 인공지능, 로보틱스, 디지털 헬스케어를 결합한 미래 기술 전략을 공개하며 차세대 기술 시장 선점에 나섰습니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-20",
-        "title": "AI 로봇, 전 배드민턴 세계 1위 쉬위치에 21-4 완승하며 화제",
-        "url": "https://sports.ndtv.com/badminton/ai-robot-stuns-former-badminton-world-no-1-shi-yuqi-beats-him-21-4-in-a-game-match-video-viral-watch-12490386",
+        "date": "2026-12-21",
+        "title": "인공지능 로봇, 배드민턴 세계 챔피언을 상대로 한 세트 압승을 거두며 놀라움 안겨",
+        "url": "https://www.libertaddigital.com/deportes/mas-deporte/2026-12-21/un-robot-con-ia-sorprende-al-campeon-mundial-de-badminton-ganandole-un-set-de-paliza-7508122/",
         "cat": "기술"
       },
       {
-        "date": "2026-12-20",
-        "title": "IIT 뭄바이 행사서 관중 환호 이끌어낸 로봇의 최신 댄스 시연",
-        "url": "https://www.indiatoday.in/trending-news/story/robot-attempts-tamannaahs-viral-aaj-ki-raat-moves-gets-crowd-cheering-at-iit-bombay-3065315-2026-12-20",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-20",
-        "title": "미래 휴머노이드 로봇은 누구에 의해 어떻게 훈련되는가",
-        "url": "https://cadenaser.com/nacional/2026/12/20/como-y-quien-entrena-a-los-robots-humanoides-del-futuro-cadena-ser/",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-20",
-        "title": "겨울 세일서 대폭 할인된 '완벽한' 로봇청소기에 반려동물 보호자들 찬사",
-        "url": "https://www.dailypost.co.uk/whats-on/shopping/pet-owners-praise-perfect-robot-35073665",
+        "date": "2026-12-21",
+        "title": "에센의 페루 시장 성장 전략: 아르헨티나 주방용품 브랜드의 2027년 사업 준비",
+        "url": "https://gestion.pe/economia/empresas/la-receta-de-essen-para-crecer-en-peru-lo-que-alista-la-marca-argentina-de-ollas-en-2027-noticia/",
         "cat": "시장"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "샌드위치 조리 보조에 투입된 로봇, 실전 테스트에서는 인간 단독 작업이 더 우수",
+        "url": "https://www.larazon.es/tecnologia-consumo/pusieron-robot-ayudar-preparar-sandwiches-canapes-prueba-cocinar-solos-salio-mejor_202612216b285339a7447d0a78c6d6fc.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "배드민턴 로봇, 세계 챔피언 스위치치에 충격을 주었으나 접전 끝 패배",
+        "url": "https://interestingengineering.com/ai-robotics/badminton-robot-stuns-chinese-ace-player",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "현대차·기아, 로보틱스 사업 확대 계획 발표에 주가 급등",
+        "url": "https://www.latribunadeciudadreal.es/noticia/z4144e8d7-54f6-41ef-84cee00bdd9921b5/202612/hyundai-y-kia-se-disparan-en-bolsa-por-sus-planes-de-robotica",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "스위치치, 인공지능 로봇과의 시범 경기에서 고전 끝에 승리",
+        "url": "https://www.tribunnews.com/sport/7927682/shi-yu-qi-kewalahan-hadapi-robot-ai-nyaris-kalah-di-laga-ekshibisi",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "손 안 대는 겨울철 청소: 먼지와 반려동물 털을 잡는 2만 5천 루피 이하 소형 로봇청소기",
+        "url": "https://www.livemint.com/gadgets-and-appliances/want-hands-free-winter-cleaning-these-compact-robot-vacuums-under-25-000-tackle-dust-and-pet-hair-11797833785217.html",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "로봇 세대를 맞아 현대 노동 인력을 준비하는 방안",
+        "url": "https://www.cityam.com/preparing-todays-workforce-for-the-robot-generation/",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "새로운 미래인가? 중국 스위치치, 인공지능 로봇 위룽과의 대결서 승리",
+        "url": "https://www.thestar.com.my/sport/badminton/2026/12/21/a-new-future-china039s-yuqi-outlasts-ai-rival---yulong-the-robot",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "칼과 포크로 무장한 로봇들의 격돌, 캐나다 브리티시컬럼비아 로봇 전투 리그 개막",
+        "url": "https://www.baytoday.ca/national-news/bots-battle-with-blades-forks-and-rubber-chickens-in-bc-robot-combat-league-13154011",
+        "cat": "경쟁"
       }
     ],
     "global": [
       {
-        "date": "2026-12-20",
-        "title": "Maharashtra: Thane ZP Schools To Introduce AI, Robotics & Coding For Students Under 'Saksham Shala Abhiyan'",
-        "url": "https://www.freepressjournal.in/mumbai/maharashtra-thane-zp-schools-to-introduce-ai-robotics-coding-for-students-under-saksham-shala-abhiyan",
+        "date": "2026-12-21",
+        "title": "OpenAI unveils Voyager programme, offers select firms access to advanced AI capabilities through GPT-Ada",
+        "url": "https://www.firstpost.com/tech/openai-unveils-voyager-programme-offers-select-firms-access-to-advanced-ai-capabilities-through-gpt-ada-14068151.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "Punjab Govt Upgrades All 118 Schools Of Eminence With Smart Classrooms, Robotics Labs, Modern Facilities",
+        "url": "https://www.news18.com/india/punjab-govt-upgrades-all-118-schools-of-eminence-with-smart-classrooms-robotics-labs-ws-l-10477379.html",
         "cat": "정책"
       },
       {
-        "date": "2026-12-20",
-        "title": "Little KITEs students turn coding skills into tools for elderly care",
-        "url": "https://www.thehindu.com/news/national/kerala/little-kites-students-turn-coding-skills-into-tools-for-elderly-care/article71835302.ece",
+        "date": "2026-12-21",
+        "title": "OpenAI’s new ‘Voyager’ program will give businesses early access to its new AI models.",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060112/openais-new-voyager-program-will-give-businesses-early-access-to-its-new-ai-models",
         "cat": "기술"
       },
       {
-        "date": "2026-12-20",
-        "title": "India aerospace, defence firms ramp up senior hiring; CXO salaries touch Rs 1.8 crore",
-        "url": "https://economictimes.indiatimes.com/jobs/c-suite/india-aerospace-defence-firms-ramp-up-senior-hiring-cxo-salaries-touch-rs-1-8-crore/articleshow/136883917.cms",
+        "date": "2026-12-21",
+        "title": "Union Minister Shivraj Singh Chouhan Announces ₹300-Crore Agriculture Engineering College In Budhni; Classes Likely From 2028-29 | VIDEO",
+        "url": "https://www.freepressjournal.in/bhopal/union-minister-shivraj-singh-chouhan-announces-300-crore-agriculture-engineering-college-in-budhni-classes-likely-from-2028-29-video",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "NN, Inc. Scales Up Growth Investments in AI Robotics and Defense, and Announces Return to Russell 2000® Index",
+        "url": "https://www.manilatimes.net/2026/12/21/tmt-newswire/globenewswire/nn-inc-scales-up-growth-investments-in-ai-robotics-and-defense-and-announces-return-to-russell-2000-index/2495350",
         "cat": "시장"
       },
       {
-        "date": "2026-12-19",
-        "title": "China’s humanoid robot market set for 60pc growth in 2027",
-        "url": "https://www.nation.com.pk/20-Dec-2026/china-s-humanoid-robot-market-set-60pc-growth-2027",
-        "cat": "시장"
+        "date": "2026-12-21",
+        "title": "I Visited the Army's New Robotics School. Here's a Look Inside.",
+        "url": "https://www.businessinsider.com/army-robotics-training-school-inside-photos-2026-12",
+        "cat": "정책"
       },
       {
-        "date": "2026-12-19",
-        "title": "China’s humanoid robot market set for 60% growth in 2027",
-        "url": "https://www.nation.com.pk/19-Dec-2026/china-s-humanoid-robot-market-set-60-percent-growth-2027",
-        "cat": "시장"
+        "date": "2026-12-21",
+        "title": "Anthropic co founder Jack Clark warns 2027 could be 10x more intense: What major AI changes is he expecting?",
+        "url": "https://www.businesstoday.in/technology/news/story/anthropic-co-founder-jack-clark-warns-2027-could-be-10x-more-intense-what-major-ai-changes-is-he-expecting-574691-2026-12-21",
+        "cat": "경쟁"
       },
       {
-        "date": "2026-12-19",
-        "title": "Chalapathi University showcases 245 innovations at Innoverse 2026",
-        "url": "https://www.thehindu.com/news/national/andhra-pradesh/chalapathi-university-showcases-245-innovations-at-innoverse-2026/article71834688.ece",
+        "date": "2026-12-21",
+        "title": "AI and Robotics Are the Greatest Health Tools Ever Created for Humanity",
+        "url": "https://www.naturalnews.com/2026-12-21-ai-robotics-greatest-health-tools-ever-created.html",
         "cat": "기술"
       },
       {
-        "date": "2026-12-19",
-        "title": "HCXRobot Launches Dual RaaS and RaaStp Ecosystem to Make Industrial Automation Accessible to Businesses and Individuals",
-        "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/globenewswire/hcxrobot-launches-dual-raas-and-raastp-ecosystem-to-make-industrial-automation-accessible-to-businesses-and-individuals/2494750",
+        "date": "2026-12-21",
+        "title": "Hon Hai Technology Group (Foxconn) To Converge On CES 2027 With Automotive, AI, Robotics, Digital Health",
+        "url": "https://www.prnewswire.co.uk/news-releases/hon-hai-technology-group-foxconn-to-converge-on-ces-2027-with-automotive-ai-robotics-digital-health-302972533.html",
         "cat": "시장"
       },
       {
-        "date": "2026-12-19",
-        "title": "Zen Technologies announces ₹70.29 crore stake purchases across defense tech",
-        "url": "https://www.newsbytesapp.com/news/business/zen-technologies-announces-rs7029-crore-stake-purchases-across-defense-tech/tldr",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-19",
-        "title": "Zen Technologies Approves Investments of ₹70 Crore in Five Defence, AI and Aerospace Firms",
-        "url": "https://www.cnbctv18.com/business/companies/zen-tech-expands-defence-aerospace-and-ai-portfolio-with-rs-70-crore-investments-in-five-companies-20057486.htm",
-        "cat": "시장"
+        "date": "2026-12-21",
+        "title": "Samsung Teases The Next Era Of TVs: What To Expect From 'The First Look 2027 Event'",
+        "url": "https://www.timesnownews.com/technology-science/samsung-teases-the-next-era-of-tvs-what-to-expect-from-the-first-look-2027-event-article-156705694",
+        "cat": "기술"
       }
     ]
   }
