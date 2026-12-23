@@ -1,140 +1,140 @@
 {
-  "asOfDate": "2026.12.22",
+  "asOfDate": "2026.12.23",
   "fx": {
-    "usdkrw": 1333
+    "usdkrw": 1339
   },
   "briefing": {
-    "dateLabel": "2026.12.22 (화)",
-    "headline": "로보틱스와 인공지능 기술의 고도화가 산업 투자 확대와 실생활 적용으로 이어지고 있습니다.",
-    "summary": "글로벌 기업들의 로봇 사업 진출과 인프라 투자가 활발해지는 가운데 스포츠와 조리 등 다양한 영역에서 인공지능 로봇의 실전 응용 가능성이 검증되고 있습니다.",
+    "dateLabel": "2026.12.23 (수)",
+    "headline": "휴머노이드 로봇 고도화와 산업 현장 적용이 가속화되는 가운데 글로벌 로봇 시장의 기술 경쟁과 정책 변화가 주목받고 있습니다.",
+    "summary": "사족보행 로봇의 도심 배송 시범 운용부터 물리적 인공지능 기반의 차세대 액추에이터 개발까지 로보틱스 산업 전반에서 혁신이 확산되고 있습니다.",
     "points": [
-      "현대차와 기아가 로보틱스 분야에 대한 구체적인 투자 계획을 발표하면서 주가가 급등세를 보였습니다.",
-      "인공지능 배드민턴 로봇이 세계 챔피언과의 시범 경기에서 세트를 따내며 정교한 로보틱스 제어 기술의 발전을 입증했습니다.",
-      "폭스콘이 모빌리티, 인공지능, 로보틱스, 디지털 헬스케어를 결합한 미래 기술 전략을 공개하며 차세대 기술 시장 선점에 나섰습니다."
+      "보스턴 다이내믹스는 사족보행 로봇 스팟을 활용한 도심 실전 배송 시범 사업의 운용 방식을 공개하며 물류 자동화 실현 가능성을 보여주었습니다.",
+      "중국 정부의 로봇 수출 제한 조치로 인해 미중 기술 갈등 속에서 인도가 새로운 로봇 산업 생산 거점으로 부상할 기회를 맞이했습니다.",
+      "이노사이언스와 유니온텍 지능기술은 질화갈륨 기술을 바탕으로 1,380억 달러 규모로 성장하는 휴머노이드 로봇 시장 공략에 본격적으로 나섰습니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-21",
-        "title": "인공지능 로봇, 배드민턴 세계 챔피언을 상대로 한 세트 압승을 거두며 놀라움 안겨",
-        "url": "https://www.libertaddigital.com/deportes/mas-deporte/2026-12-21/un-robot-con-ia-sorprende-al-campeon-mundial-de-badminton-ganandole-un-set-de-paliza-7508122/",
+        "date": "2026-12-22",
+        "title": "휴머노이드 로봇 성능 향상의 비결은 바로 인간",
+        "url": "https://www.kiplinger.com/business/the-secret-to-improving-humanoid-robots-humans",
         "cat": "기술"
       },
       {
-        "date": "2026-12-21",
-        "title": "에센의 페루 시장 성장 전략: 아르헨티나 주방용품 브랜드의 2027년 사업 준비",
-        "url": "https://gestion.pe/economia/empresas/la-receta-de-essen-para-crecer-en-peru-lo-que-alista-la-marca-argentina-de-ollas-en-2027-noticia/",
+        "date": "2026-12-22",
+        "title": "스마트폰이 흥미로워지기 위해 굳이 접힐 필요는 없음을 보여준 중국 기업들",
+        "url": "https://www.engadget.com/2352870/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting/",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "젤렌스키, 자체 로봇 개발 성공 성과 주장",
+        "url": "https://www.dn.se/direkt/ukraina/2026-12-22/zelenskyj-havdar-framgangar-med-egen-robot/",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "지갑을 잃어버렸나요? 2만 달러짜리 로봇이 도와줄 수 있습니다",
+        "url": "https://www.foxnews.com/tech/lost-wallet-20000-robot-could-help",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "크리스마스 시즌, 이 가격에 이만한 성능을 갖춘 로봇은 찾기 어렵다",
+        "url": "https://www.smartworld.it/tecnologia/robot-lavapavimenti-ecovacs-t90-omni-minimo-storico.html",
         "cat": "시장"
       },
       {
-        "date": "2026-12-21",
-        "title": "샌드위치 조리 보조에 투입된 로봇, 실전 테스트에서는 인간 단독 작업이 더 우수",
-        "url": "https://www.larazon.es/tecnologia-consumo/pusieron-robot-ayudar-preparar-sandwiches-canapes-prueba-cocinar-solos-salio-mejor_202612216b285339a7447d0a78c6d6fc.html",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "배드민턴 로봇, 세계 챔피언 스위치치에 충격을 주었으나 접전 끝 패배",
-        "url": "https://interestingengineering.com/ai-robotics/badminton-robot-stuns-chinese-ace-player",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "현대차·기아, 로보틱스 사업 확대 계획 발표에 주가 급등",
-        "url": "https://www.latribunadeciudadreal.es/noticia/z4144e8d7-54f6-41ef-84cee00bdd9921b5/202612/hyundai-y-kia-se-disparan-en-bolsa-por-sus-planes-de-robotica",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "스위치치, 인공지능 로봇과의 시범 경기에서 고전 끝에 승리",
-        "url": "https://www.tribunnews.com/sport/7927682/shi-yu-qi-kewalahan-hadapi-robot-ai-nyaris-kalah-di-laga-ekshibisi",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "손 안 대는 겨울철 청소: 먼지와 반려동물 털을 잡는 2만 5천 루피 이하 소형 로봇청소기",
-        "url": "https://www.livemint.com/gadgets-and-appliances/want-hands-free-winter-cleaning-these-compact-robot-vacuums-under-25-000-tackle-dust-and-pet-hair-11797833785217.html",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "로봇 세대를 맞아 현대 노동 인력을 준비하는 방안",
-        "url": "https://www.cityam.com/preparing-todays-workforce-for-the-robot-generation/",
+        "date": "2026-12-22",
+        "title": "미중 갈등 속 인도의 수혜? 중국의 로봇 수출 제한으로 맞이한 기회와 도전",
+        "url": "https://navbharattimes.indiatimes.com/business/business-news/china-robot-export-curbs-india-robotics-business-opportunity/articleshow/136949252.cms",
         "cat": "정책"
       },
       {
-        "date": "2026-12-21",
-        "title": "새로운 미래인가? 중국 스위치치, 인공지능 로봇 위룽과의 대결서 승리",
-        "url": "https://www.thestar.com.my/sport/badminton/2026/12/21/a-new-future-china039s-yuqi-outlasts-ai-rival---yulong-the-robot",
+        "date": "2026-12-22",
+        "title": "TV를 보는 동안 자국 없이 창문을 닦아주는 190유로 미만 창문 청소 로봇",
+        "url": "https://www.leparisien.fr/guide-shopping/maison/electromenager/pendant-que-vous-regardez-la-tv-ce-robot-laveur-de-vitres-a-moins-de-190-euros-nettoie-vos-fenetres-sans-laisser-de-traces-22-12-2026-BWFZWGBTSBE37A2LHIB4DQE36M.php",
         "cat": "기술"
       },
       {
-        "date": "2026-12-21",
-        "title": "칼과 포크로 무장한 로봇들의 격돌, 캐나다 브리티시컬럼비아 로봇 전투 리그 개막",
-        "url": "https://www.baytoday.ca/national-news/bots-battle-with-blades-forks-and-rubber-chickens-in-bc-robot-combat-league-13154011",
-        "cat": "경쟁"
+        "date": "2026-12-22",
+        "title": "보스턴 다이내믹스 스팟 로봇 배송: 보스턴 시범 프로젝트 작동 방식",
+        "url": "https://www.masslive.com/news/2026/12/could-a-dog-like-robot-replace-your-delivery-drivers-job-boston-is-finding-out-right-now.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "로봇의 난동? 통제 불능 상태 기계를 제압하는 남성의 영상 화제",
+        "url": "https://indianexpress.com/shorts/trending/trending-globally/robot-throws-a-tantrum-viral-video-11016253/",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "기아, CES 2027에서 4종의 PBV 콘셉트와 로보틱스 및 인공지능 공개",
+        "url": "https://www.affaritaliani.it/motori/kia-al-ces-2027-quattro-concept-pbv-robotica-e-intelligenza-artificiale.html",
+        "cat": "시장"
       }
     ],
     "global": [
       {
-        "date": "2026-12-21",
-        "title": "OpenAI unveils Voyager programme, offers select firms access to advanced AI capabilities through GPT-Ada",
-        "url": "https://www.firstpost.com/tech/openai-unveils-voyager-programme-offers-select-firms-access-to-advanced-ai-capabilities-through-gpt-ada-14068151.html",
+        "date": "2026-12-22",
+        "title": "The Secret to Improving Humanoid Robots? Humans",
+        "url": "https://www.kiplinger.com/business/the-secret-to-improving-humanoid-robots-humans",
         "cat": "기술"
       },
       {
-        "date": "2026-12-21",
-        "title": "Punjab Govt Upgrades All 118 Schools Of Eminence With Smart Classrooms, Robotics Labs, Modern Facilities",
-        "url": "https://www.news18.com/india/punjab-govt-upgrades-all-118-schools-of-eminence-with-smart-classrooms-robotics-labs-ws-l-10477379.html",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "OpenAI’s new ‘Voyager’ program will give businesses early access to its new AI models.",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1060112/openais-new-voyager-program-will-give-businesses-early-access-to-its-new-ai-models",
+        "date": "2026-12-22",
+        "title": "Dr. Jothydev Kesavadev: Transforming diabetes care through technology, research",
+        "url": "https://www.forbesindia.com/upfront/brand-connect/dr-jothydev-kesavadev-transforming-diabetes-care-through-technology-research-and-patient-centred-innovation-article/3000906",
         "cat": "기술"
       },
       {
-        "date": "2026-12-21",
-        "title": "Union Minister Shivraj Singh Chouhan Announces ₹300-Crore Agriculture Engineering College In Budhni; Classes Likely From 2028-29 | VIDEO",
-        "url": "https://www.freepressjournal.in/bhopal/union-minister-shivraj-singh-chouhan-announces-300-crore-agriculture-engineering-college-in-budhni-classes-likely-from-2028-29-video",
-        "cat": "정책"
+        "date": "2026-12-22",
+        "title": "OptiValue Tek Enters Underwater Robotics with AUV Technology Transfer Agreement",
+        "url": "https://www.lokmattimes.com/business/optivalue-tek-enters-underwater-robotics-with-auv-technology-transfer-agreement-a001/",
+        "cat": "기술"
       },
       {
-        "date": "2026-12-21",
-        "title": "NN, Inc. Scales Up Growth Investments in AI Robotics and Defense, and Announces Return to Russell 2000® Index",
-        "url": "https://www.manilatimes.net/2026/12/21/tmt-newswire/globenewswire/nn-inc-scales-up-growth-investments-in-ai-robotics-and-defense-and-announces-return-to-russell-2000-index/2495350",
+        "date": "2026-12-22",
+        "title": "Innoscience and Uniontec Intelligent Target the $138 Billion Humanoid Robotics Market with GaN Technology",
+        "url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/pr-newswire/innoscience-and-uniontec-intelligent-target-the-138-billion-humanoid-robotics-market-with-gan-technology/2495971",
         "cat": "시장"
       },
       {
-        "date": "2026-12-21",
-        "title": "I Visited the Army's New Robotics School. Here's a Look Inside.",
-        "url": "https://www.businessinsider.com/army-robotics-training-school-inside-photos-2026-12",
+        "date": "2026-12-22",
+        "title": "India Budget 2027: Will the moonshots meet the market in India's rising Gen Z factories?",
+        "url": "https://economictimes.indiatimes.com/news/economy/policy/india-budget-2027-expectations-drone-manufacturing-space-industry-biotechnology-robotics-deep-tech-will-the-moonshots-meet-the-market-in-indias-rising-gen-z-factories/articleshow/136943638.cms",
         "cat": "정책"
       },
       {
-        "date": "2026-12-21",
-        "title": "Anthropic co founder Jack Clark warns 2027 could be 10x more intense: What major AI changes is he expecting?",
-        "url": "https://www.businesstoday.in/technology/news/story/anthropic-co-founder-jack-clark-warns-2027-could-be-10x-more-intense-what-major-ai-changes-is-he-expecting-574691-2026-12-21",
-        "cat": "경쟁"
+        "date": "2026-12-22",
+        "title": "Primax Tymphany Group to Showcase Edge AISF™ From Robotics to Automotive at CES 2027",
+        "url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/pr-newswire/primax-tymphany-group-to-showcase-edge-aisf-from-robotics-to-automotive-at-ces-2027/2495862",
+        "cat": "기술"
       },
       {
-        "date": "2026-12-21",
-        "title": "AI and Robotics Are the Greatest Health Tools Ever Created for Humanity",
-        "url": "https://www.naturalnews.com/2026-12-21-ai-robotics-greatest-health-tools-ever-created.html",
+        "date": "2026-12-22",
+        "title": "OpenAI launches Voyager programme, gives select companies access to powerful GPT-Ada AI model",
+        "url": "https://www.livemint.com/ai/openai-launches-voyager-programme-gives-select-companies-access-to-powerful-gpt-ada-ai-model-11797912659371.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "Galileo C1--W Robot Dog Brings Reliable Verification Inside Europe's Luxury Building Sites",
+        "url": "https://www.prnewswire.co.uk/news-releases/galileo-c1w-robot-dog-brings-reliable-verification-inside-europes-luxury-building-sites-302973239.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "Futronic to Unveil the Next Generation Humanoid Robot Actuator Lineup for the First Time at CES 2027",
+        "url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/pr-newswire/futronic-to-unveil-the-next-generation-humanoid-robot-actuator-lineup-for-the-first-time-at-ces-2027/2495794",
         "cat": "기술"
       },
       {
         "date": "2026-12-21",
-        "title": "Hon Hai Technology Group (Foxconn) To Converge On CES 2027 With Automotive, AI, Robotics, Digital Health",
-        "url": "https://www.prnewswire.co.uk/news-releases/hon-hai-technology-group-foxconn-to-converge-on-ces-2027-with-automotive-ai-robotics-digital-health-302972533.html",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-21",
-        "title": "Samsung Teases The Next Era Of TVs: What To Expect From 'The First Look 2027 Event'",
-        "url": "https://www.timesnownews.com/technology-science/samsung-teases-the-next-era-of-tvs-what-to-expect-from-the-first-look-2027-event-article-156705694",
+        "title": "Synfini Winter Release Advances Physical AI Models & Robotics for Medicinal Chemistry",
+        "url": "https://www.manilatimes.net/2026/12/21/tmt-newswire/globenewswire/synfini-winter-release-advances-physical-ai-models-robotics-for-medicinal-chemistry/2495627",
         "cat": "기술"
       }
     ]
