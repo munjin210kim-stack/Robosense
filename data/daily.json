@@ -1,141 +1,135 @@
 {
-  "asOfDate": "2026.12.23",
+  "asOfDate": "2026.12.24",
   "fx": {
     "usdkrw": 1339
   },
   "briefing": {
-    "dateLabel": "2026.12.23 (수)",
-    "headline": "휴머노이드 로봇 고도화와 산업 현장 적용이 가속화되는 가운데 글로벌 로봇 시장의 기술 경쟁과 정책 변화가 주목받고 있습니다.",
-    "summary": "사족보행 로봇의 도심 배송 시범 운용부터 물리적 인공지능 기반의 차세대 액추에이터 개발까지 로보틱스 산업 전반에서 혁신이 확산되고 있습니다.",
+    "dateLabel": "2026.12.24 (목)",
+    "headline": "로보틱스 산업 최신 동향",
+    "summary": "2026.12.24 기준 국내외 로보틱스 업계 주요 뉴스 19건을 정리했습니다.",
     "points": [
-      "보스턴 다이내믹스는 사족보행 로봇 스팟을 활용한 도심 실전 배송 시범 사업의 운용 방식을 공개하며 물류 자동화 실현 가능성을 보여주었습니다.",
-      "중국 정부의 로봇 수출 제한 조치로 인해 미중 기술 갈등 속에서 인도가 새로운 로봇 산업 생산 거점으로 부상할 기회를 맞이했습니다.",
-      "이노사이언스와 유니온텍 지능기술은 질화갈륨 기술을 바탕으로 1,380억 달러 규모로 성장하는 휴머노이드 로봇 시장 공략에 본격적으로 나섰습니다."
+      "Il robot economicao che aspira e lava è il Tapo RV30 Max Turbo scontato di 200€",
+      "Foundry Robotics raises $19 million in its 1st year",
+      "All this robot school needs is Will Smith."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-22",
-        "title": "휴머노이드 로봇 성능 향상의 비결은 바로 인간",
-        "url": "https://www.kiplinger.com/business/the-secret-to-improving-humanoid-robots-humans",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "스마트폰이 흥미로워지기 위해 굳이 접힐 필요는 없음을 보여준 중국 기업들",
-        "url": "https://www.engadget.com/2352870/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting/",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "젤렌스키, 자체 로봇 개발 성공 성과 주장",
-        "url": "https://www.dn.se/direkt/ukraina/2026-12-22/zelenskyj-havdar-framgangar-med-egen-robot/",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "지갑을 잃어버렸나요? 2만 달러짜리 로봇이 도와줄 수 있습니다",
-        "url": "https://www.foxnews.com/tech/lost-wallet-20000-robot-could-help",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "크리스마스 시즌, 이 가격에 이만한 성능을 갖춘 로봇은 찾기 어렵다",
-        "url": "https://www.smartworld.it/tecnologia/robot-lavapavimenti-ecovacs-t90-omni-minimo-storico.html",
+        "date": "2026-12-23",
+        "title": "Il robot economicao che aspira e lava è il Tapo RV30 Max Turbo scontato di 200€",
+        "url": "https://www.smartworld.it/tecnologia/robot-aspirapolvere-lavapavimenti-tapo-rv30-minimo-storico.html",
         "cat": "시장"
       },
       {
-        "date": "2026-12-22",
-        "title": "미중 갈등 속 인도의 수혜? 중국의 로봇 수출 제한으로 맞이한 기회와 도전",
-        "url": "https://navbharattimes.indiatimes.com/business/business-news/china-robot-export-curbs-india-robotics-business-opportunity/articleshow/136949252.cms",
-        "cat": "정책"
+        "date": "2026-12-23",
+        "title": "All this robot school needs is Will Smith.",
+        "url": "https://www.theverge.com/tech/1061926/all-this-robot-school-needs-is-will-smith",
+        "cat": "시장"
       },
       {
-        "date": "2026-12-22",
-        "title": "TV를 보는 동안 자국 없이 창문을 닦아주는 190유로 미만 창문 청소 로봇",
-        "url": "https://www.leparisien.fr/guide-shopping/maison/electromenager/pendant-que-vous-regardez-la-tv-ce-robot-laveur-de-vitres-a-moins-de-190-euros-nettoie-vos-fenetres-sans-laisser-de-traces-22-12-2026-BWFZWGBTSBE37A2LHIB4DQE36M.php",
-        "cat": "기술"
+        "date": "2026-12-23",
+        "title": "'Dystopian' humanoid facility sparks I, Robot comparisons as tech boss says ‘nobody knows what's coming’",
+        "url": "https://www.ladbible.com/technology/robot-humanoid-facility-ai-technology-world-news-467059-20261223",
+        "cat": "시장"
       },
       {
-        "date": "2026-12-22",
-        "title": "보스턴 다이내믹스 스팟 로봇 배송: 보스턴 시범 프로젝트 작동 방식",
-        "url": "https://www.masslive.com/news/2026/12/could-a-dog-like-robot-replace-your-delivery-drivers-job-boston-is-finding-out-right-now.html",
-        "cat": "기술"
+        "date": "2026-12-23",
+        "title": "Robots Could Assemble Ikea Furniture in a Year, Robotics Founder Says",
+        "url": "https://www.businessinsider.com/robots-assemble-ikea-furniture-prediction-sergey-levine-2026-12",
+        "cat": "시장"
       },
       {
-        "date": "2026-12-22",
-        "title": "로봇의 난동? 통제 불능 상태 기계를 제압하는 남성의 영상 화제",
-        "url": "https://indianexpress.com/shorts/trending/trending-globally/robot-throws-a-tantrum-viral-video-11016253/",
-        "cat": "기술"
+        "date": "2026-12-23",
+        "title": "Figure AI unveils the Loop for real-world humanoid robot training",
+        "url": "https://www.newsbytesapp.com/news/science/figure-ai-unveils-the-loop-for-real-world-humanoid-robot-training/tldr",
+        "cat": "시장"
       },
       {
-        "date": "2026-12-22",
-        "title": "기아, CES 2027에서 4종의 PBV 콘셉트와 로보틱스 및 인공지능 공개",
-        "url": "https://www.affaritaliani.it/motori/kia-al-ces-2027-quattro-concept-pbv-robotica-e-intelligenza-artificiale.html",
+        "date": "2026-12-23",
+        "title": "Super Humanoid: el robot surcoreano que quiere sustituir a las excavadoras",
+        "url": "https://www.larazon.es/tecnologia/super-humanoid-robot-surcoreano-que-quiere-sustituir-excavadoras_202612236b2ba891e379b114e4e31916.html",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Sur le marché de Noël des Champs-Élysées, une employée grièvement blessée aux mains par une machine à beignets",
+        "url": "https://www.franceinfo.fr/faits-divers/sur-le-marche-de-noel-des-champs-elysees-une-employee-grievement-blessee-aux-mains-par-une-machine-a-beignets_8341331.html",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Pet owners praise 'perfect' robot vacuum and mop with £648 discount",
+        "url": "https://www.express.co.uk/life-style/property/2276362/robot-vacuum-mop-648-discount",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Wheeled Alpha robots log 222,000 runs across three factory tasks",
+        "url": "https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Cómo un robot Xiaomi que barre, friega y llega a los bordes con dos brazos puede costar menos de 450 euros",
+        "url": "https://www.larazon.es/compras/como-robot-xiaomi-que-barre-friega-llega-bordes-dos-brazos-puede-costar-menos-450-euros-3v3r_202612236b29109cca3ee244ee08e8fa.html",
         "cat": "시장"
       }
     ],
     "global": [
       {
-        "date": "2026-12-22",
-        "title": "The Secret to Improving Humanoid Robots? Humans",
-        "url": "https://www.kiplinger.com/business/the-secret-to-improving-humanoid-robots-humans",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "Dr. Jothydev Kesavadev: Transforming diabetes care through technology, research",
-        "url": "https://www.forbesindia.com/upfront/brand-connect/dr-jothydev-kesavadev-transforming-diabetes-care-through-technology-research-and-patient-centred-innovation-article/3000906",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "OptiValue Tek Enters Underwater Robotics with AUV Technology Transfer Agreement",
-        "url": "https://www.lokmattimes.com/business/optivalue-tek-enters-underwater-robotics-with-auv-technology-transfer-agreement-a001/",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "Innoscience and Uniontec Intelligent Target the $138 Billion Humanoid Robotics Market with GaN Technology",
-        "url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/pr-newswire/innoscience-and-uniontec-intelligent-target-the-138-billion-humanoid-robotics-market-with-gan-technology/2495971",
+        "date": "2026-12-23",
+        "title": "Foundry Robotics raises $19 million in its 1st year",
+        "url": "https://www.newsbytesapp.com/news/business/foundry-robotics-raises-19-million-in-its-1st-year/tldr",
         "cat": "시장"
       },
       {
-        "date": "2026-12-22",
-        "title": "India Budget 2027: Will the moonshots meet the market in India's rising Gen Z factories?",
-        "url": "https://economictimes.indiatimes.com/news/economy/policy/india-budget-2027-expectations-drone-manufacturing-space-industry-biotechnology-robotics-deep-tech-will-the-moonshots-meet-the-market-in-indias-rising-gen-z-factories/articleshow/136943638.cms",
-        "cat": "정책"
+        "date": "2026-12-23",
+        "title": "At 27, Adarsh Kulkarni built an AI manufacturing startup that combines robots with human workers; Foundry Robotics raised $19 million in its first year and secured major defence and industrial contrac",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/at-27-adarsh-kulkarni-built-an-ai-manufacturing-startup-that-combines-robots-with-human-workers-foundry-robotics-raised-19-million-in-its-first-year-and-secured-major-defence-and-industrial-contracts/articleshow/136972498.cms",
+        "cat": "시장"
       },
       {
-        "date": "2026-12-22",
-        "title": "Primax Tymphany Group to Showcase Edge AISF™ From Robotics to Automotive at CES 2027",
-        "url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/pr-newswire/primax-tymphany-group-to-showcase-edge-aisf-from-robotics-to-automotive-at-ces-2027/2495862",
-        "cat": "기술"
+        "date": "2026-12-23",
+        "title": "Robots Could Assemble Ikea Furniture in a Year, Robotics Founder Says",
+        "url": "https://www.businessinsider.com/robots-assemble-ikea-furniture-prediction-sergey-levine-2026-12",
+        "cat": "시장"
       },
       {
-        "date": "2026-12-22",
-        "title": "OpenAI launches Voyager programme, gives select companies access to powerful GPT-Ada AI model",
-        "url": "https://www.livemint.com/ai/openai-launches-voyager-programme-gives-select-companies-access-to-powerful-gpt-ada-ai-model-11797912659371.html",
-        "cat": "기술"
+        "date": "2026-12-23",
+        "title": "Figure AI unveils the Loop for real-world humanoid robot training",
+        "url": "https://www.newsbytesapp.com/news/science/figure-ai-unveils-the-loop-for-real-world-humanoid-robot-training/tldr",
+        "cat": "시장"
       },
       {
-        "date": "2026-12-22",
-        "title": "Galileo C1--W Robot Dog Brings Reliable Verification Inside Europe's Luxury Building Sites",
-        "url": "https://www.prnewswire.co.uk/news-releases/galileo-c1w-robot-dog-brings-reliable-verification-inside-europes-luxury-building-sites-302973239.html",
-        "cat": "기술"
+        "date": "2026-12-23",
+        "title": "Budget 2027: India's Gen Z economy is waiting for its talent factory to fire up",
+        "url": "https://economictimes.indiatimes.com/news/economy/policy/budget-2027-job-expectations-indias-gen-z-economy-is-waiting-for-its-talent-factory-to-fire-up-semiconductor-skilling-employment-advanced-technology-ai-jobs/articleshow/136972679.cms",
+        "cat": "시장"
       },
       {
-        "date": "2026-12-22",
-        "title": "Futronic to Unveil the Next Generation Humanoid Robot Actuator Lineup for the First Time at CES 2027",
-        "url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/pr-newswire/futronic-to-unveil-the-next-generation-humanoid-robot-actuator-lineup-for-the-first-time-at-ces-2027/2495794",
-        "cat": "기술"
+        "date": "2026-12-23",
+        "title": "KP adviser calls for AI, research-based learning in colleges",
+        "url": "https://www.nation.com.pk/23-Dec-2026/kp-adviser-calls-ai-research-based-learning-colleges",
+        "cat": "시장"
       },
       {
-        "date": "2026-12-21",
-        "title": "Synfini Winter Release Advances Physical AI Models & Robotics for Medicinal Chemistry",
-        "url": "https://www.manilatimes.net/2026/12/21/tmt-newswire/globenewswire/synfini-winter-release-advances-physical-ai-models-robotics-for-medicinal-chemistry/2495627",
-        "cat": "기술"
+        "date": "2026-12-23",
+        "title": "Europe's factory advantage: How it plans to challenge US, China in AI robot race",
+        "url": "https://www.thenews.com.pk/latest/1428741-europes-factory-advantage-how-it-plans-to-challenge-us-china-in-ai-robot-race",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "New Super Humanoid packs a massive 1,300",
+        "url": "https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas",
+        "url": "https://www.manilatimes.net/2026/12/23/tmt-newswire/pr-newswire/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas/2496556",
+        "cat": "시장"
       }
     ]
   }
