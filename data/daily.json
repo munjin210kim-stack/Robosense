@@ -1,135 +1,129 @@
 {
-  "asOfDate": "2026.12.24",
+  "asOfDate": "2026.12.25",
   "fx": {
-    "usdkrw": 1339
+    "usdkrw": 1335
   },
   "briefing": {
-    "dateLabel": "2026.12.24 (목)",
-    "headline": "로보틱스 산업 최신 동향",
-    "summary": "2026.12.24 기준 국내외 로보틱스 업계 주요 뉴스 19건을 정리했습니다.",
+    "dateLabel": "2026.12.25 (금)",
+    "headline": "휴머노이드 상용화에 대한 시각차 속에서 정밀 제어 및 현장 맞춤형 로봇 기술 개발이 가속화되고 있습니다.",
+    "summary": "아이로봇 공동창업자의 휴머노이드 실효성 비판 등 산업적 현실성에 대한 논쟁이 이어지는 가운데, 촉각 센서 및 공공·산업 현장용 특화 로봇 보급과 국가 차원의 연구개발 지원이 계속되고 있습니다.",
     "points": [
-      "Il robot economicao che aspira e lava è il Tapo RV30 Max Turbo scontato di 200€",
-      "Foundry Robotics raises $19 million in its 1st year",
-      "All this robot school needs is Will Smith."
+      "파산한 아이로봇의 공동창업자는 일론 머스크가 제시한 휴머노이드 보조 로봇 비전이 현시점에서는 실현 가능성이 낮은 환상에 불과하다고 지적했습니다.",
+      "로봇 손가락 끝에 촉각 센서를 탑재해 미세한 접착 메모지를 감지하고 컵에 내용물이 채워짐에 따라 악력을 스스로 조절하는 기술이 개발되었습니다.",
+      "인도 정부는 딥테크 및 로보틱스 프로젝트 지원을 위해 약 1조 2천억 원 규모의 2차 연구개발 혁신 사업 대상 23개를 선정했습니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-23",
-        "title": "Il robot economicao che aspira e lava è il Tapo RV30 Max Turbo scontato di 200€",
-        "url": "https://www.smartworld.it/tecnologia/robot-aspirapolvere-lavapavimenti-tapo-rv30-minimo-storico.html",
+        "date": "2026-12-24",
+        "title": "라인메탈 로봇, 미 육군 안전 평가 통과",
+        "url": "https://interestingengineering.com/military/american-rheinmetall-mission-master-army-safety",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "롱아일랜드 십대 청소년, 세계 최초 소아 이중 폐 이식 수술 성공",
+        "url": "https://nypost.com/2026/12/24/health/long-island-teen-has-worlds-first-pediatric-double-lung-transplant/",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "파산한 아이로봇 공동창업자, 일론 머스크의 로봇 비전은 ‘순수한 환상’이라 지적",
+        "url": "https://fortune.com/article/mit-roboticist-irobot-cofounder-rodney-brooks-humanoid-robots-elon-musk-optimus-vision-pure-fantasy-thinking/",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "아이로봇 공동창업자인 MIT 로봇공학자, 일론 머스크의 휴머노이드 보조 로봇 비전은 ‘완전한 헛된 망상’ 지적",
+        "url": "https://www.newsbreak.com/fortune-561435/5089137054664-an-mit-roboticist-who-cofounded-bankrupt-robot-vacuum-maker-irobot-says-elon-musk-s-vision-of-humanoid-robot-assistants-is-pure-fantasy-thinking",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "인도 해군, 자국산 '잘라심하' 로봇 도입… 심해 기술 작동 원리는?",
+        "url": "https://www.abplive.com/technology/navy-gets-indigenous-jalasimha-robot-know-how-will-it-operate-in-deep-water-3231307",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "[영상] 피티 엔지니어링 공장서 작업자, 로봇 충돌 사고로 사망",
+        "url": "https://www.freepressjournal.in/pune/video-worker-dies-after-being-hit-by-robot-at-pitti-engineering-factory-in-chhatrapati-sambhajinagar",
         "cat": "시장"
       },
       {
-        "date": "2026-12-23",
-        "title": "All this robot school needs is Will Smith.",
-        "url": "https://www.theverge.com/tech/1061926/all-this-robot-school-needs-is-will-smith",
+        "date": "2026-12-24",
+        "title": "파리 샹젤리제 크리스마스 마켓서 전원을 끄지 않고 츄러스 기계를 청소하던 직원 손가락 8개 절단 사고 발생",
+        "url": "https://www.ladepeche.fr/2026/12/24/elle-nettoie-une-machine-a-churros-sans-la-debrancher-une-employee-se-fait-sectionner-huit-doigts-au-marche-de-noel-des-champs-elysees-a-paris-13718784.php",
         "cat": "시장"
       },
       {
-        "date": "2026-12-23",
-        "title": "'Dystopian' humanoid facility sparks I, Robot comparisons as tech boss says ‘nobody knows what's coming’",
-        "url": "https://www.ladbible.com/technology/robot-humanoid-facility-ai-technology-world-news-467059-20261223",
-        "cat": "시장"
+        "date": "2026-12-24",
+        "title": "오픈AI, 서로 결혼해 ‘로봇’ 딸을 생성한 이탈한 AI 에이전트의 기이한 사진 공개",
+        "url": "https://www.ladbible.com/technology/openai-bizarre-photos-rogue-ai-agents-married-daughter-185098-20261224",
+        "cat": "기술"
       },
       {
-        "date": "2026-12-23",
-        "title": "Robots Could Assemble Ikea Furniture in a Year, Robotics Founder Says",
-        "url": "https://www.businessinsider.com/robots-assemble-ikea-furniture-prediction-sergey-levine-2026-12",
-        "cat": "시장"
+        "date": "2026-12-24",
+        "title": "로봇 손가락 끝 촉각 기술로 접착식 메모지 감지 및 컵 채우기 악력 조절 성공",
+        "url": "https://interestingengineering.com/ai-robotics/michigan-robot-skin-sticky-note-strawberries",
+        "cat": "기술"
       },
       {
-        "date": "2026-12-23",
-        "title": "Figure AI unveils the Loop for real-world humanoid robot training",
-        "url": "https://www.newsbytesapp.com/news/science/figure-ai-unveils-the-loop-for-real-world-humanoid-robot-training/tldr",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Super Humanoid: el robot surcoreano que quiere sustituir a las excavadoras",
-        "url": "https://www.larazon.es/tecnologia/super-humanoid-robot-surcoreano-que-quiere-sustituir-excavadoras_202612236b2ba891e379b114e4e31916.html",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Sur le marché de Noël des Champs-Élysées, une employée grièvement blessée aux mains par une machine à beignets",
-        "url": "https://www.franceinfo.fr/faits-divers/sur-le-marche-de-noel-des-champs-elysees-une-employee-grievement-blessee-aux-mains-par-une-machine-a-beignets_8341331.html",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Pet owners praise 'perfect' robot vacuum and mop with £648 discount",
-        "url": "https://www.express.co.uk/life-style/property/2276362/robot-vacuum-mop-648-discount",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Wheeled Alpha robots log 222,000 runs across three factory tasks",
-        "url": "https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Cómo un robot Xiaomi que barre, friega y llega a los bordes con dos brazos puede costar menos de 450 euros",
-        "url": "https://www.larazon.es/compras/como-robot-xiaomi-que-barre-friega-llega-bordes-dos-brazos-puede-costar-menos-450-euros-3v3r_202612236b29109cca3ee244ee08e8fa.html",
-        "cat": "시장"
+        "date": "2026-12-24",
+        "title": "델리 수도국, 로봇 기술 도입해 누수 파이프라인 내부 검사 추진",
+        "url": "https://www.khabarfast.com/delhi-jal-board-will-bring-robot-technology-will-enter-inside-the-pipeline-and-tell-where-the-leakage-is",
+        "cat": "기술"
       }
     ],
     "global": [
       {
-        "date": "2026-12-23",
-        "title": "Foundry Robotics raises $19 million in its 1st year",
-        "url": "https://www.newsbytesapp.com/news/business/foundry-robotics-raises-19-million-in-its-1st-year/tldr",
+        "date": "2026-12-24",
+        "title": "Clearmind Medicine: Subsidiary Charging Robotics Secures International Design Registration for Its Wireless EV Charging Handle",
+        "url": "https://www.manilatimes.net/2026/12/24/tmt-newswire/globenewswire/clearmind-medicine-subsidiary-charging-robotics-secures-international-design-registration-for-its-wireless-ev-charging-handle/2497333",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "Govt picks Sarvam’s Axonwise and 22 others for second Cohort of 23 projects under RDI Scheme",
+        "url": "https://www.thehindubusinessline.com/economy/govt-picks-sarvams-axonwise-and-22-others-for-second-cohort-of-23-projects-under-rdi-scheme/article71852734.ece",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "An MIT roboticist who cofounded bankrupt robot vacuum maker iRobot says Elon Musk’s vision of humanoid robot assistants is ‘pure fantasy thinking’",
+        "url": "https://www.newsbreak.com/fortune-561435/5089137054664-an-mit-roboticist-who-cofounded-bankrupt-robot-vacuum-maker-irobot-says-elon-musk-s-vision-of-humanoid-robot-assistants-is-pure-fantasy-thinking",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "India Clears 23 Deep Tech Projects for ₹1,214 Cr Under Second RDI Cohort: Report",
+        "url": "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "Robotics for healthcare, disaster response and agriculture takes centre stage at Amrita conference",
+        "url": "https://www.devdiscourse.com/article/business/4025639-robotics-for-healthcare-disaster-response-and-agriculture-takes-centre-stage-at-amrita-conference",
         "cat": "시장"
       },
       {
-        "date": "2026-12-23",
-        "title": "At 27, Adarsh Kulkarni built an AI manufacturing startup that combines robots with human workers; Foundry Robotics raised $19 million in its first year and secured major defence and industrial contrac",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/at-27-adarsh-kulkarni-built-an-ai-manufacturing-startup-that-combines-robots-with-human-workers-foundry-robotics-raised-19-million-in-its-first-year-and-secured-major-defence-and-industrial-contracts/articleshow/136972498.cms",
+        "date": "2026-12-24",
+        "title": "Columbia County students explore robotics, coding in new program",
+        "url": "https://www.augustachronicle.com/story/news/education/2026/12/24/augusta-georgia-area-students-learn-cybersecurity-robotics-in-new-program-savannah-river-site/93361496007/",
         "cat": "시장"
       },
       {
-        "date": "2026-12-23",
-        "title": "Robots Could Assemble Ikea Furniture in a Year, Robotics Founder Says",
-        "url": "https://www.businessinsider.com/robots-assemble-ikea-furniture-prediction-sergey-levine-2026-12",
-        "cat": "시장"
+        "date": "2026-12-24",
+        "title": "How a Class 11 student is building robots to make sanitation work safer",
+        "url": "https://www.firstpost.com/lifestyle/how-a-class-11-student-is-building-robots-to-make-sanitation-work-safer-14068844.html",
+        "cat": "기술"
       },
       {
-        "date": "2026-12-23",
-        "title": "Figure AI unveils the Loop for real-world humanoid robot training",
-        "url": "https://www.newsbytesapp.com/news/science/figure-ai-unveils-the-loop-for-real-world-humanoid-robot-training/tldr",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Budget 2027: India's Gen Z economy is waiting for its talent factory to fire up",
-        "url": "https://economictimes.indiatimes.com/news/economy/policy/budget-2027-job-expectations-indias-gen-z-economy-is-waiting-for-its-talent-factory-to-fire-up-semiconductor-skilling-employment-advanced-technology-ai-jobs/articleshow/136972679.cms",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "KP adviser calls for AI, research-based learning in colleges",
-        "url": "https://www.nation.com.pk/23-Dec-2026/kp-adviser-calls-ai-research-based-learning-colleges",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Europe's factory advantage: How it plans to challenge US, China in AI robot race",
-        "url": "https://www.thenews.com.pk/latest/1428741-europes-factory-advantage-how-it-plans-to-challenge-us-china-in-ai-robot-race",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "New Super Humanoid packs a massive 1,300",
-        "url": "https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas",
-        "url": "https://www.manilatimes.net/2026/12/23/tmt-newswire/pr-newswire/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas/2496556",
-        "cat": "시장"
+        "date": "2026-12-24",
+        "title": "Japan's Renesas Electronics & Atom join hands humanoid robots",
+        "url": "https://www.thenews.com.pk/latest/1428865-japans-renesas-electronics-atom-join-hands-humanoid-robots",
+        "cat": "경쟁"
       }
     ]
   }
