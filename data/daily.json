@@ -1,129 +1,141 @@
 {
-  "asOfDate": "2026.12.25",
+  "asOfDate": "2026.12.26",
   "fx": {
     "usdkrw": 1335
   },
   "briefing": {
-    "dateLabel": "2026.12.25 (금)",
-    "headline": "휴머노이드 상용화에 대한 시각차 속에서 정밀 제어 및 현장 맞춤형 로봇 기술 개발이 가속화되고 있습니다.",
-    "summary": "아이로봇 공동창업자의 휴머노이드 실효성 비판 등 산업적 현실성에 대한 논쟁이 이어지는 가운데, 촉각 센서 및 공공·산업 현장용 특화 로봇 보급과 국가 차원의 연구개발 지원이 계속되고 있습니다.",
+    "dateLabel": "2026.12.26 (토)",
+    "headline": "인공지능과 결합한 로보틱스 기술이 헬스케어 및 실생활 서비스 분야로 활발히 확대되고 있습니다.",
+    "summary": "글로벌 로보틱스 시장은 고령화 대응 및 의료·돌봄 중심의 상용화 서비스와 함께 로봇 전용 반도체 등 핵심 기술 개발이 동시에 가속화되는 흐름을 보이고 있습니다.",
     "points": [
-      "파산한 아이로봇의 공동창업자는 일론 머스크가 제시한 휴머노이드 보조 로봇 비전이 현시점에서는 실현 가능성이 낮은 환상에 불과하다고 지적했습니다.",
-      "로봇 손가락 끝에 촉각 센서를 탑재해 미세한 접착 메모지를 감지하고 컵에 내용물이 채워짐에 따라 악력을 스스로 조절하는 기술이 개발되었습니다.",
-      "인도 정부는 딥테크 및 로보틱스 프로젝트 지원을 위해 약 1조 2천억 원 규모의 2차 연구개발 혁신 사업 대상 23개를 선정했습니다."
+      "한국 시골 마을 어르신들 사이에서 인공지능 로봇이 정서적 교감을 돕는 새로운 생활 동반자로 자리 잡고 있습니다.",
+      "헬스케어 서비스 분야에서는 얼굴 표정과 외형적 특징을 갖춘 로봇에 대한 사용자 선호도가 높은 것으로 나타났습니다.",
+      "일본 반도체 기업 르네사스가 현지 스타트업과 협력하여 휴머노이드 로봇 전용 칩 개발에 본격 착수했습니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-24",
-        "title": "라인메탈 로봇, 미 육군 안전 평가 통과",
-        "url": "https://interestingengineering.com/military/american-rheinmetall-mission-master-army-safety",
+        "date": "2026-12-25",
+        "title": "러시아 미사일에 대한 전문가 분석",
+        "url": "https://www.expressen.se/nyheter/varlden/experten-om-ryska-roboten-mycket-allvarligt/",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "핀란드 대통령: 격추된 물체는 러시아 미사일일 가능성 높아",
+        "url": "https://www.dn.se/varlden/finlands-president-nedskjutna-foremalet-troligen-en-rysk-robot/",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "핀란드서 러시아 미사일 격추… 우메오에서 불과 300km 거리",
+        "url": "https://www.dagensps.se/varlden/trolig-rysk-robot-skots-ned-i-finland/",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "크리스테르손 스웨덴 총리: 우리는 핀란드 편에 서 있다",
+        "url": "https://www.svd.se/a/M518Br/kristersson-vi-star-i-solidaritet-med-finland",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "핀란드 대통령: 군 당국이 러시아 미사일 격추",
+        "url": "https://www.svt.se/nyheter/utrikes/finska-presidenten-forsvaret-skot-ner-rysk-robot",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "스툽 핀란드 대통령: 러시아 미사일이 핀란드 영공 침범",
+        "url": "https://www.svd.se/a/GPQA2x/stubb-rysk-robot-krankte-finlands-luftrum",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "격추된 물체는 러시아 미사일일 가능성 높음",
+        "url": "https://www.dn.se/direkt/2026-12-25/nedskjutna-foremalet-troligen-en-rysk-robot/",
+        "cat": "정책"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "인텔 로보틱스 총괄, 사람들은 얼굴이 있는 로봇을 헬스케어용으로 더 선호한다고 밝혀",
+        "url": "https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/",
         "cat": "기술"
       },
       {
-        "date": "2026-12-24",
-        "title": "롱아일랜드 십대 청소년, 세계 최초 소아 이중 폐 이식 수술 성공",
-        "url": "https://nypost.com/2026/12/24/health/long-island-teen-has-worlds-first-pediatric-double-lung-transplant/",
+        "date": "2026-12-25",
+        "title": "GPT-6.3, 33개 로보틱스 과제 중 5개를 10회 시도 전체에서 완수",
+        "url": "https://forklog.com/hub/en/ai/gpt-6-3-completed-5-of-33-robotics-tasks-on-all-10-attempts/",
         "cat": "기술"
       },
       {
-        "date": "2026-12-24",
-        "title": "파산한 아이로봇 공동창업자, 일론 머스크의 로봇 비전은 ‘순수한 환상’이라 지적",
-        "url": "https://fortune.com/article/mit-roboticist-irobot-cofounder-rodney-brooks-humanoid-robots-elon-musk-optimus-vision-pure-fantasy-thinking/",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "아이로봇 공동창업자인 MIT 로봇공학자, 일론 머스크의 휴머노이드 보조 로봇 비전은 ‘완전한 헛된 망상’ 지적",
-        "url": "https://www.newsbreak.com/fortune-561435/5089137054664-an-mit-roboticist-who-cofounded-bankrupt-robot-vacuum-maker-irobot-says-elon-musk-s-vision-of-humanoid-robot-assistants-is-pure-fantasy-thinking",
-        "cat": "경쟁"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "인도 해군, 자국산 '잘라심하' 로봇 도입… 심해 기술 작동 원리는?",
-        "url": "https://www.abplive.com/technology/navy-gets-indigenous-jalasimha-robot-know-how-will-it-operate-in-deep-water-3231307",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "[영상] 피티 엔지니어링 공장서 작업자, 로봇 충돌 사고로 사망",
-        "url": "https://www.freepressjournal.in/pune/video-worker-dies-after-being-hit-by-robot-at-pitti-engineering-factory-in-chhatrapati-sambhajinagar",
+        "date": "2026-12-25",
+        "title": "한국 시골 지역 노인들 사이에서 뜻밖의 우정을 싹틔우는 AI 로봇",
+        "url": "https://www.straitstimes.com/asia/east-asia/ai-robot-sparks-unexpected-friendships-among-elderly-in-rural-south-korea",
         "cat": "시장"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "파리 샹젤리제 크리스마스 마켓서 전원을 끄지 않고 츄러스 기계를 청소하던 직원 손가락 8개 절단 사고 발생",
-        "url": "https://www.ladepeche.fr/2026/12/24/elle-nettoie-une-machine-a-churros-sans-la-debrancher-une-employee-se-fait-sectionner-huit-doigts-au-marche-de-noel-des-champs-elysees-a-paris-13718784.php",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "오픈AI, 서로 결혼해 ‘로봇’ 딸을 생성한 이탈한 AI 에이전트의 기이한 사진 공개",
-        "url": "https://www.ladbible.com/technology/openai-bizarre-photos-rogue-ai-agents-married-daughter-185098-20261224",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "로봇 손가락 끝 촉각 기술로 접착식 메모지 감지 및 컵 채우기 악력 조절 성공",
-        "url": "https://interestingengineering.com/ai-robotics/michigan-robot-skin-sticky-note-strawberries",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "델리 수도국, 로봇 기술 도입해 누수 파이프라인 내부 검사 추진",
-        "url": "https://www.khabarfast.com/delhi-jal-board-will-bring-robot-technology-will-enter-inside-the-pipeline-and-tell-where-the-leakage-is",
-        "cat": "기술"
       }
     ],
     "global": [
       {
-        "date": "2026-12-24",
-        "title": "Clearmind Medicine: Subsidiary Charging Robotics Secures International Design Registration for Its Wireless EV Charging Handle",
-        "url": "https://www.manilatimes.net/2026/12/24/tmt-newswire/globenewswire/clearmind-medicine-subsidiary-charging-robotics-secures-international-design-registration-for-its-wireless-ev-charging-handle/2497333",
+        "date": "2026-12-25",
+        "title": "PNEURA Introduces Arc, a Personal Soft Robotic EV Charging System Set to Debut at CES 2027",
+        "url": "https://www.manilatimes.net/2026/12/25/tmt-newswire/globenewswire/pneura-introduces-arc-a-personal-soft-robotic-ev-charging-system-set-to-debut-at-ces-2027/2497556",
         "cat": "기술"
       },
       {
-        "date": "2026-12-24",
-        "title": "Govt picks Sarvam’s Axonwise and 22 others for second Cohort of 23 projects under RDI Scheme",
-        "url": "https://www.thehindubusinessline.com/economy/govt-picks-sarvams-axonwise-and-22-others-for-second-cohort-of-23-projects-under-rdi-scheme/article71852734.ece",
-        "cat": "정책"
+        "date": "2026-12-25",
+        "title": "DRDO completes deep-dive trials of Indigenous autonomous underwater vehicle in Arabian Sea",
+        "url": "https://zeenews.india.com/india/article-drdo-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea-3165817",
+        "cat": "기술"
       },
       {
-        "date": "2026-12-24",
-        "title": "An MIT roboticist who cofounded bankrupt robot vacuum maker iRobot says Elon Musk’s vision of humanoid robot assistants is ‘pure fantasy thinking’",
-        "url": "https://www.newsbreak.com/fortune-561435/5089137054664-an-mit-roboticist-who-cofounded-bankrupt-robot-vacuum-maker-irobot-says-elon-musk-s-vision-of-humanoid-robot-assistants-is-pure-fantasy-thinking",
+        "date": "2026-12-25",
+        "title": "Humans prefer robots for their healthcare, Intel robotics chief says, but only if they have faces",
+        "url": "https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "GPT-6.3 completed 5 of 33 robotics tasks on all 10 attempts",
+        "url": "https://forklog.com/hub/en/ai/gpt-6-3-completed-5-of-33-robotics-tasks-on-all-10-attempts/",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "Fusion CX Extends $3.91 Million Loan For US Subsidiary's Debt Repayment",
+        "url": "https://www.ndtvprofit.com/business/fusion-cx-extends-3-91-million-loan-for-us-subsidiary-s-debt-repayment-12510783",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "At Just 27, This Indian-Origin Entrepreneur Has Built An AI-Powered Factory Business",
+        "url": "https://www.news18.com/tech/at-just-27-this-indian-origin-entrepreneur-has-built-an-ai-powered-factory-business-10481760.html",
         "cat": "경쟁"
       },
       {
         "date": "2026-12-24",
-        "title": "India Clears 23 Deep Tech Projects for ₹1,214 Cr Under Second RDI Cohort: Report",
-        "url": "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "Robotics for healthcare, disaster response and agriculture takes centre stage at Amrita conference",
-        "url": "https://www.devdiscourse.com/article/business/4025639-robotics-for-healthcare-disaster-response-and-agriculture-takes-centre-stage-at-amrita-conference",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "Columbia County students explore robotics, coding in new program",
-        "url": "https://www.augustachronicle.com/story/news/education/2026/12/24/augusta-georgia-area-students-learn-cybersecurity-robotics-in-new-program-savannah-river-site/93361496007/",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "How a Class 11 student is building robots to make sanitation work safer",
-        "url": "https://www.firstpost.com/lifestyle/how-a-class-11-student-is-building-robots-to-make-sanitation-work-safer-14068844.html",
+        "title": "Renesas will develop humanoid robot chips with Japanese startup Atom",
+        "url": "https://thenextweb.com/news/renesas-atom-humanoid-robot-chips-mou",
         "cat": "기술"
       },
       {
         "date": "2026-12-24",
-        "title": "Japan's Renesas Electronics & Atom join hands humanoid robots",
-        "url": "https://www.thenews.com.pk/latest/1428865-japans-renesas-electronics-atom-join-hands-humanoid-robots",
-        "cat": "경쟁"
+        "title": "Fusion CX subsidiary Omind launches Mekaniks for Physical AI",
+        "url": "https://scanx.trade/stock-market-news/companies/fusion-cx-subsidiary-omind-launches-mekaniks-physical-ai/59672637",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "Agility Robotics rallies 21%, extending its monthly gain",
+        "url": "https://seekingalpha.com/news/4686643-agility-robotics-rallies-21-extending-its-monthly-gain",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "Govt commits Rs 1,214 crore to 23 deeptech companies under RDI scheme",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/govt-commits-rs-1214-crore-to-23-deeptech-companies-under-rdi-scheme/articleshow/137019978.cms",
+        "cat": "정책"
       }
     ]
   }
