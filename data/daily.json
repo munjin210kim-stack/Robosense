@@ -1,135 +1,123 @@
 {
-  "asOfDate": "2026.12.28",
+  "asOfDate": "2026.12.29",
   "fx": {
-    "usdkrw": 1335
+    "usdkrw": 1339
   },
   "briefing": {
-    "dateLabel": "2026.12.28 (월)",
-    "headline": "글로벌 로봇 산업의 구조조정과 특화형 로봇의 실전 응용 가속화",
-    "summary": "치열한 경쟁으로 인한 시장 재편 속에서도 군사, 재난 대응, 헬스케어 등 특정 목적에 특화된 로보틱스 기술의 실전 배치와 연구개발이 활발히 진행되고 있습니다.",
+    "dateLabel": "2026.12.29 (화)",
+    "headline": "휴머노이드 로봇의 대량 생산 전환과 첨단 인공지능 기술의 결합으로 글로벌 로봇 산업이 급격한 성장세를 보이고 있습니다.",
+    "summary": "산업용 로봇에 대한 대규모 투자 유치와 함께 생활 및 교통 안내 등 다양한 산업 현장으로 로봇 응용 범위가 전방위로 넓어지고 있습니다.",
     "points": [
-      "중국 내 로봇 시장의 과열 경쟁과 자금난으로 인해 최근 2년간 30여 개에 달하는 로봇 기업이 폐업하며 급격한 시장 재편이 이루어지고 있습니다.",
-      "캐나다 육군이 폭발물 처리를 위해 로봇 개를 도입하는 등 위험 지역 작업과 임무 수행을 위한 로봇의 실전 배치가 가속화되고 있습니다.",
-      "의료, 재난 대응, 농업 등 다양한 산업 영역에 특화된 로보틱스 혁신 기술이 글로벌 학술 대회와 기술 컨퍼런스에서 핵심 과제로 부각되고 있습니다."
+      "중국이 2026년 상반기에만 4만 대 이상의 휴머노이드 로봇을 생산하며 올해 연간 생산량 10만 대 돌파를 눈앞에 두고 있습니다.",
+      "두산로보틱스가 엔비디아와의 기술 협력을 통해 개발한 차세대 로봇 솔루션을 시장에 공개할 예정입니다.",
+      "파운드리 로보틱스가 4천만 달러 규모의 투자 유치에 성공하여 산업용 로봇 기술 개발 및 사업 확장을 가속화합니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-27",
-        "title": "지난 2년간 중국 로봇 기업 30여 곳 파산 및 폐업",
-        "url": "https://thenextweb.com/news/china-humanoid-robot-bubble-30-companies-failed",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-27",
-        "title": "우크라이나 군, 지상 무인 로봇 활용해 민간인 4명 안전하게 구조",
-        "url": "https://stirileprotv.ro/stiri/international/soldatii-ucraineni-au-folosit-un-robot-terestru-pentru-a-evacua-patru-civili-dintr-un-sat-aflat-pe-linia-frontului-foto.html",
+        "date": "2026-12-28",
+        "title": "리비안, 스타워즈 로봇에서 영감을 받은 로보택시 'R2 D2' 공개",
+        "url": "https://www.corriere.it/motori/26_dicembre_28/rivian-lancia-il-robotaxi-ispirato-al-robot-di-guerre-stellari-si-chiama-r2-d2-f21608ff-e0e5-4df9-9272-3d417767axlk.shtml",
         "cat": "기술"
       },
       {
-        "date": "2026-12-27",
-        "title": "로봇 공룡 부과 4천 달러 관세에 정부 상대 소송 제기한 화석 박물관 관장",
-        "url": "https://fortune.com/2026/12/27/meet-the-fossil-museum-director-sued-the-government-4266-dollar-tariff-bill-robot-dinosaurs/",
+        "date": "2026-12-28",
+        "title": "FF EAI 로보틱스, CES 2027 신제품 공개 및 미국 공장 시범 생산으로 융합 AI 생태계 확장 가속화",
+        "url": "https://www.manilatimes.net/2026/12/28/tmt-newswire/pr-newswire/ff-eai-robotics-ffr-accelerates-its-embodied-ai-ecosystem-with-ces-2027-product-debuts-landmark-education-partnership-and-us-factory-pilot-production/2498231",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-28",
+        "title": "중국군, 전쟁용 로봇 도입 희망... 대부분 인간 통제 방식 선호",
+        "url": "https://thenextweb.com/news/china-army-military-robots-human-controlled-robot-dogs",
         "cat": "정책"
       },
       {
-        "date": "2026-12-27",
-        "title": "인도 비하르 소녀, 홀로 있는 아이들 위한 2천 루피 '엄마 손길' 로봇 손 '마(Maa)' 개발",
-        "url": "https://economictimes.indiatimes.com/news/new-updates/bihar-girl-anshika-creates-a-rs-2000-robotic-hand-called-maa-that-provides-mothers-touch-for-lonely-kids-living-away-from-parents-or-whose-parents-are-too-busy/articleshow/137078918.cms",
+        "date": "2026-12-28",
+        "title": "두산로보틱스, 엔비디아 협력 기술 최초 공개 예정",
+        "url": "https://www.europesays.com/3473594/",
         "cat": "기술"
       },
       {
-        "date": "2026-12-27",
-        "title": "솔라나 공동 창업자 \"2027년 연준 금리 인하 없을 것\", 1조 달러 스테이블코인 전망 유지",
-        "url": "https://crypto.news/solana-co-founder-anatoly-yakovenko-2027-predictions/",
+        "date": "2026-12-28",
+        "title": "오늘의 주요 할인 3선: 에코백스 윈봇 미니 등 로봇·가전 제품 특가 판매",
+        "url": "https://www.generation-nt.com/actualites/station-electrique-aferiy-nomad1800-robot-nettoyeur-vitres-ecovacs-winbot-mini-sonos-arc-ultra-barre-son-promos-pas-cher-2086678",
         "cat": "시장"
       },
       {
-        "date": "2026-12-27",
-        "title": "에이수스, 사용자 감지 및 대화 기능 갖춘 AI 애착 인형 로봇 '아돌 스마트 AI 돌' 공개",
-        "url": "https://www.elespanol.com/omicrono/el-androide-libre/20261227/asus-presenta-adol-smart-ai-doll-robot-peluche-inteligencia-artificial-detecta-presencia-habla/1003744504486_0.html",
+        "date": "2026-12-28",
+        "title": "카메라나 촉각 센서 없이 인간처럼 스케이트보드를 타는 '시각 장애' 로봇 개발",
+        "url": "https://www.diariocordoba.com/tendencias21/2026/12/28/robot-ciego-patina-monopatin-humano-137868974.html",
         "cat": "기술"
       },
       {
-        "date": "2026-12-27",
-        "title": "크리스마스 선물로 받은 로봇청소기, 작동 전 확인해야 할 6가지 필수 팁",
-        "url": "https://www.techradar.com/home/robot-vacuums/got-a-new-robot-vacuum-for-christmas-dont-send-it-out-on-a-run-just-yet-here-are-6-quick-things-to-do-first-for-smarter-snag-free-cleaning",
+        "date": "2026-12-28",
+        "title": "인도 철도 AI 로봇 도입: 빌라스푸르역 안내소에 19개 언어 지원 로봇 배치",
+        "url": "https://www.patrika.com/raipur-news/bilaspur-railway-19-language-robot-inquiry-counter-21345872",
         "cat": "기술"
       },
       {
-        "date": "2026-12-27",
-        "title": "캐나다 육군, 폭발물 처리 목적으로 사족보행 로봇 개 도입 시험 진행",
-        "url": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-27",
-        "title": "연말 가전·기기 교체 타이밍, 가성비 뛰어난 올해의 추천 모델 분석",
-        "url": "https://hindi.news18.com/news/tech/launch-review-amazon-gadget-deals-up-to-76-percent-off-noise-smartwatch-ecovacs-winbot-samsung-25w-charger-m-amz-11088537.html",
+        "date": "2026-12-28",
+        "title": "중국, 2026년 상반기 휴머노이드 로봇 4만 대 이상 생산... 올해 연간 10만 대 돌파 전망",
+        "url": "https://www.livemint.com/technology/tech-news/china-produced-over-40-000-humanoid-robots-in-first-half-of-2026-output-on-track-to-more-than-100-000-this-year-report-11798441681982.html",
         "cat": "시장"
-      },
-      {
-        "date": "2026-12-27",
-        "title": "눈더미 빠진 뒤 제설 작업 이탈해 달아난 러시아 제설 로봇 화제",
-        "url": "https://www.news18.com/viral/russias-snow-clearing-robot-becomes-internet-sensation-after-falling-into-snowdrift-and-running-away-from-work-watch-ws-lt-10484763.html",
-        "cat": "기술"
       }
     ],
     "global": [
       {
-        "date": "2026-12-27",
-        "title": "Solana co-founder predicts no Fed pivot in 2027, maintains $1 trillion stablecoin forecast",
-        "url": "https://crypto.news/solana-co-founder-anatoly-yakovenko-2027-predictions/",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-27",
-        "title": "Nashik: NIMA POWER Exhibition Draws Thousands Of Entrepreneurs And Visitors",
-        "url": "https://www.freepressjournal.in/pune/nashik-nima-power-exhibition-draws-thousands-of-entrepreneurs-and-visitors",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-27",
-        "title": "Nvidia in 2026: AI chip breakthroughs, growing competition and what lies ahead in 2027",
-        "url": "https://www.euronews.com/2026/12/27/nvidia-in-2026-ai-chip-breakthroughs-growing-competition-and-what-lies-ahead-in-2027",
+        "date": "2026-12-28",
+        "title": "Patil Automation, Robotic Welding, Industrial Automation, Auto Components, Business Order Win",
+        "url": "https://www.newsx.com/bl-news/patil-automation-robotic-welding-industrial-automation-auto-components-business-order-win-301429/",
         "cat": "경쟁"
       },
       {
-        "date": "2026-12-26",
-        "title": "The rise of the machines is set to change the trajectory of sports",
-        "url": "https://www.theglobeandmail.com/sports/article-robots-set-to-change-trajectory-of-sports/",
-        "cat": "기술"
+        "date": "2026-12-28",
+        "title": "Foundry Robotics Announces $40 Million in Financing: NYSE Content Update",
+        "url": "https://www.manilatimes.net/2026/12/28/tmt-newswire/pr-newswire/foundry-robotics-announces-40-million-in-financing-nyse-content-update/2498262",
+        "cat": "시장"
       },
       {
-        "date": "2026-12-26",
-        "title": "Robotics for healthcare, disaster response and agriculture takes centre stage at Amrita conference",
-        "url": "https://www.tribuneindia.com/news/business/robotics-for-healthcare-disaster-response-and-agriculture-takes-centre-stage-at-amrita-conference-2-2/",
-        "cat": "기술"
+        "date": "2026-12-28",
+        "title": "FF EAI Robotics (FFR) Accelerates Its Embodied AI Ecosystem with CES 2027 Product Debuts, Landmark Education Partnership and U.S. Factory Pilot Production",
+        "url": "https://www.manilatimes.net/2026/12/28/tmt-newswire/pr-newswire/ff-eai-robotics-ffr-accelerates-its-embodied-ai-ecosystem-with-ces-2027-product-debuts-landmark-education-partnership-and-us-factory-pilot-production/2498231",
+        "cat": "시장"
       },
       {
-        "date": "2026-12-26",
-        "title": "20-year-old Bihar student creates robotic hand 'Maa' to recreate a mother's touch",
-        "url": "https://www.indiatoday.in/education-today/news/story/20-year-old-bihar-student-creates-robotic-hand-maa-to-recreate-a-mothers-touch-3068147-2026-12-26",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-26",
-        "title": "Chip talent shops: Industry giants Intel, Nvidia, Qualcomm accelerate IIT, NIT hiring",
-        "url": "https://economictimes.indiatimes.com/jobs/fresher/chip-talent-shops-industry-giants-intel-nvidia-qualcomm-accelerate-iit-nit-hiring/articleshow/137048462.cms",
+        "date": "2026-12-28",
+        "title": "BYD Makes Additional Investment in Horizon Robotics, Extending Strategic Cooperation Across Core Areas Including Chips, Intelligent Driving, Supply Chain and Overseas Expansion",
+        "url": "https://www.prnewswire.co.uk/news-releases/byd-makes-additional-investment-in-horizon-robotics-extending-strategic-cooperation-across-core-areas-including-chips-intelligent-driving-supply-chain-and-overseas-expansion-302975298.html",
         "cat": "경쟁"
       },
       {
-        "date": "2026-12-25",
-        "title": "Russian humanoid robot drops shovel and walks away from snow-clearing job as freezing temperatures take a toll; netizens ask, ‘It's hard out being human, ain't it, Johnny?’",
-        "url": "https://timesofindia.indiatimes.com/etimes/trending/russian-humanoid-robot-drops-shovel-and-walks-away-from-snow-clearing-job-as-freezing-temperatures-take-a-toll-netizens-ask-its-hard-out-being-human-aint-it-johnny/articleshow/137011584.cms",
+        "date": "2026-12-28",
+        "title": "10 most overbought industrials stocks heading into year-end 2026",
+        "url": "https://seekingalpha.com/news/4686823-10-most-overbought-industrials-stocks-heading-into-year-end-2026",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-28",
+        "title": "Saentra Forge Marks Structural Cost Reset Milestone, Advances Industrial Integration and Outlines 2027 Aerospace and Defense Growth Strategy",
+        "url": "https://www.manilatimes.net/2026/12/28/tmt-newswire/globenewswire/saentra-forge-marks-structural-cost-reset-milestone-advances-industrial-integration-and-outlines-2027-aerospace-and-defense-growth-strategy/2498099",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-28",
+        "title": "Doosan Robotics to debut Nvidia",
+        "url": "https://www.europesays.com/3473594/",
         "cat": "기술"
       },
       {
-        "date": "2026-12-25",
-        "title": "VTU and Tata technologies sign MoU to establish skill centre in Kanakapura",
-        "url": "https://www.thehindu.com/news/national/karnataka/vtu-and-tata-technologies-sign-mou-to-establish-skill-centre-in-kanakapura/article71857121.ece",
-        "cat": "정책"
+        "date": "2026-12-28",
+        "title": "CES 2027 starts January 6: 5 Major announcements to watch out for, from AI robots to next",
+        "url": "https://www.indiatvnews.com/technology/news/ces-2027-starts-january-6-major-announcements-from-samsung-lg-lenovo-qualcomm-ai-robot-next-gen-laptops-and-indian-technology-2026-12-28-1063040",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-28",
+        "title": "China produced over 40,000 humanoid robots in first half of 2026, output on track to more than 100,000 this year: Report",
+        "url": "https://www.livemint.com/technology/tech-news/china-produced-over-40-000-humanoid-robots-in-first-half-of-2026-output-on-track-to-more-than-100-000-this-year-report-11798441681982.html",
+        "cat": "시장"
       }
     ]
   }
