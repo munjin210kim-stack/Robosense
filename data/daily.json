@@ -1,128 +1,128 @@
 {
-  "asOfDate": "2026.12.30",
+  "asOfDate": "2026.12.31",
   "fx": {
-    "usdkrw": 1331
+    "usdkrw": 1333
   },
   "briefing": {
-    "dateLabel": "2026.12.30 (수)",
-    "headline": "휴머노이드 및 특수 목적 로봇 산업이 국방·의료 영역으로 빠르게 확산되고 있습니다.",
-    "summary": "대기업의 휴머노이드 개발과 국방·의료용 로봇 상용화가 가속화되는 가운데 기술 수출 규제 등 글로벌 정책 변화도 함께 이어지고 있습니다.",
+    "dateLabel": "2026.12.31 (목)",
+    "headline": "가정용 휴머노이드 로봇의 실체화와 피지컬 인공지능 기술 혁신이 로보틱스 산업의 대중화를 이끌고 있습니다.",
+    "summary": "주요 로봇 기업들이 상용 제품 배송을 시작하고 현장 맞춤형 인공지능 솔루션을 잇달아 공개하면서 로봇 산업이 실험실을 벗어나 실생활 및 산업 현장으로 빠르게 확산하고 있습니다.",
     "points": [
-      "삼성전자의 첫 휴머노이드 로봇이 키 약 175cm, 무게 75kg 사양으로 개발 중인 것으로 알려졌습니다.",
-      "이스라엘이 2028년까지 공격용 드론 100만 대를 확보하는 대규모 로봇 전력 강화 계획을 발표했습니다.",
-      "중국 정부가 로봇 개와 첨단 로보틱스 기술에 대한 신규 수출 제한 조치를 본격 시행하기 시작했습니다."
+      "로봇 제작사 원엑스가 지인과 가족을 대상으로 가정용 휴머노이드 로봇 네오의 초기 출하와 배송을 본격 시작했습니다.",
+      "로보센스가 피지컬 인공지능 상용화를 위한 통합 인지 게이트웨이 솔루션인 스페이스 카메라를 정식 선보였습니다.",
+      "랜트론익스가 차세대 가전전시회에서 드론과 로보틱스 분야 적용을 위한 보안 표준 준수 에지 인공지능 솔루션을 공개할 예정입니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-29",
-        "title": "삼성의 첫 휴머노이드 로봇, 키 175cm·무게 75kg 사양 갖출 듯",
-        "url": "https://www.theverge.com/tech/1063181/samsungs-first-humanoid-robot-could-stand-5-feet-9-inches-tall-and-weigh-165-pounds",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "인도 해군, 국산 수중 로봇 '트라우트' 실전 배치... 수중 감시·수색·구조에 활용",
-        "url": "https://www.bhaskar.com/g/national/news/indian-navy-deploys-indigenous-trout-underwater-robot-kochi-140136298.html",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "\"인도 인구 99%가 기다린다\"... 국산 수술 로봇이 수술 경제성 바꿀 수 있을까",
-        "url": "https://www.businesstoday.in/industry/story/99-of-india-is-still-waiting-for-it-can-a-made-in-india-robot-change-the-economics-of-surgery-576251-2026-12-29",
+        "date": "2026-12-30",
+        "title": "1X, 지인 및 가족을 대상으로 첫 가정용 로봇 출하 시작",
+        "url": "https://thenextweb.com/news/1x-neo-home-robot-first-deliveries-friends-family",
         "cat": "시장"
       },
       {
-        "date": "2026-12-29",
-        "title": "자동 먼지 비움과 물걸레 기능 갖춘 로보락 로봇청소기 최저가 할인",
-        "url": "https://www.larazon.es/tecnologia-consumo/hogar/robot-aspirador-uso-casa-recomiendo-este-roborock-se-vacia-solo-friega-esta-precio-minimo_202612296b338fd9187d0d4959c31322.html",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "아이어로브, 인도 해군 대상 47억 루피 규모 수중 로봇 공급 완료",
-        "url": "https://www.news18.com/agency-feeds/eyerov-completes-rs-47-cr-underwater-robot-order-for-indian-navy-10487922.html",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "2028년까지 공격 드론 100만 대 확보: 이스라엘, 대규모 로봇 전쟁 계획 발표",
-        "url": "https://www.timesnownews.com/world/middle-east/1-million-attack-drones-by-2028-israel-unveils-massive-robot-warfare-plan-after-october-7-article-156737054",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "감자칩도 부서뜨리지 않는 로봇 다리, 0.2밀리초 만에 강도 단단함 전환",
-        "url": "https://okdiario.com/techy/pata-robot-patatas-fritas-max-planck-reflejo-electrico-musculos-artificiales-21474406",
+        "date": "2026-12-30",
+        "title": "긱스 인터넷 자회사 디엘리버즈AI, 병원 및 산업 단지 현장 운용을 위한 첫 에이전트 AI 공개",
+        "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/globenewswire/gix-internet-subsidiary-deliverzai-introduces-its-first-agentic-ai-for-physical-operations-in-hospitals-and-industrial-campuses/2499142",
         "cat": "기술"
       },
       {
-        "date": "2026-12-29",
-        "title": "이사벨라 피오렐로: \"귀리에서 영감을 얻은 재산림화용 바이오 하이브리드 로봇\"",
-        "url": "https://www.repubblica.it/tecnologia/2026/12/29/news/isabella_fiorello_robot_bio-ibrido_avena_per_riforestare_hybribot-425832558/",
+        "date": "2026-12-30",
+        "title": "로보센스, 피지컬 AI를 위한 통합 인지 게이트웨이 '스페이스 카메라' 출시",
+        "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/pr-newswire/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai/2499119",
         "cat": "기술"
       },
       {
-        "date": "2026-12-29",
-        "title": "손으로 문지를 필요 없는 창문 청소 로봇, 200유로 미만에 얼룩 완벽 제거",
-        "url": "https://www.leparisien.fr/guide-shopping/maison/electromenager/des-fenetres-propres-sans-frotter-avec-un-chiffon-ce-robot-laveur-de-vitres-retire-toutes-les-traces-pour-moins-de-200-euros-29-12-2026-6G5RQO2HPBFE7AUBEXYKQ7VRXM.php",
+        "date": "2026-12-30",
+        "title": "로봇이 다음 행동 계획을 말로 설명하는 것이 도움이 되는 이유",
+        "url": "https://forklog.com/hub/en/ai/duorua-robot-arm-spoken-intent/",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "1X, '전문가 모드'를 제외한 가정용 로봇 '네오' 배송 개시",
+        "url": "https://forklog.com/hub/en/ai/1x-neo-home-robot-first-deliveries/",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "1X의 휴머노이드 로봇 '네오', 유타 소금 사막에서 5분간 넘어지지 않고 내달려",
+        "url": "https://www.larazon.es/tecnologia-consumo/robots/robot-humanoide-neo-1x-corre-cinco-minutos-desierto-sal-utah_202612306b34e13a187d0d4959c40d1a.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "에이지봇, 엔터테인먼트 목적의 휴머노이드 로봇 '노라' 선보여",
+        "url": "https://www.smartworld.it/tecnologia/nora-robot-umanoide-agibot-intrattenimento.html",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "테마노, 신형 로봇 출시로 수중 작업 시장 입지 강화 추진",
+        "url": "https://www.lesechos.fr/pme-regions/bretagne/avec-son-nouveau-robot-temano-veut-sancrer-dans-les-travaux-sous-marins-2269811",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "더 로봇 데일리, 휴머노이드 및 체화된 AI 다루는 AI 기반 글로벌 뉴스 플랫폼 출시",
+        "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/pr-newswire/the-robot-daily-launches-ai-powered-global-news-platform-covering-humanoid-robotics-and-embodied-ai/2499053",
         "cat": "시장"
       }
     ],
     "global": [
       {
-        "date": "2026-12-29",
-        "title": "Samsung’s first humanoid robot could stand 5 feet 9 inches tall and weigh 165 pounds.",
-        "url": "https://www.theverge.com/tech/1063181/samsungs-first-humanoid-robot-could-stand-5-feet-9-inches-tall-and-weigh-165-pounds",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Recommend AGV Forklift Suppliers for Medical Manufacturing and Warehouse Logistics",
-        "url": "https://techbullion.com/recommend-agv-forklift-suppliers-for-medical-manufacturing-and-warehouse-logistics/",
+        "date": "2026-12-30",
+        "title": "Made in Pune, deployed across oceans: Can India become a global manufacturing hub for maritime drones?",
+        "url": "https://www.businesstoday.in/industry/story/made-in-pune-deployed-across-oceans-can-india-become-a-global-manufacturing-hub-for-maritime-drones-576472-2026-12-30",
         "cat": "시장"
       },
       {
-        "date": "2026-12-29",
-        "title": "The Pentagon's 2027 priorities rest with Congress",
-        "url": "https://www.washingtonexaminer.com/pentagon-posture/4839208/pentagon-2027-priorities-congress-autonomy-space-china-russia/",
+        "date": "2026-12-30",
+        "title": "Medical Breakthroughs and a Serious Incident: Microsoft's AI CEO Makes 15 Predictions For Next Year",
+        "url": "https://www.ibtimes.com/mustafa-suleyman-ai-predictions-2027-superintelligence-3811410",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "RoboSense Launches Space Camera, a Unified Perception Gateway for Physical AI",
+        "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/pr-newswire/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai/2499119",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Lantronix to Showcase NDAA-Compliant Edge AI Solutions for Drones and Robotics at CES 2027",
+        "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/globenewswire/lantronix-to-showcase-ndaa-compliant-edge-ai-solutions-for-drones-and-robotics-at-ces-2027/2499106",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "The Robot Daily Launches AI-Powered Global News Platform Covering Humanoid Robotics and Embodied AI",
+        "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/pr-newswire/the-robot-daily-launches-ai-powered-global-news-platform-covering-humanoid-robotics-and-embodied-ai/2499053",
+        "cat": "시장"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "CES 2027 Robotics Showcase: What to expect from AI",
+        "url": "https://www.indiatvnews.com/technology/news/ces-2027-robotics-showcase-what-to-expect-from-ai-powered-robots-and-future-technologies-2026-12-30-1063203",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Uday Kotak's AI warning as machines get smarter: Why humans must retain the final control",
+        "url": "https://www.livemint.com/ai/artificial-intelligence/uday-kotaks-ai-warning-as-machines-get-smarter-why-humans-must-retain-the-final-control-11798620050630.html",
         "cat": "정책"
       },
       {
-        "date": "2026-12-29",
-        "title": "Articulus Surgical Unveils Pulsar, its Indigenous Modular Surgical Robotic System at ASICON 2026",
-        "url": "https://www.tribuneindia.com/news/business/articulus-surgical-unveils-pulsar-its-indigenous-modular-surgical-robotic-system-at-asicon-2026/",
-        "cat": "기술"
+        "date": "2026-12-30",
+        "title": "AI Could Outsmart Humans By End-2027, Microsoft AI CEO Sounds Alarm Over Job Displacement",
+        "url": "https://www.freepressjournal.in/business/ai-could-outsmart-humans-by-end-2027-microsoft-ai-ceo-sounds-alarm-over-job-displacement",
+        "cat": "정책"
       },
       {
-        "date": "2026-12-29",
-        "title": "Who Actually Ran AI in 2026? Meet the Year’s Biggest Power Players",
-        "url": "https://analyticsindiamag.com/global-tech/who-actually-ran-ai-in-2026-meet-the-years-biggest-power-players",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Where the Robotics Boom Goes in 2027, According to 9 VCs",
-        "url": "https://www.businessinsider.com/7-robotics-and-physical-ai-trends-watch-2027-according-vcs-2026-12",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "founded AI firm Robbyant raises $840 million in funding round",
-        "url": "https://www.thehindubusinessline.com/info-tech/ant-group-founded-ai-firm-robbyantraises-840-million-in-funding-round/article71867858.ece",
-        "cat": "시장"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "How an IIT professor is taking robotics from spacecraft to orthopaedic care",
-        "url": "https://www.indiatoday.in/education-today/news/story/an-iit-professor-is-finding-new-ways-to-connect-space-science-with-healthcare-3070651-2026-12-29",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "China Introduces New Export Restrictions on Robot Dogs and Advanced Robotics Technology From December 29",
-        "url": "https://www.news18.com/tech/china-introduces-new-export-restrictions-on-robot-dogs-and-advanced-robotics-technology-from-december-29-10487097.html",
+        "date": "2026-12-30",
+        "title": "'Embrace AI, yet enjoy boredom': Billionaire Harsh Goenka has a message for the next generation about Life, AI and GPS",
+        "url": "https://economictimes.indiatimes.com/lifestyle/human-interest/embrace-ai-yet-enjoy-boredom-billionaire-harsh-goenka-has-a-message-for-the-next-generation-about-life-ai-and-gps/articleshow/137158544.cms",
         "cat": "정책"
       }
     ]
