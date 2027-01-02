@@ -1,129 +1,141 @@
 {
-  "asOfDate": "2026.12.31",
+  "asOfDate": "2027.01.02",
   "fx": {
-    "usdkrw": 1333
+    "usdkrw": 1328
   },
   "briefing": {
-    "dateLabel": "2026.12.31 (목)",
-    "headline": "가정용 휴머노이드 로봇의 실체화와 피지컬 인공지능 기술 혁신이 로보틱스 산업의 대중화를 이끌고 있습니다.",
-    "summary": "주요 로봇 기업들이 상용 제품 배송을 시작하고 현장 맞춤형 인공지능 솔루션을 잇달아 공개하면서 로봇 산업이 실험실을 벗어나 실생활 및 산업 현장으로 빠르게 확산하고 있습니다.",
+    "dateLabel": "2027.01.02 (토)",
+    "headline": "휴머노이드 로봇의 고난도 동작 모방 및 자율 구동 기술이 빠르게 발전하고 있습니다.",
+    "summary": "최신 인공지능 기술이 적용된 휴머노이드 로봇들이 원격 조작 없이 자율적으로 움직이며 다양한 분야로의 적용 가능성을 보여주고 있습니다.",
     "points": [
-      "로봇 제작사 원엑스가 지인과 가족을 대상으로 가정용 휴머노이드 로봇 네오의 초기 출하와 배송을 본격 시작했습니다.",
-      "로보센스가 피지컬 인공지능 상용화를 위한 통합 인지 게이트웨이 솔루션인 스페이스 카메라를 정식 선보였습니다.",
-      "랜트론익스가 차세대 가전전시회에서 드론과 로보틱스 분야 적용을 위한 보안 표준 준수 에지 인공지능 솔루션을 공개할 예정입니다."
+      "테슬라가 별도의 원격 조작 없이 스스로 축구 경기를 펼치는 3세대 옵티머스 휴머노이드 로봇을 공개했습니다.",
+      "갈봇이 사람이 추는 브레이크댄스 시연을 시각적으로 학습하여 그대로 따라 하는 휴머노이드 로봇 기술을 선보였습니다.",
+      "물류 로봇 기업 심보틱이 독자적인 기술 장벽과 수익성을 바탕으로 시장 내 입지를 공고히 하고 있습니다."
     ]
   },
   "news": {
     "kr": [
       {
-        "date": "2026-12-30",
-        "title": "1X, 지인 및 가족을 대상으로 첫 가정용 로봇 출하 시작",
-        "url": "https://thenextweb.com/news/1x-neo-home-robot-first-deliveries-friends-family",
+        "date": "2027-01-01",
+        "title": "LEAPWATT, CES 2027에서 Vesper L1 AI 카메라 로봇 공개 예정",
+        "url": "https://www.manilatimes.net/2027/01/01/tmt-newswire/pr-newswire/leapwatt-to-showcase-vesper-l1-ai-camera-robot-at-ces-2027/2499863",
+        "cat": "기술"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "2026년 말 디모인에 새롭게 문을 연 레스토랑 17곳",
+        "url": "https://www.desmoinesregister.com/story/entertainment/dining/2027/01/01/new-des-moines-restaurants-opened-second-half-2026/93410828007/",
         "cat": "시장"
       },
       {
-        "date": "2026-12-30",
-        "title": "긱스 인터넷 자회사 디엘리버즈AI, 병원 및 산업 단지 현장 운용을 위한 첫 에이전트 AI 공개",
-        "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/globenewswire/gix-internet-subsidiary-deliverzai-introduces-its-first-agentic-ai-for-physical-operations-in-hospitals-and-industrial-campuses/2499142",
+        "date": "2027-01-01",
+        "title": "테슬라, 거의 사람 같은 움직임의 3세대 옵티머스 로봇 축구 경기 공개",
+        "url": "https://www.20minutos.es/tecnologia/tesla-enfrenta-un-partido-futbol-dos-robots-optimus-tercera-generacion-sus-movimientos-parecen-casi-humanos_7079606_0.html",
         "cat": "기술"
       },
       {
-        "date": "2026-12-30",
-        "title": "로보센스, 피지컬 AI를 위한 통합 인지 게이트웨이 '스페이스 카메라' 출시",
-        "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/pr-newswire/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai/2499119",
+        "date": "2027-01-01",
+        "title": "인간을 보고 브레이크댄스를 따라 하는 갈봇의 휴머노이드 로봇",
+        "url": "https://interestingengineering.com/ai-robotics/galbots-humanoid-robot-learns-breakdance",
         "cat": "기술"
       },
       {
-        "date": "2026-12-30",
-        "title": "로봇이 다음 행동 계획을 말로 설명하는 것이 도움이 되는 이유",
-        "url": "https://forklog.com/hub/en/ai/duorua-robot-arm-spoken-intent/",
-        "cat": "기술"
+        "date": "2027-01-01",
+        "title": "이미 유럽에서 시작된 러시아의 그림자 전쟁",
+        "url": "https://www.ttela.se/asikt-och-debatt/ledare/rysslands-skuggkrig-pagar-redan-i-europa.a1d70575-188c-5487-a435-d10a4f84aaf0",
+        "cat": "정책"
       },
       {
-        "date": "2026-12-30",
-        "title": "1X, '전문가 모드'를 제외한 가정용 로봇 '네오' 배송 개시",
-        "url": "https://forklog.com/hub/en/ai/1x-neo-home-robot-first-deliveries/",
+        "date": "2027-01-01",
+        "title": "피츠버그 출신 미히르 가리멜라, AI 스타트업 '액티블리' 위해 6,800만 달러 유치",
+        "url": "https://www.newsbytesapp.com/news/science/pittsburgh-raised-mihir-garimella-raises-68-million-for-ai-startup-actively/tldr",
         "cat": "시장"
       },
       {
-        "date": "2026-12-30",
-        "title": "1X의 휴머노이드 로봇 '네오', 유타 소금 사막에서 5분간 넘어지지 않고 내달려",
-        "url": "https://www.larazon.es/tecnologia-consumo/robots/robot-humanoide-neo-1x-corre-cinco-minutos-desierto-sal-utah_202612306b34e13a187d0d4959c40d1a.html",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "에이지봇, 엔터테인먼트 목적의 휴머노이드 로봇 '노라' 선보여",
-        "url": "https://www.smartworld.it/tecnologia/nora-robot-umanoide-agibot-intrattenimento.html",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "테마노, 신형 로봇 출시로 수중 작업 시장 입지 강화 추진",
-        "url": "https://www.lesechos.fr/pme-regions/bretagne/avec-son-nouveau-robot-temano-veut-sancrer-dans-les-travaux-sous-marins-2269811",
+        "date": "2027-01-01",
+        "title": "CES 2027에서 주목해야 할 7가지 테크 트렌드: 삼성 휴머노이드 로봇부터 AI 웨어러블까지",
+        "url": "https://www.tomsguide.com/tech-events/ces-2027-7-biggest-tech-trends-to-watch-including-samsungs-humanoid-robot-agentic-ai-tvs-camera-earbuds-and-the-electric-bmw-m3",
         "cat": "시장"
       },
       {
-        "date": "2026-12-30",
-        "title": "더 로봇 데일리, 휴머노이드 및 체화된 AI 다루는 AI 기반 글로벌 뉴스 플랫폼 출시",
-        "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/pr-newswire/the-robot-daily-launches-ai-powered-global-news-platform-covering-humanoid-robotics-and-embodied-ai/2499053",
+        "date": "2027-01-01",
+        "title": "스마트홈 애호가를 위한 조립식 대화형 로봇 '투야 OTTO'",
+        "url": "https://www.androidpolice.com/for-smart-home-tinkerers-tuyas-otto-is-a-talking-robot-you-build/",
+        "cat": "기술"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "로봇 청소기 인기에 힘입은 로보락 'Qrevo S Pro', 유명 사이트서 재고 정리 세일",
+        "url": "https://www.bfmtv.com/pratique/maison/derriere-le-succes-des-aspirateurs-robots-le-qrevo-s-pro-de-chez-roborock-subit-une-liquidation-de-stock-imminente-sur-ce-site-connu_AB-202701010012.html",
+        "cat": "시장"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "가성비 최고의 로봇 청소기 샤오미: 250유로의 '로봇 바큠 X20 Pro' 추천",
+        "url": "https://www.larazon.es/compras/nuestra-eleccion/robot-aspirador-bueno-bonito-barato-excelencia-este-xiaomi-250-euros-xiaomi-robot-vacuum-x20-pro-recomendacion-bestial_202701016b364a95187d0d4959c54f6a.html",
         "cat": "시장"
       }
     ],
     "global": [
       {
-        "date": "2026-12-30",
-        "title": "Made in Pune, deployed across oceans: Can India become a global manufacturing hub for maritime drones?",
-        "url": "https://www.businesstoday.in/industry/story/made-in-pune-deployed-across-oceans-can-india-become-a-global-manufacturing-hub-for-maritime-drones-576472-2026-12-30",
+        "date": "2027-01-01",
+        "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+        "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
         "cat": "시장"
       },
       {
-        "date": "2026-12-30",
-        "title": "Medical Breakthroughs and a Serious Incident: Microsoft's AI CEO Makes 15 Predictions For Next Year",
-        "url": "https://www.ibtimes.com/mustafa-suleyman-ai-predictions-2027-superintelligence-3811410",
+        "date": "2027-01-01",
+        "title": "Galbot's humanoid robot copies breakdance by watching a human",
+        "url": "https://interestingengineering.com/ai-robotics/galbots-humanoid-robot-learns-breakdance",
+        "cat": "기술"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Symbotic has a wide moat and profit-making robots",
+        "url": "https://moneyweek.com/investments/tech-stocks/symbotic-has-a-wide-moat-and-profit-making-robots",
+        "cat": "경쟁"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "CES 2027: 7 biggest tech trends to watch - from Samsung’s humanoid robot to a new wave of AI wearables and smart glasses",
+        "url": "https://www.tomsguide.com/tech-events/ces-2027-7-biggest-tech-trends-to-watch-including-samsungs-humanoid-robot-agentic-ai-tvs-camera-earbuds-and-the-electric-bmw-m3",
+        "cat": "기술"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Prediction: Here Are the Most Promising Canadian Stocks for 2027",
+        "url": "https://www.fool.ca/2026/12/31/prediction-here-are-the-most-promising-canadian-stocks-for-2027/",
         "cat": "시장"
       },
       {
-        "date": "2026-12-30",
-        "title": "RoboSense Launches Space Camera, a Unified Perception Gateway for Physical AI",
-        "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/pr-newswire/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai/2499119",
+        "date": "2027-01-01",
+        "title": "Natureland Plus: AI-powered robotics wellness in Singapore",
+        "url": "https://www.straitstimes.com/life/new-year-reset-how-natureland-plus-is-pairing-robotic-arms-with-human-hands-at-paragon",
         "cat": "기술"
       },
       {
-        "date": "2026-12-30",
-        "title": "Lantronix to Showcase NDAA-Compliant Edge AI Solutions for Drones and Robotics at CES 2027",
-        "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/globenewswire/lantronix-to-showcase-ndaa-compliant-edge-ai-solutions-for-drones-and-robotics-at-ces-2027/2499106",
+        "date": "2026-12-31",
+        "title": "Maniformer Supplies Simulation Assets Behind RoboColiseum II, the Benchmark Used in GPT-Ada's 58.4 Robotics Score",
+        "url": "https://www.manilatimes.net/2027/01/01/tmt-newswire/pr-newswire/maniformer-supplies-simulation-assets-behind-robocoliseum-ii-the-benchmark-used-in-gpt-adas-584-robotics-score/2499720",
         "cat": "기술"
       },
       {
-        "date": "2026-12-30",
-        "title": "The Robot Daily Launches AI-Powered Global News Platform Covering Humanoid Robotics and Embodied AI",
-        "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/pr-newswire/the-robot-daily-launches-ai-powered-global-news-platform-covering-humanoid-robotics-and-embodied-ai/2499053",
+        "date": "2026-12-31",
+        "title": "RoboColiseum II Featured in OpenAI's Robotics Evaluation of GPT-Ada",
+        "url": "https://www.manilatimes.net/2027/01/01/tmt-newswire/pr-newswire/robocoliseum-ii-featured-in-openais-robotics-evaluation-of-gpt-ada/2499712",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "\"No teleop\": Tesla unveils Optimus Gen 3 playing soccer",
+        "url": "https://www.invenglobal.com/articles/30691/no-teleop-tesla-unveils-optimus-gen-3-playing-soccer",
+        "cat": "기술"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "Industrial stocks see December gains led by building products and robotics companies",
+        "url": "https://seekingalpha.com/news/4687820-industrial-stocks-see-december-gains-led-by-building-products-and-robotics-companies",
         "cat": "시장"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "CES 2027 Robotics Showcase: What to expect from AI",
-        "url": "https://www.indiatvnews.com/technology/news/ces-2027-robotics-showcase-what-to-expect-from-ai-powered-robots-and-future-technologies-2026-12-30-1063203",
-        "cat": "기술"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "Uday Kotak's AI warning as machines get smarter: Why humans must retain the final control",
-        "url": "https://www.livemint.com/ai/artificial-intelligence/uday-kotaks-ai-warning-as-machines-get-smarter-why-humans-must-retain-the-final-control-11798620050630.html",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "AI Could Outsmart Humans By End-2027, Microsoft AI CEO Sounds Alarm Over Job Displacement",
-        "url": "https://www.freepressjournal.in/business/ai-could-outsmart-humans-by-end-2027-microsoft-ai-ceo-sounds-alarm-over-job-displacement",
-        "cat": "정책"
-      },
-      {
-        "date": "2026-12-30",
-        "title": "'Embrace AI, yet enjoy boredom': Billionaire Harsh Goenka has a message for the next generation about Life, AI and GPS",
-        "url": "https://economictimes.indiatimes.com/lifestyle/human-interest/embrace-ai-yet-enjoy-boredom-billionaire-harsh-goenka-has-a-message-for-the-next-generation-about-life-ai-and-gps/articleshow/137158544.cms",
-        "cat": "정책"
       }
     ]
   }
